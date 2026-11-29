@@ -1,0 +1,141 @@
+{
+  "edition": 11,
+  "date": "2026-11-29",
+  "dateLabel": "Sunday 29 Nov",
+  "minutes": 7,
+  "generatedAt": "2026-11-29T09:29:56.550Z",
+  "stories": [
+    {
+      "type": "build",
+      "title": "freepik-ai-pro-2026: Freepik AI Pro 2026 for Windows 10/11. Generates images from text prompts, edits photos with AI tools and upscales assets for design projects, all inside one desktop workspace",
+      "byline": "riverstudio29",
+      "body": "Freepik AI Pro 2026 - AI Image Generation and Editing Suite on Windows 10/11\n\nFreepik AI Pro 2026 is a desktop workspace for prompt-to-image generation, AI photo editing, and asset upscaling on Windows. This page documents requirements, configuration paths, comparison of generation modes, CLI flags, and fixes for common Windows 10/11 issues, aimed at designers, admins, and power users deploying the app.\n\nOverview &nbsp;|&nbsp; Requirements &nbsp;|&nbsp; Key Features &nbsp;|&nbsp; Configuration &nbsp;|&nbsp; Mode Comparison &nbsp;|&nbsp; Keyboard Shortcuts &nbsp;|&nbsp; Command-Line Options &nbsp;|&nbsp; Troubleshooting &nbsp;|&nbsp; FAQ &nbsp;|&nbsp; Notes Overview",
+      "made": [
+        "Rust"
+      ],
+      "signals": [
+        "45 stars this week"
+      ],
+      "dek": "Freepik AI Pro 2026 for Windows 10/11. Generates images from text prompts, edits photos with AI tools and…",
+      "source": "GitHub",
+      "url": "https://github.com/riverstudio29/freepik-ai-pro-2026",
+      "short": "freepik-ai-pro-2026: Freepik AI Pro 2026 for…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "ai-design-skills-arabic: اعمل موقع شيك بالـ AI ومفيهوش ريحة AI Slop: لينك الـ AI Design Skills + Prompts بالعربي لموقع RTL",
+      "byline": "Vidaaieg",
+      "body": "👆 دوس على الزرار البرتقاني وهتروح للـ Prompt على طول — املا الخانات والصقه في Claude.\n\nأي موقع بتعمله بالـ AI بيطلع شبه التاني: نفس الـ gradient البنفسجي، نفس الكروت، نفس الكلام العام… الـ AI Slop. الحل skill واحدة ببلاش و open source اسمها AI Design Skills، بتخلي Claude أو Codex يفكر زي designer: يسألك الأول، يرتب الصفحة، يكتب كلام بيبيع، ويمشي على نظام تصميم صارم.\n\nهنا هتلاقي اللينك والـ Prompts اللي بستخدمها بالظبط، ومعاهم Prompt بالعربي يطلعلك موقع عربي مظبوط من اليمين للشمال. 💡 انسخ الـ Prompt زي ما هو، وغيّر بس الحاجات اللي بين [ ]. 🙏 الـ skill دي من عمل Elaya (elayadesign على GitHub) — كل الكريديت ليها. أنا ضفت بس الـ Prompts والتظبيطات العربي.",
+      "made": [
+        "Claude"
+      ],
+      "signals": [
+        "25 stars this week"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/Vidaaieg/ai-design-skills-arabic",
+      "short": "ai-design-skills-arabic: اعمل موقع شيك بالـ AI…",
+      "minutes": 1
+    },
+    {
+      "type": "debate",
+      "title": "Atari Homebrew Awards Cancelled",
+      "views": [
+        {
+          "text": "> I was not at all interested in giving awards to the output of large language models, only to humans who coded their own games\n\nI’m interested in a showcase of interesting experiences\n\nI’m glad more people and entities can express themselves in the ways they imagine or generate\n\nSo looking forward to participants making their own awards platform",
+          "author": "yieldcrv"
+        },
+        {
+          "text": "Would it not make more sense to just require entrants to collaborate during the dev process?\n\nAI does change things, but not that much. The era of \"big reveals\" and \"lone wolves\" is over, but that's no reason to lose focus and shut down the broader idea. The community was the whole point wasn't it?",
+          "author": "sublinear"
+        },
+        {
+          "text": "This is incredibly sad. We can’t celebrate human achievement.",
+          "author": "drfloyd51"
+        }
+      ],
+      "discussion": [
+        {
+          "text": "I have the utmost respect for people who are able to walk away from projects when the conditions that they were built on no longer exist. It requires a clarity about what you were actually trying to achieve in the first place, rather than a commitment to keep doing something that looks like the thing you did before.\n\nGodspeed.",
+          "author": "0_____0"
+        },
+        {
+          "text": "Disappointing, but that's a reasonable and expected outcome. These are the same issues Eric Wastl has been dealing for years with Advent of Code, which culminated in cancelling the global leaderboard last year [1].\n\n[1] https://adventofcode.com/2026/about#faq_leaderboard",
+          "author": "guiambros"
+        },
+        {
+          "text": "Wouldn’t a solution be to just have multiple categories? I feel like he covered this some but maybe missed an opportunity to create new ways of evaluating games?",
+          "author": "itgoestoeleven"
+        },
+        {
+          "text": "It's crazy. I considered the vintage computing community to be immune to AI since that's really the only community writing software just for the fun of software and using simple computers.\n\nLike, nobody needs a port of an obscure TRS 80 game to Amiga, people do it because it's a fun exercise.\n\nI would think there would be no other community to see the learning of the machine's interfaces and the writing of the software as being the point of the exercise.",
+          "author": "jordanb"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50673688",
+      "signals": [
+        "242 points",
+        "316 comments"
+      ],
+      "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
+      "source": "Hacker News",
+      "short": "Atari Homebrew Awards Cancelled",
+      "minutes": 2
+    },
+    {
+      "type": "steal",
+      "title": "datasette-charts 0.4a0",
+      "body": "A charting plugin for Datasette\n\nRelease: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic. I've also added a website for the plugin, at charts.datasette.io .",
+      "signals": [
+        "New from Simon Willison",
+        "Mentions Claude"
+      ],
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+      "short": "datasette-charts 0.4a0",
+      "minutes": 1
+    },
+    {
+      "type": "wildcard",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "byline": "ChrisArchitect",
+      "body": "Listen to the music Kmart played over the store PA from 1973 to 1992: 33 in-store tapes streamed from the Internet Archive.",
+      "discussion": [
+        {
+          "text": "I had a job in the camera department and a nearby display played, on a loop, AMERICAN PIE, for my whole shift for weeks.",
+          "author": "zippyman55"
+        },
+        {
+          "text": "This is a gold mine for mallsoft composers.",
+          "author": "xhevahir"
+        },
+        {
+          "text": "Loving the organization and presentation of these tapes here!\n\nI used some a few years ago in a bike-packing video edit [1] after someone shared a link to some recordings hosted on the Internet Archive. Not sure why, but the combination of outdoor footage and vintage in-store music really tickles me.\n\n[1] https://www.youtube.com/watch?v=9xPMRLyKoVg",
+          "author": "mattegan"
+        },
+        {
+          "text": "Ugh i love this, and when i said that my wife's response was \"Why do you think it’s cool?\"\n\nWell...\n\nIt’s what people were listening to at a specific point in time, also the idea of a store curating their own music like this just isn't how it seems to be done anymore. I bet most stores are just a Spotify playlist.\n\nWhatever the case, feels cool, and that's about as much as I need to justify it to myself.",
+          "author": "verelo"
+        },
+        {
+          "text": "Very appreciative of the recent trend of presenting Internet Archive media in a fun way!",
+          "author": "zabriel_goss"
+        },
+        {
+          "text": "As a Gen Zer, I love Muzak and 70s slop music like this. I think people objected to it because it was overplayed, but the arrangements and musicianship are really fantastic. It's technically very well-constructed and well arranged music, but without knowing who the arranger, musicians, and conductor is. I think that's the part that people find most unappealing, not being able to put a face or a name to the music. Sure, the arrangements aren't terribly adventurous and the melodies chosen are sometimes cheesy, but I like it.",
+          "author": "pvab3"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50684400",
+      "signals": [
+        "275 points",
+        "71 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://www.attentionshoppers.net/",
+      "short": "Attention Kmart shoppers – music played over…",
+      "minutes": 2
+    }
+  ]
+}

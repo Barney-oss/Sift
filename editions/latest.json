@@ -1,133 +1,141 @@
 {
-  "edition": 10,
-  "date": "2026-11-28",
-  "dateLabel": "Saturday 28 Nov",
+  "edition": 11,
+  "date": "2026-11-29",
+  "dateLabel": "Sunday 29 Nov",
   "minutes": 7,
-  "generatedAt": "2026-11-28T09:29:51.517Z",
+  "generatedAt": "2026-11-29T09:29:56.550Z",
   "stories": [
     {
       "type": "build",
-      "title": "awesome-design-stack: Web design resources for people who ship: landing, pricing, 404, onboarding and email inspiration, design systems, agent skills, components, color, type and icons. Every link verified. English & Español",
-      "byline": "fluyeporlaweb",
-      "body": "English &#183; Español A curated collection of web design resources for people who ship: landing page and pricing inspiration, onboarding and empty states, design systems, React and Tailwind components, typography, icons, motion and shaders, email design, accessibility and AI design tools. Every link is verified, and the whole list is re-checked weekly, in English and Spanish.\n\nThe big design lists went stale years ago, while the work moved on: you pick a design system, drop a DESIGN.md into your repo so your coding agent designs like a senior, and grab components instead of reinventing them. One list for the whole stack, maintained by fluyeporlaweb (Fluye Labs).",
+      "title": "freepik-ai-pro-2026: Freepik AI Pro 2026 for Windows 10/11. Generates images from text prompts, edits photos with AI tools and upscales assets for design projects, all inside one desktop workspace",
+      "byline": "riverstudio29",
+      "body": "Freepik AI Pro 2026 - AI Image Generation and Editing Suite on Windows 10/11\n\nFreepik AI Pro 2026 is a desktop workspace for prompt-to-image generation, AI photo editing, and asset upscaling on Windows. This page documents requirements, configuration paths, comparison of generation modes, CLI flags, and fixes for common Windows 10/11 issues, aimed at designers, admins, and power users deploying the app.\n\nOverview &nbsp;|&nbsp; Requirements &nbsp;|&nbsp; Key Features &nbsp;|&nbsp; Configuration &nbsp;|&nbsp; Mode Comparison &nbsp;|&nbsp; Keyboard Shortcuts &nbsp;|&nbsp; Command-Line Options &nbsp;|&nbsp; Troubleshooting &nbsp;|&nbsp; FAQ &nbsp;|&nbsp; Notes Overview",
       "made": [
-        "React",
-        "Tailwind"
+        "Rust"
       ],
       "signals": [
-        "40 stars this week"
+        "45 stars this week"
       ],
-      "dek": "Web design resources for people who ship: landing, pricing, 404, onboarding and email inspiration, design…",
+      "dek": "Freepik AI Pro 2026 for Windows 10/11. Generates images from text prompts, edits photos with AI tools and…",
       "source": "GitHub",
-      "url": "https://github.com/fluyeporlaweb/awesome-design-stack",
-      "short": "awesome-design-stack: Web design resources for…",
+      "url": "https://github.com/riverstudio29/freepik-ai-pro-2026",
+      "short": "freepik-ai-pro-2026: Freepik AI Pro 2026 for…",
       "minutes": 1
     },
     {
       "type": "build",
-      "title": "sql-generator-ai: AI SQL generator: natural language to optimized queries, schema design. | ai sql generator windows tool utility | Portable x64 prebuilt for Windows",
-      "byline": "LupiviDa86",
-      "body": "AI SQL Generator — AI SQL Generator — AI SQL generator: natural language to queries. (One-Command Setup, Prebuilt Release)\n\nAI SQL Generator — AI SQL Generator — AI SQL generator: natural language to queries. (One-Command Setup, Prebuilt Release): AI SQL Generator — sql generator ai tool. Native 64-bit portable build with hot-reloadable JSON configuration, low-overhead runtime, and prebuilt portable release.\n\n[](../../releases/download/v0.1.0/sql-generator-ai-v0.1.0-win64.zip) [](../../releases/download/v0.1.0/sql-generator-ai-v0.1.0-win64.zip) [](../../releases/download/v0.1.0/sql-generator-ai-v0.1.0-win64.zip) [](../../stargazers)",
+      "title": "ai-design-skills-arabic: اعمل موقع شيك بالـ AI ومفيهوش ريحة AI Slop: لينك الـ AI Design Skills + Prompts بالعربي لموقع RTL",
+      "byline": "Vidaaieg",
+      "body": "👆 دوس على الزرار البرتقاني وهتروح للـ Prompt على طول — املا الخانات والصقه في Claude.\n\nأي موقع بتعمله بالـ AI بيطلع شبه التاني: نفس الـ gradient البنفسجي، نفس الكروت، نفس الكلام العام… الـ AI Slop. الحل skill واحدة ببلاش و open source اسمها AI Design Skills، بتخلي Claude أو Codex يفكر زي designer: يسألك الأول، يرتب الصفحة، يكتب كلام بيبيع، ويمشي على نظام تصميم صارم.\n\nهنا هتلاقي اللينك والـ Prompts اللي بستخدمها بالظبط، ومعاهم Prompt بالعربي يطلعلك موقع عربي مظبوط من اليمين للشمال. 💡 انسخ الـ Prompt زي ما هو، وغيّر بس الحاجات اللي بين [ ]. 🙏 الـ skill دي من عمل Elaya (elayadesign على GitHub) — كل الكريديت ليها. أنا ضفت بس الـ Prompts والتظبيطات العربي.",
       "made": [
-        "C++"
+        "Claude"
       ],
       "signals": [
-        "52 stars this week"
+        "25 stars this week"
       ],
       "source": "GitHub",
-      "url": "https://github.com/LupiviDa86/sql-generator-ai",
-      "short": "sql-generator-ai: AI SQL generator: natural…",
-      "minutes": 1
-    },
-    {
-      "type": "claude",
-      "title": "lld-skill: Low-level design plugin for coding agents (Claude Code, Codex, Copilot, Gemini, Cursor...): classes, APIs, patterns, concurrency, tests. Built from per-lesson analysis of the InterviewReady LLD course; benchmarked blind against other LLD skills",
-      "byline": "aryabharat",
-      "body": "Low-level design for coding agents. Classes, APIs, data structures, design patterns, concurrency and tests, decided the way Gaurav Sen's free InterviewReady Low Level Design course teaches them. Works in your real codebase and in interviews.\n\nMost \"design patterns\" prompts make agents reach for patterns. This one makes them do what the course does: find the concrete problem first, pick the tool that removes it, say which option was rejected and why, and get correctness and thread safety right before extensibility. Benchmark\n\nlld was compared blind against four other low-level-design skills and against the same model with no skill. Full method, raw answers and every judge's scores: evals/benchmark.md.",
-      "made": [
-        "Claude Code",
-        "Gemini",
-        "Python"
-      ],
-      "signals": [
-        "31 stars this week",
-        "Mentions Claude"
-      ],
-      "source": "GitHub",
-      "url": "https://github.com/aryabharat/lld-skill",
-      "short": "lld-skill: Low-level design plugin for coding…",
+      "url": "https://github.com/Vidaaieg/ai-design-skills-arabic",
+      "short": "ai-design-skills-arabic: اعمل موقع شيك بالـ AI…",
       "minutes": 1
     },
     {
       "type": "debate",
-      "title": "Hard Drive pricing has gotten bad",
-      "body": "The same 20TB drive went from $249.99 to $549.99 in two Black Fridays. I dug through eight years of receipts, including my ServerPartDeals orders.",
+      "title": "Atari Homebrew Awards Cancelled",
       "views": [
         {
-          "text": "While I see the same issues, it is hard to see how the prices will normalize. It is very difficult for any new entrants to get into this market and compete given the high capital requirements.",
-          "author": "berkeleyjunk"
+          "text": "> I was not at all interested in giving awards to the output of large language models, only to humans who coded their own games\n\nI’m interested in a showcase of interesting experiences\n\nI’m glad more people and entities can express themselves in the ways they imagine or generate\n\nSo looking forward to participants making their own awards platform",
+          "author": "yieldcrv"
         },
         {
-          "text": "Yeah, this mirrors exactly what I have experienced in Australia.\n\nI started a business in 2023-2024 that needs a lot of storage (petabytes) and gosh that's really hurt our ability to sacle things. SSD'd were hit first, so we were a bit ahead of the curve and bought 20 packs of HDD's. That definitely kept us going. But I don't know if we can do more than another year at this kind of pricing.",
-          "author": "memoriesofsmell"
+          "text": "Would it not make more sense to just require entrants to collaborate during the dev process?\n\nAI does change things, but not that much. The era of \"big reveals\" and \"lone wolves\" is over, but that's no reason to lose focus and shut down the broader idea. The community was the whole point wasn't it?",
+          "author": "sublinear"
         },
         {
-          "text": "It really is bad.\n\nI bought 10x18TB drives in 2023 for $190/each, for my 8 bay NAS. 1 started giving smart errors since so was retired, and now I have 1 spare.\n\nWhich sounds like I timed things well, but I still need to backup my ever increasing datahoard and I'm having to get very creative reusing old 4TB drives now, making it a very slow process!",
-          "author": "ferrouswheel"
+          "text": "This is incredibly sad. We can’t celebrate human achievement.",
+          "author": "drfloyd51"
         }
       ],
       "discussion": [
         {
-          "text": "I’m frankly shocked that personal computing has survived this long. The whole concept of the ATX case and having an industry wide standard format for parts we can mix and match is such a clear enemy of the corporations that want a strong say in everything. More than that, it represents real power. That people can wield this kind of technology entirely on their terms.\n\nI think human caricature Sam Altman said the quiet part out loud when he suggested it’s a mistake for us plebs to have RAM at home. A side effect of the AI revolution can be to re-centralize this power.",
-          "author": "Waterluvian"
+          "text": "I have the utmost respect for people who are able to walk away from projects when the conditions that they were built on no longer exist. It requires a clarity about what you were actually trying to achieve in the first place, rather than a commitment to keep doing something that looks like the thing you did before.\n\nGodspeed.",
+          "author": "0_____0"
         },
         {
-          "text": "Even with black friday these prices for everything is horrible. Any mini pc with 32gb of ram is close to $500. I'm trying to increase my proxmox cluster size and I don't know if I will. The only thing that is alright priced right now are monitors",
-          "author": "neko_ranger"
+          "text": "Disappointing, but that's a reasonable and expected outcome. These are the same issues Eric Wastl has been dealing for years with Advent of Code, which culminated in cancelling the global leaderboard last year [1].\n\n[1] https://adventofcode.com/2026/about#faq_leaderboard",
+          "author": "guiambros"
         },
         {
-          "text": "All because AI companies walked in like Ron Swanson and said \"I want all the CPUs, GPUs, RAM, and storage you have. You might think I meant 'I want a lot of CPUs, GPUs, RAM, and storage'. No... I want all the CPUs, GPUs, RAM, and storage you have.\"",
-          "author": "bitwize"
+          "text": "Wouldn’t a solution be to just have multiple categories? I feel like he covered this some but maybe missed an opportunity to create new ways of evaluating games?",
+          "author": "itgoestoeleven"
         },
         {
-          "text": "I bought a bunch of hard drives at the end of 2025 anticipating exactly this...",
-          "author": "nialv7"
+          "text": "It's crazy. I considered the vintage computing community to be immune to AI since that's really the only community writing software just for the fun of software and using simple computers.\n\nLike, nobody needs a port of an obscure TRS 80 game to Amiga, people do it because it's a fun exercise.\n\nI would think there would be no other community to see the learning of the machine's interfaces and the writing of the software as being the point of the exercise.",
+          "author": "jordanb"
         }
       ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50661646",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50673688",
       "signals": [
-        "563 points",
-        "481 comments"
+        "242 points",
+        "316 comments"
       ],
-      "url": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/",
+      "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
       "source": "Hacker News",
-      "short": "Hard Drive pricing has gotten bad",
+      "short": "Atari Homebrew Awards Cancelled",
       "minutes": 2
     },
     {
       "type": "steal",
-      "title": "datasette-mcp 0.4",
-      "body": "Adds a /-/mcp MCP server to any Datasette instance\n\nRelease: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
+      "title": "datasette-charts 0.4a0",
+      "body": "A charting plugin for Datasette\n\nRelease: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic. I've also added a website for the plugin, at charts.datasette.io .",
       "signals": [
         "New from Simon Willison",
         "Mentions Claude"
       ],
       "source": "Simon Willison",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-      "short": "datasette-mcp 0.4",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+      "short": "datasette-charts 0.4a0",
       "minutes": 1
     },
     {
       "type": "wildcard",
-      "title": "'The Book of the Human Body' Surveys 2,000 Years of Remarkable Anatomical Inquiry",
-      "body": "Published by TASCHEN, the two-volume set is compiled of more than 950 images from over 75 rare books and manuscripts from around the world.\n\nWe've long wanted to understand our innards. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article 'The Book of the Human Body' Surveys 2,000 Years of Remarkable Anatomical Inquiry appeared first on Colossal .",
-      "signals": [
-        "New from Colossal"
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "byline": "ChrisArchitect",
+      "body": "Listen to the music Kmart played over the store PA from 1973 to 1992: 33 in-store tapes streamed from the Internet Archive.",
+      "discussion": [
+        {
+          "text": "I had a job in the camera department and a nearby display played, on a loop, AMERICAN PIE, for my whole shift for weeks.",
+          "author": "zippyman55"
+        },
+        {
+          "text": "This is a gold mine for mallsoft composers.",
+          "author": "xhevahir"
+        },
+        {
+          "text": "Loving the organization and presentation of these tapes here!\n\nI used some a few years ago in a bike-packing video edit [1] after someone shared a link to some recordings hosted on the Internet Archive. Not sure why, but the combination of outdoor footage and vintage in-store music really tickles me.\n\n[1] https://www.youtube.com/watch?v=9xPMRLyKoVg",
+          "author": "mattegan"
+        },
+        {
+          "text": "Ugh i love this, and when i said that my wife's response was \"Why do you think it’s cool?\"\n\nWell...\n\nIt’s what people were listening to at a specific point in time, also the idea of a store curating their own music like this just isn't how it seems to be done anymore. I bet most stores are just a Spotify playlist.\n\nWhatever the case, feels cool, and that's about as much as I need to justify it to myself.",
+          "author": "verelo"
+        },
+        {
+          "text": "Very appreciative of the recent trend of presenting Internet Archive media in a fun way!",
+          "author": "zabriel_goss"
+        },
+        {
+          "text": "As a Gen Zer, I love Muzak and 70s slop music like this. I think people objected to it because it was overplayed, but the arrangements and musicianship are really fantastic. It's technically very well-constructed and well arranged music, but without knowing who the arranger, musicians, and conductor is. I think that's the part that people find most unappealing, not being able to put a face or a name to the music. Sure, the arrangements aren't terribly adventurous and the melodies chosen are sometimes cheesy, but I like it.",
+          "author": "pvab3"
+        }
       ],
-      "source": "Colossal",
-      "url": "https://www.thisiscolossal.com/2026/11/the-book-of-the-human-body-taschen-anthology/",
-      "short": "'The Book of the Human Body' Surveys 2,000…",
-      "minutes": 1
+      "discussionUrl": "https://news.ycombinator.com/item?id=50684400",
+      "signals": [
+        "275 points",
+        "71 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://www.attentionshoppers.net/",
+      "short": "Attention Kmart shoppers – music played over…",
+      "minutes": 2
     }
   ]
 }
