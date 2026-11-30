@@ -1,0 +1,155 @@
+{
+  "edition": 12,
+  "date": "2026-11-30",
+  "dateLabel": "Monday 30 Nov",
+  "minutes": 7,
+  "generatedAt": "2026-11-30T10:40:15.037Z",
+  "stories": [
+    {
+      "type": "build",
+      "title": "unprompted: Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents",
+      "byline": "mocasus",
+      "body": "What is /unprompted? · Before & After · X-Ray Anatomy · 6 Archetypes · CLI & MCP Gates · Install · Guide · Bahasa Indonesia\n\n[](https://github.com/mocasus/unprompted/releases) [](https://github.com/mocasus/unprompted/actions/workflows/ci.yml) [](package.json) [](https://agentskills.io) [](package.json) [](LICENSE)\n\nLeft unguided, almost every AI coding agent converges on the same statistical average: indigo-to-pink neon gradients, glowing blur orbs, four-point sparkle badges, three identical rounded-2xl shadow cards, low-contrast grey forms, clipped mobile tables, and comments that narrate every line of code.",
+      "made": [
+        "MCP",
+        "JavaScript"
+      ],
+      "signals": [
+        "460 stars this week"
+      ],
+      "dek": "Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents",
+      "source": "GitHub",
+      "url": "https://github.com/mocasus/unprompted",
+      "short": "unprompted: Universal anti-slop web design…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "byline": "bifftastic",
+      "body": "Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened behind closed doors at MIT CSAIL, with NIST’s post-quantum standards specialist…",
+      "discussion": [
+        {
+          "text": "People are loosing their minds over this over on X. It's likely to be building on, or similar work to, Anthropic's July blog on 'discovering cryptographic weaknesses with Claude'. Useful work, but not the end of the world. https://www.anthropic.com/research/discovering-cryptographic...",
+          "author": "krisbolton"
+        },
+        {
+          "text": "If I'm understanding the thread, the problems are in the quantum cryptography algorithms, not in the classical cryptography. That is a much milder problem IMHO - I remain convinced quantum breaking of classical cryptography is very very far away if it'll ever be possible and have maintained the position for a while that quantum cryptography is too new and unproven to be relied upon.",
+          "author": "vlovich123"
+        },
+        {
+          "text": "Some interesting information (if mostly gossip), up to:\n\n> crypto, for now, is safe\n\nThen the second half goes full speed into speculative AI hysteria.",
+          "author": "negura"
+        },
+        {
+          "text": "Which area of cryptanalysis? Public key Crypto (PKC) or symmetric. If PKC, what kind of specific problems?",
+          "author": "raincom"
+        },
+        {
+          "text": "Lmao.\n\nBuried in https://scottaaronson.blog/?p=10387 :\n\nlabs will soon release a major breakthrough in theoretical cryptanalysis\n\nthen later, walking it back:\n\nUpdate: Twitter discourse on this post be like: “BREAKING—AARONSON NOW SAYS HE HAS ‘SPECIFIC INFORMATION’ THAT LABS ARE SITTING ON ‘MAJOR BREAKTHROUGH’ IN CRYPTANALYSIS”\n\nZero patience or understanding for humor, for irony\n\nHm.",
+          "author": "slacktivism123"
+        },
+        {
+          "text": "The post he linked to is a lot less hyperbolic: https://x.com/Vinod_MIT/status/2127039884200468856\n\nBasically, he thinks people should use Claude to stress test cryptography.",
+          "author": "janalsncm"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50691466",
+      "signals": [
+        "454 points",
+        "394 comments",
+        "Mentions Claude"
+      ],
+      "source": "Hacker News",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "short": "Anthropic has made a major breakthrough in…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "image-line-sytrus: Image Line Sytrus: hybrid FM and subtractive synthesizer plugin for Windows 10/11, with six-operator FM engine, drawable envelope and LFO curves, per-part effect racks and harmonic oscillator editing for sound design and electronic music production",
+      "byline": "quietbig",
+      "body": "Image Line Sytrus - FM Synthesizer Workstation for Windows 10/11\n\nSytrus is a hybrid FM, subtractive and additive synthesizer used by sound designers and producers to build patches through a modular matrix, drawn envelopes and harmonic editors. This page documents requirements, patch configuration paths, engine modes, shortcuts, CLI flags and Windows troubleshooting.\n\nOverview &nbsp;|&nbsp; Requirements &nbsp;|&nbsp; Key Features &nbsp;|&nbsp; Configuration &nbsp;|&nbsp; Engine Comparison &nbsp;|&nbsp; Keyboard Shortcuts &nbsp;|&nbsp; Command-Line Options &nbsp;|&nbsp; Troubleshooting &nbsp;|&nbsp; FAQ &nbsp;|&nbsp; Notes Overview",
+      "made": [
+        "Rust"
+      ],
+      "signals": [
+        "127 stars this week"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/quietbig/image-line-sytrus",
+      "short": "image-line-sytrus: Image Line Sytrus: hybrid…",
+      "minutes": 1
+    },
+    {
+      "type": "debate",
+      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "views": [
+        {
+          "text": "It happens in EU too! Yours truly was held in immigration jail in Slovakia 5 years ago for 36 hours for exactly the same reason. \"Residence permit which took way too long to renew in spite of being applied for renewal on the first day when it became legally possible - simple processing delay - which is still valid because of renewal status, but no one gave a fuck\".",
+          "author": "anovikov"
+        },
+        {
+          "text": ">the school had applied for a renewal of his H-1B visa with months to spare, as well as starting the process for a green card application, but processing dragged on until after his original visa expired in December 2025. The pending cases together allowed him to remain in the country, however.\n\npretty easy to determine what happened: a poorly coded system flagged his expired visa and forwarded his case to the ICE agents, no other checks made (if even possible to make those checks).",
+          "author": "GeoAtreides"
+        },
+        {
+          "text": "This is how an empire bites the dust and a new banana republic is born. Historic times.",
+          "author": "mbxy"
+        }
+      ],
+      "discussion": [
+        {
+          "text": "As someone that went to work academically in Europe. I can't figure it out why going to USA and being exposes to those risks is a sane/smart choice. Can anyone explain to me?\n\nI had my fare share of racist exposure in Europe too, but I never feared to be arrested/kidnapped/shot for whom I am, for how I looks like, etc.",
+          "author": "EDTM"
+        },
+        {
+          "text": "What’s the relevance of him being a “scientist”?",
+          "author": "avip"
+        },
+        {
+          "text": "Drug and gun culture is big no for many.\n\nEven software engineers are refusing to go there these days",
+          "author": "gsky"
+        },
+        {
+          "text": "He overstayed the original date of his H1-B visa, but was allowed to continue to work for an additional 240 days while his renewal application (since approved) was pending.\n\nIt seems that when his green card was denied during that period, ICE mistakenly thought he was illegally in the country either due to not checking the status of his pending renewal or by assuming his H1-B renewal was also denied.",
+          "author": "skew-aberration"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50686093",
+      "signals": [
+        "447 points",
+        "442 comments"
+      ],
+      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "source": "Hacker News",
+      "short": "'Enormous fear': Scientist shares arrest by…",
+      "minutes": 2
+    },
+    {
+      "type": "steal",
+      "title": "datasette-charts 0.5a0",
+      "body": "A charting plugin for Datasette\n\nRelease: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. Active over time , which detects start / end date pairs and uses them to determine how many records were active during different time periods. Here's a calendar heat map demo in Datasette Lite, showing the publish dates of releases in the Datasette package ecosystem.",
+      "signals": [
+        "New from Simon Willison"
+      ],
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+      "short": "datasette-charts 0.5a0",
+      "minutes": 1
+    },
+    {
+      "type": "wildcard",
+      "title": "Bigfoot Footprint Records Released: Here’s What We Know",
+      "byline": "Daniel McDermon",
+      "body": "In what may be the weightiest Bigfoot news of 2026, we learned last week about the release of several government documents with cryptid claims. The most...\n\nIn what may be the weightiest Bigfoot news of 2026, we learned last week about the release of several government documents with cryptid claims. The most significant are two U.S. Forest Service documents focused on a series of suspiciously large footprints reported in the Umatilla National Forest, straddling the border of northeast Oregon and southeast Washington. The first and most informative is a six-page report, filed in June of 1982 by Rodney L. Johnson, a wildlife biologist working for the Forest Service.",
+      "signals": [
+        "New from Atlas Obscura"
+      ],
+      "source": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/articles/bigfoot-footprint-records-released-here-s-what-we-know",
+      "short": "Bigfoot Footprint Records Released: Here’s…",
+      "minutes": 1
+    }
+  ]
+}

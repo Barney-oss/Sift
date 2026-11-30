@@ -1,141 +1,155 @@
 {
-  "edition": 11,
-  "date": "2026-11-29",
-  "dateLabel": "Sunday 29 Nov",
+  "edition": 12,
+  "date": "2026-11-30",
+  "dateLabel": "Monday 30 Nov",
   "minutes": 7,
-  "generatedAt": "2026-11-29T09:29:56.550Z",
+  "generatedAt": "2026-11-30T10:40:15.037Z",
   "stories": [
     {
       "type": "build",
-      "title": "freepik-ai-pro-2026: Freepik AI Pro 2026 for Windows 10/11. Generates images from text prompts, edits photos with AI tools and upscales assets for design projects, all inside one desktop workspace",
-      "byline": "riverstudio29",
-      "body": "Freepik AI Pro 2026 - AI Image Generation and Editing Suite on Windows 10/11\n\nFreepik AI Pro 2026 is a desktop workspace for prompt-to-image generation, AI photo editing, and asset upscaling on Windows. This page documents requirements, configuration paths, comparison of generation modes, CLI flags, and fixes for common Windows 10/11 issues, aimed at designers, admins, and power users deploying the app.\n\nOverview &nbsp;|&nbsp; Requirements &nbsp;|&nbsp; Key Features &nbsp;|&nbsp; Configuration &nbsp;|&nbsp; Mode Comparison &nbsp;|&nbsp; Keyboard Shortcuts &nbsp;|&nbsp; Command-Line Options &nbsp;|&nbsp; Troubleshooting &nbsp;|&nbsp; FAQ &nbsp;|&nbsp; Notes Overview",
+      "title": "unprompted: Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents",
+      "byline": "mocasus",
+      "body": "What is /unprompted? · Before & After · X-Ray Anatomy · 6 Archetypes · CLI & MCP Gates · Install · Guide · Bahasa Indonesia\n\n[](https://github.com/mocasus/unprompted/releases) [](https://github.com/mocasus/unprompted/actions/workflows/ci.yml) [](package.json) [](https://agentskills.io) [](package.json) [](LICENSE)\n\nLeft unguided, almost every AI coding agent converges on the same statistical average: indigo-to-pink neon gradients, glowing blur orbs, four-point sparkle badges, three identical rounded-2xl shadow cards, low-contrast grey forms, clipped mobile tables, and comments that narrate every line of code.",
+      "made": [
+        "MCP",
+        "JavaScript"
+      ],
+      "signals": [
+        "460 stars this week"
+      ],
+      "dek": "Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents",
+      "source": "GitHub",
+      "url": "https://github.com/mocasus/unprompted",
+      "short": "unprompted: Universal anti-slop web design…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "byline": "bifftastic",
+      "body": "Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened behind closed doors at MIT CSAIL, with NIST’s post-quantum standards specialist…",
+      "discussion": [
+        {
+          "text": "People are loosing their minds over this over on X. It's likely to be building on, or similar work to, Anthropic's July blog on 'discovering cryptographic weaknesses with Claude'. Useful work, but not the end of the world. https://www.anthropic.com/research/discovering-cryptographic...",
+          "author": "krisbolton"
+        },
+        {
+          "text": "If I'm understanding the thread, the problems are in the quantum cryptography algorithms, not in the classical cryptography. That is a much milder problem IMHO - I remain convinced quantum breaking of classical cryptography is very very far away if it'll ever be possible and have maintained the position for a while that quantum cryptography is too new and unproven to be relied upon.",
+          "author": "vlovich123"
+        },
+        {
+          "text": "Some interesting information (if mostly gossip), up to:\n\n> crypto, for now, is safe\n\nThen the second half goes full speed into speculative AI hysteria.",
+          "author": "negura"
+        },
+        {
+          "text": "Which area of cryptanalysis? Public key Crypto (PKC) or symmetric. If PKC, what kind of specific problems?",
+          "author": "raincom"
+        },
+        {
+          "text": "Lmao.\n\nBuried in https://scottaaronson.blog/?p=10387 :\n\nlabs will soon release a major breakthrough in theoretical cryptanalysis\n\nthen later, walking it back:\n\nUpdate: Twitter discourse on this post be like: “BREAKING—AARONSON NOW SAYS HE HAS ‘SPECIFIC INFORMATION’ THAT LABS ARE SITTING ON ‘MAJOR BREAKTHROUGH’ IN CRYPTANALYSIS”\n\nZero patience or understanding for humor, for irony\n\nHm.",
+          "author": "slacktivism123"
+        },
+        {
+          "text": "The post he linked to is a lot less hyperbolic: https://x.com/Vinod_MIT/status/2127039884200468856\n\nBasically, he thinks people should use Claude to stress test cryptography.",
+          "author": "janalsncm"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50691466",
+      "signals": [
+        "454 points",
+        "394 comments",
+        "Mentions Claude"
+      ],
+      "source": "Hacker News",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "short": "Anthropic has made a major breakthrough in…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "image-line-sytrus: Image Line Sytrus: hybrid FM and subtractive synthesizer plugin for Windows 10/11, with six-operator FM engine, drawable envelope and LFO curves, per-part effect racks and harmonic oscillator editing for sound design and electronic music production",
+      "byline": "quietbig",
+      "body": "Image Line Sytrus - FM Synthesizer Workstation for Windows 10/11\n\nSytrus is a hybrid FM, subtractive and additive synthesizer used by sound designers and producers to build patches through a modular matrix, drawn envelopes and harmonic editors. This page documents requirements, patch configuration paths, engine modes, shortcuts, CLI flags and Windows troubleshooting.\n\nOverview &nbsp;|&nbsp; Requirements &nbsp;|&nbsp; Key Features &nbsp;|&nbsp; Configuration &nbsp;|&nbsp; Engine Comparison &nbsp;|&nbsp; Keyboard Shortcuts &nbsp;|&nbsp; Command-Line Options &nbsp;|&nbsp; Troubleshooting &nbsp;|&nbsp; FAQ &nbsp;|&nbsp; Notes Overview",
       "made": [
         "Rust"
       ],
       "signals": [
-        "45 stars this week"
-      ],
-      "dek": "Freepik AI Pro 2026 for Windows 10/11. Generates images from text prompts, edits photos with AI tools and…",
-      "source": "GitHub",
-      "url": "https://github.com/riverstudio29/freepik-ai-pro-2026",
-      "short": "freepik-ai-pro-2026: Freepik AI Pro 2026 for…",
-      "minutes": 1
-    },
-    {
-      "type": "build",
-      "title": "ai-design-skills-arabic: اعمل موقع شيك بالـ AI ومفيهوش ريحة AI Slop: لينك الـ AI Design Skills + Prompts بالعربي لموقع RTL",
-      "byline": "Vidaaieg",
-      "body": "👆 دوس على الزرار البرتقاني وهتروح للـ Prompt على طول — املا الخانات والصقه في Claude.\n\nأي موقع بتعمله بالـ AI بيطلع شبه التاني: نفس الـ gradient البنفسجي، نفس الكروت، نفس الكلام العام… الـ AI Slop. الحل skill واحدة ببلاش و open source اسمها AI Design Skills، بتخلي Claude أو Codex يفكر زي designer: يسألك الأول، يرتب الصفحة، يكتب كلام بيبيع، ويمشي على نظام تصميم صارم.\n\nهنا هتلاقي اللينك والـ Prompts اللي بستخدمها بالظبط، ومعاهم Prompt بالعربي يطلعلك موقع عربي مظبوط من اليمين للشمال. 💡 انسخ الـ Prompt زي ما هو، وغيّر بس الحاجات اللي بين [ ]. 🙏 الـ skill دي من عمل Elaya (elayadesign على GitHub) — كل الكريديت ليها. أنا ضفت بس الـ Prompts والتظبيطات العربي.",
-      "made": [
-        "Claude"
-      ],
-      "signals": [
-        "25 stars this week"
+        "127 stars this week"
       ],
       "source": "GitHub",
-      "url": "https://github.com/Vidaaieg/ai-design-skills-arabic",
-      "short": "ai-design-skills-arabic: اعمل موقع شيك بالـ AI…",
+      "url": "https://github.com/quietbig/image-line-sytrus",
+      "short": "image-line-sytrus: Image Line Sytrus: hybrid…",
       "minutes": 1
     },
     {
       "type": "debate",
-      "title": "Atari Homebrew Awards Cancelled",
+      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
       "views": [
         {
-          "text": "> I was not at all interested in giving awards to the output of large language models, only to humans who coded their own games\n\nI’m interested in a showcase of interesting experiences\n\nI’m glad more people and entities can express themselves in the ways they imagine or generate\n\nSo looking forward to participants making their own awards platform",
-          "author": "yieldcrv"
+          "text": "It happens in EU too! Yours truly was held in immigration jail in Slovakia 5 years ago for 36 hours for exactly the same reason. \"Residence permit which took way too long to renew in spite of being applied for renewal on the first day when it became legally possible - simple processing delay - which is still valid because of renewal status, but no one gave a fuck\".",
+          "author": "anovikov"
         },
         {
-          "text": "Would it not make more sense to just require entrants to collaborate during the dev process?\n\nAI does change things, but not that much. The era of \"big reveals\" and \"lone wolves\" is over, but that's no reason to lose focus and shut down the broader idea. The community was the whole point wasn't it?",
-          "author": "sublinear"
+          "text": ">the school had applied for a renewal of his H-1B visa with months to spare, as well as starting the process for a green card application, but processing dragged on until after his original visa expired in December 2025. The pending cases together allowed him to remain in the country, however.\n\npretty easy to determine what happened: a poorly coded system flagged his expired visa and forwarded his case to the ICE agents, no other checks made (if even possible to make those checks).",
+          "author": "GeoAtreides"
         },
         {
-          "text": "This is incredibly sad. We can’t celebrate human achievement.",
-          "author": "drfloyd51"
+          "text": "This is how an empire bites the dust and a new banana republic is born. Historic times.",
+          "author": "mbxy"
         }
       ],
       "discussion": [
         {
-          "text": "I have the utmost respect for people who are able to walk away from projects when the conditions that they were built on no longer exist. It requires a clarity about what you were actually trying to achieve in the first place, rather than a commitment to keep doing something that looks like the thing you did before.\n\nGodspeed.",
-          "author": "0_____0"
+          "text": "As someone that went to work academically in Europe. I can't figure it out why going to USA and being exposes to those risks is a sane/smart choice. Can anyone explain to me?\n\nI had my fare share of racist exposure in Europe too, but I never feared to be arrested/kidnapped/shot for whom I am, for how I looks like, etc.",
+          "author": "EDTM"
         },
         {
-          "text": "Disappointing, but that's a reasonable and expected outcome. These are the same issues Eric Wastl has been dealing for years with Advent of Code, which culminated in cancelling the global leaderboard last year [1].\n\n[1] https://adventofcode.com/2026/about#faq_leaderboard",
-          "author": "guiambros"
+          "text": "What’s the relevance of him being a “scientist”?",
+          "author": "avip"
         },
         {
-          "text": "Wouldn’t a solution be to just have multiple categories? I feel like he covered this some but maybe missed an opportunity to create new ways of evaluating games?",
-          "author": "itgoestoeleven"
+          "text": "Drug and gun culture is big no for many.\n\nEven software engineers are refusing to go there these days",
+          "author": "gsky"
         },
         {
-          "text": "It's crazy. I considered the vintage computing community to be immune to AI since that's really the only community writing software just for the fun of software and using simple computers.\n\nLike, nobody needs a port of an obscure TRS 80 game to Amiga, people do it because it's a fun exercise.\n\nI would think there would be no other community to see the learning of the machine's interfaces and the writing of the software as being the point of the exercise.",
-          "author": "jordanb"
+          "text": "He overstayed the original date of his H1-B visa, but was allowed to continue to work for an additional 240 days while his renewal application (since approved) was pending.\n\nIt seems that when his green card was denied during that period, ICE mistakenly thought he was illegally in the country either due to not checking the status of his pending renewal or by assuming his H1-B renewal was also denied.",
+          "author": "skew-aberration"
         }
       ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50673688",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50686093",
       "signals": [
-        "242 points",
-        "316 comments"
+        "447 points",
+        "442 comments"
       ],
-      "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
+      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
       "source": "Hacker News",
-      "short": "Atari Homebrew Awards Cancelled",
+      "short": "'Enormous fear': Scientist shares arrest by…",
       "minutes": 2
     },
     {
       "type": "steal",
-      "title": "datasette-charts 0.4a0",
-      "body": "A charting plugin for Datasette\n\nRelease: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic. I've also added a website for the plugin, at charts.datasette.io .",
+      "title": "datasette-charts 0.5a0",
+      "body": "A charting plugin for Datasette\n\nRelease: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. Active over time , which detects start / end date pairs and uses them to determine how many records were active during different time periods. Here's a calendar heat map demo in Datasette Lite, showing the publish dates of releases in the Datasette package ecosystem.",
       "signals": [
-        "New from Simon Willison",
-        "Mentions Claude"
+        "New from Simon Willison"
       ],
       "source": "Simon Willison",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-      "short": "datasette-charts 0.4a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+      "short": "datasette-charts 0.5a0",
       "minutes": 1
     },
     {
       "type": "wildcard",
-      "title": "Attention Kmart shoppers – music played over the store PA",
-      "byline": "ChrisArchitect",
-      "body": "Listen to the music Kmart played over the store PA from 1973 to 1992: 33 in-store tapes streamed from the Internet Archive.",
-      "discussion": [
-        {
-          "text": "I had a job in the camera department and a nearby display played, on a loop, AMERICAN PIE, for my whole shift for weeks.",
-          "author": "zippyman55"
-        },
-        {
-          "text": "This is a gold mine for mallsoft composers.",
-          "author": "xhevahir"
-        },
-        {
-          "text": "Loving the organization and presentation of these tapes here!\n\nI used some a few years ago in a bike-packing video edit [1] after someone shared a link to some recordings hosted on the Internet Archive. Not sure why, but the combination of outdoor footage and vintage in-store music really tickles me.\n\n[1] https://www.youtube.com/watch?v=9xPMRLyKoVg",
-          "author": "mattegan"
-        },
-        {
-          "text": "Ugh i love this, and when i said that my wife's response was \"Why do you think it’s cool?\"\n\nWell...\n\nIt’s what people were listening to at a specific point in time, also the idea of a store curating their own music like this just isn't how it seems to be done anymore. I bet most stores are just a Spotify playlist.\n\nWhatever the case, feels cool, and that's about as much as I need to justify it to myself.",
-          "author": "verelo"
-        },
-        {
-          "text": "Very appreciative of the recent trend of presenting Internet Archive media in a fun way!",
-          "author": "zabriel_goss"
-        },
-        {
-          "text": "As a Gen Zer, I love Muzak and 70s slop music like this. I think people objected to it because it was overplayed, but the arrangements and musicianship are really fantastic. It's technically very well-constructed and well arranged music, but without knowing who the arranger, musicians, and conductor is. I think that's the part that people find most unappealing, not being able to put a face or a name to the music. Sure, the arrangements aren't terribly adventurous and the melodies chosen are sometimes cheesy, but I like it.",
-          "author": "pvab3"
-        }
-      ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50684400",
+      "title": "Bigfoot Footprint Records Released: Here’s What We Know",
+      "byline": "Daniel McDermon",
+      "body": "In what may be the weightiest Bigfoot news of 2026, we learned last week about the release of several government documents with cryptid claims. The most...\n\nIn what may be the weightiest Bigfoot news of 2026, we learned last week about the release of several government documents with cryptid claims. The most significant are two U.S. Forest Service documents focused on a series of suspiciously large footprints reported in the Umatilla National Forest, straddling the border of northeast Oregon and southeast Washington. The first and most informative is a six-page report, filed in June of 1982 by Rodney L. Johnson, a wildlife biologist working for the Forest Service.",
       "signals": [
-        "275 points",
-        "71 comments"
+        "New from Atlas Obscura"
       ],
-      "source": "Hacker News",
-      "url": "https://www.attentionshoppers.net/",
-      "short": "Attention Kmart shoppers – music played over…",
-      "minutes": 2
+      "source": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/articles/bigfoot-footprint-records-released-here-s-what-we-know",
+      "short": "Bigfoot Footprint Records Released: Here’s…",
+      "minutes": 1
     }
   ]
 }
