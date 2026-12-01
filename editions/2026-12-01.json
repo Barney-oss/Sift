@@ -1,0 +1,168 @@
+{
+  "edition": 13,
+  "date": "2026-12-01",
+  "dateLabel": "Tuesday 1 Dec",
+  "minutes": 9,
+  "generatedAt": "2026-12-01T18:08:30.523Z",
+  "stories": [
+    {
+      "type": "claude",
+      "title": "screenbench: Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity",
+      "byline": "xintu1314",
+      "body": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for AI Coding Agents\n\nStop getting generic purple-gradient AI templates. Give Claude Code, Cursor, Codex, and Antigravity real multi-screen design tokens, reference flows, spring micro-motions, and click-to-annotate DOM feedback.\n\n[](https://screenbench.dev) [](https://screenbench.dev/studio/) [](https://www.npmjs.com/package/screenbench) [](./LICENSE)",
+      "made": [
+        "Claude Code",
+        "MCP",
+        "HTML"
+      ],
+      "signals": [
+        "109 stars this week",
+        "Mentions Claude"
+      ],
+      "dek": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
+      "source": "GitHub",
+      "url": "https://github.com/xintu1314/screenbench",
+      "short": "screenbench: Multi-Screen UI Design Systems &…",
+      "minutes": 1
+    },
+    {
+      "type": "claude",
+      "title": "GoModel – an open-source AI gateway – LiteLLM alternative",
+      "byline": "santiago-pl",
+      "body": "In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod. I'm grateful for the warm and enthusiastic reactions.\n\nToday GoModel has 145K+ docker pulls, 45+ contributors. Some companies decided to migrate from LiteLLM or OmniRoute.\n\nWait - what is AI gateway ? It's software for governing AI - you route all your traffic through it, and you can measure every dollar spend, observe every request, set-up budgets, rate limits, or block anything with guardrails. Also, with an AI gateway you can talk to all providers / models with one dialect - OpenAI-compatible API or Anthropic-compatible API.\n\nWhat did we ship since April ? MCP proxy, guardrails, plugin system, messages/Anthropic-compatible api, rate limits, LiteLLM migration command, 25+ new providers, early enterprise version, and more.\n\nThis year: - LiteLLM was compromised two times - PortkeyAI stopped maintaining the open-source project after being acquired by Palo Alto Networks - TensorZero stopped operating and return the money to investors\n\nI believe that there is still a huge need for a fast, reliable, AI gateway on the market. Also, I believe that GoModel is the fastest AI gateway on the market with a reasonable set of features as of today. I run an open-source self-reproducible benchmark. Some people ask about it during my first Show HN post (link below).\n\nIn comparison to LiteLLM:\n\n- 17x smaller docker image (23 MB vs 396 MB)\n\n- 26x lower p50 latency (gateway overhead)\n\n- consumes 23x less memory\n\nThere is still long way ahead, today I'd like to ask - what's stopping you from giving a chance to it in prod? I'd appreciate any feedback\n\nLinks:\n\nGitHub: https://github.com/ENTERPILOT/GoModel/\n\nApril thread: https://news.ycombinator.com/item?id=47849097\n\nBenchmark: https://github.com/ENTERPILOT/ai-gateway-reproducible-benchm...",
+      "made": [
+        "MCP"
+      ],
+      "discussion": [
+        {
+          "text": "How does something like this compare to agentgateway, which is built on envoy?",
+          "author": "qmarchi"
+        },
+        {
+          "text": "I've been following this project ever since the previous post. And while I won't use it right now, I'll keep an eye on this, once I have more local AI set up and I use more providers :)",
+          "author": "EDM115"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50715415",
+      "signals": [
+        "Show HN",
+        "26 points",
+        "4 comments",
+        "Mentions Claude"
+      ],
+      "source": "Hacker News",
+      "url": "https://gomodel.enterpilot.io/",
+      "short": "GoModel – an open-source AI gateway – LiteLLM…",
+      "minutes": 2
+    },
+    {
+      "type": "build",
+      "title": "adobe-firefly: Adobe Firefly: generative AI image creation tool for Windows 10/11, with text-to-image generation, generative fill, text effects and vector recoloring for marketing and social media design teams",
+      "byline": "orlovchinedu",
+      "body": "Adobe Firefly - Generative AI Artwork Suite for Windows 10/11\n\nA desktop client for prompt-driven image generation, generative fill, and canvas expansion, built for designers, social media creators, and studios producing client artwork. This page covers system requirements, feature behavior, configuration paths, CLI flags, shortcut bindings, and Windows-specific troubleshooting.\n\nOverview &nbsp;|&nbsp; Requirements &nbsp;|&nbsp; Key Features &nbsp;|&nbsp; Configuration &nbsp;|&nbsp; Mode Comparison &nbsp;|&nbsp; Keyboard Shortcuts &nbsp;|&nbsp; Command-Line Options &nbsp;|&nbsp; Troubleshooting &nbsp;|&nbsp; FAQ &nbsp;|&nbsp; Notes Overview",
+      "made": [
+        "Rust"
+      ],
+      "signals": [
+        "228 stars this week"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/orlovchinedu/adobe-firefly",
+      "short": "adobe-firefly: Adobe Firefly: generative AI…",
+      "minutes": 1
+    },
+    {
+      "type": "debate",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "body": "See also https://www.theguardian.com/technology/2026/nov/30/anthropic...\n\nhttps://scottaaronson.blog/?p=10405",
+      "views": [
+        {
+          "text": "He and another guy each published hashes of the title – one of them used SHA3, the other used SHA2-256 – just to prove to strangers on the internet that they really had exclusive access to the unreleased paper.\n\nThey should both understand that it's very possible to find the preimage when you know that it's the title of an academic paper within a narrow domain.\n\nBut these people are clout chasers and don't seem to have that level of cryptographic intuition.",
+          "author": "haakon"
+        },
+        {
+          "text": "My read on the whole situation:\n\n1. It's an interesting but far-off theoretical result that received far more attention than warranted. If a human discovered it, it would have not made any waves whatsoever.\n\n2. Perhaps unsurprisingly, the RSA-2048 rumor spread on Twitter by Elon Musk and his followers, and mentioned yesterday on HN, turned out to be dead wrong.\n\n3.",
+          "author": "humblefly"
+        },
+        {
+          "text": "This whole thing was very poorly handled, like previous Anthropic panics. I don’t understand how a company presumably so concerned about safety has such poor disclosure mechanics.",
+          "author": "cmovq"
+        }
+      ],
+      "discussion": [
+        {
+          "text": "My read on the whole situation:\n\n1. It's an interesting but far-off theoretical result that received far more attention than warranted. If a human discovered it, it would have not made any waves whatsoever.\n\n2. Perhaps unsurprisingly, the RSA-2048 rumor spread on Twitter by Elon Musk and his followers, and mentioned yesterday on HN, turned out to be dead wrong.\n\n3. More damningly, the whole HN news cycle was started by Scott Aaronson irresponsibly gossiping about AI apocalypse, and I think he should do some soul-searching after that (but probably won't).",
+          "author": "humblefly"
+        },
+        {
+          "text": "That's an amusing failure of applied cryptography for someone whose professional title is \"applied cryptography\".\n\n(I guess an LLM generated a dictionary of candidate word sequences, and it was small enough to brute-force?)",
+          "author": "peri-cl"
+        },
+        {
+          "text": "A paper from May at [1] claims a polynomial-time quantum algorithm costing 1.4 million physical qubits / 1400 logical qubits for attacking ML-KEM-1024 (and also attacking NTRU, Falcon, Hawk and similar lattice-based schemes). It's not the only paper in recent years that has claimed polynomial-time quantum attacks.[2] Even if earlier papers were rescinded due to errors, it appears that cryptographers are expecting to eventually find that ML-KEM-1024 etc won't live up to their intended goal of providing long duration protection against quantum computers?\n\nPerhaps Anthrophic have made further…",
+          "author": "dhx"
+        },
+        {
+          "text": "it will be funny if post quantum cyrpto is broken before quantum breaks traditional crypto.",
+          "author": "israrkhan"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50701252",
+      "signals": [
+        "555 points",
+        "766 comments",
+        "Mentions Claude"
+      ],
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "source": "Hacker News",
+      "short": "Cryptanalytic result from Anthropic: paper…",
+      "minutes": 2
+    },
+    {
+      "type": "steal",
+      "title": "How I use AI as a solo designer",
+      "body": "Hand-picked design links from November 30, 2026: AI product evolution: Self-driving software, A spec-first component authoring harness, and more.\n\nAI product evolution: Self-driving software, A spec-first component authoring harness.",
+      "signals": [
+        "New from HeyDesigner"
+      ],
+      "source": "HeyDesigner",
+      "url": "https://heydesigner.com/2026-11-30/",
+      "short": "How I use AI as a solo designer",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
+      "byline": "serpest",
+      "body": "AI fears grow as maker of Claude chatbot also delays next model to reduce safety threat",
+      "discussion": [
+        {
+          "text": "Comments moved to https://news.ycombinator.com/item?id=50701252 .",
+          "author": "dang"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50704044",
+      "signals": [
+        "55 points",
+        "1 comments",
+        "Mentions Claude"
+      ],
+      "source": "Hacker News",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "short": "Anthropic to announce it cracked…",
+      "minutes": 1
+    },
+    {
+      "type": "wildcard",
+      "title": "Fontaine de Barenton in Paimpont, France",
+      "body": "A cold spring in Brocéliande that seems to boil, said since the Middle Ages to summon storms when its water is poured on a stone.\n\nAround 1160, the Norman poet Wace described a fountain in the forest of Brocéliande: hunters would scoop up its water and splash it onto a nearby stone slab to make it rain. Wace was curious enough to make the trip himself. He found no marvel, no fairy, no storm, and summed up the outing in a famous couplet: he went there a fool, and came back a fool. His disappointment didn’t stop the legend. Chrétien de Troyes made the fountain the setting of Yvain, the Knight of the Lion, where pouring water on the stone unleashes a tempest and summons a black knight.",
+      "signals": [
+        "New from Atlas Obscura"
+      ],
+      "source": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/places/fontaine-de-barenton",
+      "short": "Fontaine de Barenton in Paimpont, France",
+      "minutes": 1
+    }
+  ]
+}

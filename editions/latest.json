@@ -1,154 +1,167 @@
 {
-  "edition": 12,
-  "date": "2026-11-30",
-  "dateLabel": "Monday 30 Nov",
-  "minutes": 7,
-  "generatedAt": "2026-11-30T10:40:15.037Z",
+  "edition": 13,
+  "date": "2026-12-01",
+  "dateLabel": "Tuesday 1 Dec",
+  "minutes": 9,
+  "generatedAt": "2026-12-01T18:08:30.523Z",
   "stories": [
     {
-      "type": "build",
-      "title": "unprompted: Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents",
-      "byline": "mocasus",
-      "body": "What is /unprompted? · Before & After · X-Ray Anatomy · 6 Archetypes · CLI & MCP Gates · Install · Guide · Bahasa Indonesia\n\n[](https://github.com/mocasus/unprompted/releases) [](https://github.com/mocasus/unprompted/actions/workflows/ci.yml) [](package.json) [](https://agentskills.io) [](package.json) [](LICENSE)\n\nLeft unguided, almost every AI coding agent converges on the same statistical average: indigo-to-pink neon gradients, glowing blur orbs, four-point sparkle badges, three identical rounded-2xl shadow cards, low-contrast grey forms, clipped mobile tables, and comments that narrate every line of code.",
+      "type": "claude",
+      "title": "screenbench: Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity",
+      "byline": "xintu1314",
+      "body": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for AI Coding Agents\n\nStop getting generic purple-gradient AI templates. Give Claude Code, Cursor, Codex, and Antigravity real multi-screen design tokens, reference flows, spring micro-motions, and click-to-annotate DOM feedback.\n\n[](https://screenbench.dev) [](https://screenbench.dev/studio/) [](https://www.npmjs.com/package/screenbench) [](./LICENSE)",
       "made": [
+        "Claude Code",
         "MCP",
-        "JavaScript"
+        "HTML"
       ],
       "signals": [
-        "460 stars this week"
+        "109 stars this week",
+        "Mentions Claude"
       ],
-      "dek": "Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents",
+      "dek": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
       "source": "GitHub",
-      "url": "https://github.com/mocasus/unprompted",
-      "short": "unprompted: Universal anti-slop web design…",
+      "url": "https://github.com/xintu1314/screenbench",
+      "short": "screenbench: Multi-Screen UI Design Systems &…",
       "minutes": 1
     },
     {
-      "type": "build",
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "byline": "bifftastic",
-      "body": "Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened behind closed doors at MIT CSAIL, with NIST’s post-quantum standards specialist…",
+      "type": "claude",
+      "title": "GoModel – an open-source AI gateway – LiteLLM alternative",
+      "byline": "santiago-pl",
+      "body": "In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod. I'm grateful for the warm and enthusiastic reactions.\n\nToday GoModel has 145K+ docker pulls, 45+ contributors. Some companies decided to migrate from LiteLLM or OmniRoute.\n\nWait - what is AI gateway ? It's software for governing AI - you route all your traffic through it, and you can measure every dollar spend, observe every request, set-up budgets, rate limits, or block anything with guardrails. Also, with an AI gateway you can talk to all providers / models with one dialect - OpenAI-compatible API or Anthropic-compatible API.\n\nWhat did we ship since April ? MCP proxy, guardrails, plugin system, messages/Anthropic-compatible api, rate limits, LiteLLM migration command, 25+ new providers, early enterprise version, and more.\n\nThis year: - LiteLLM was compromised two times - PortkeyAI stopped maintaining the open-source project after being acquired by Palo Alto Networks - TensorZero stopped operating and return the money to investors\n\nI believe that there is still a huge need for a fast, reliable, AI gateway on the market. Also, I believe that GoModel is the fastest AI gateway on the market with a reasonable set of features as of today. I run an open-source self-reproducible benchmark. Some people ask about it during my first Show HN post (link below).\n\nIn comparison to LiteLLM:\n\n- 17x smaller docker image (23 MB vs 396 MB)\n\n- 26x lower p50 latency (gateway overhead)\n\n- consumes 23x less memory\n\nThere is still long way ahead, today I'd like to ask - what's stopping you from giving a chance to it in prod? I'd appreciate any feedback\n\nLinks:\n\nGitHub: https://github.com/ENTERPILOT/GoModel/\n\nApril thread: https://news.ycombinator.com/item?id=47849097\n\nBenchmark: https://github.com/ENTERPILOT/ai-gateway-reproducible-benchm...",
+      "made": [
+        "MCP"
+      ],
       "discussion": [
         {
-          "text": "People are loosing their minds over this over on X. It's likely to be building on, or similar work to, Anthropic's July blog on 'discovering cryptographic weaknesses with Claude'. Useful work, but not the end of the world. https://www.anthropic.com/research/discovering-cryptographic...",
-          "author": "krisbolton"
+          "text": "How does something like this compare to agentgateway, which is built on envoy?",
+          "author": "qmarchi"
         },
         {
-          "text": "If I'm understanding the thread, the problems are in the quantum cryptography algorithms, not in the classical cryptography. That is a much milder problem IMHO - I remain convinced quantum breaking of classical cryptography is very very far away if it'll ever be possible and have maintained the position for a while that quantum cryptography is too new and unproven to be relied upon.",
-          "author": "vlovich123"
-        },
-        {
-          "text": "Some interesting information (if mostly gossip), up to:\n\n> crypto, for now, is safe\n\nThen the second half goes full speed into speculative AI hysteria.",
-          "author": "negura"
-        },
-        {
-          "text": "Which area of cryptanalysis? Public key Crypto (PKC) or symmetric. If PKC, what kind of specific problems?",
-          "author": "raincom"
-        },
-        {
-          "text": "Lmao.\n\nBuried in https://scottaaronson.blog/?p=10387 :\n\nlabs will soon release a major breakthrough in theoretical cryptanalysis\n\nthen later, walking it back:\n\nUpdate: Twitter discourse on this post be like: “BREAKING—AARONSON NOW SAYS HE HAS ‘SPECIFIC INFORMATION’ THAT LABS ARE SITTING ON ‘MAJOR BREAKTHROUGH’ IN CRYPTANALYSIS”\n\nZero patience or understanding for humor, for irony\n\nHm.",
-          "author": "slacktivism123"
-        },
-        {
-          "text": "The post he linked to is a lot less hyperbolic: https://x.com/Vinod_MIT/status/2127039884200468856\n\nBasically, he thinks people should use Claude to stress test cryptography.",
-          "author": "janalsncm"
+          "text": "I've been following this project ever since the previous post. And while I won't use it right now, I'll keep an eye on this, once I have more local AI set up and I use more providers :)",
+          "author": "EDM115"
         }
       ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50691466",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50715415",
       "signals": [
-        "454 points",
-        "394 comments",
+        "Show HN",
+        "26 points",
+        "4 comments",
         "Mentions Claude"
       ],
       "source": "Hacker News",
-      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-      "short": "Anthropic has made a major breakthrough in…",
-      "minutes": 1
+      "url": "https://gomodel.enterpilot.io/",
+      "short": "GoModel – an open-source AI gateway – LiteLLM…",
+      "minutes": 2
     },
     {
       "type": "build",
-      "title": "image-line-sytrus: Image Line Sytrus: hybrid FM and subtractive synthesizer plugin for Windows 10/11, with six-operator FM engine, drawable envelope and LFO curves, per-part effect racks and harmonic oscillator editing for sound design and electronic music production",
-      "byline": "quietbig",
-      "body": "Image Line Sytrus - FM Synthesizer Workstation for Windows 10/11\n\nSytrus is a hybrid FM, subtractive and additive synthesizer used by sound designers and producers to build patches through a modular matrix, drawn envelopes and harmonic editors. This page documents requirements, patch configuration paths, engine modes, shortcuts, CLI flags and Windows troubleshooting.\n\nOverview &nbsp;|&nbsp; Requirements &nbsp;|&nbsp; Key Features &nbsp;|&nbsp; Configuration &nbsp;|&nbsp; Engine Comparison &nbsp;|&nbsp; Keyboard Shortcuts &nbsp;|&nbsp; Command-Line Options &nbsp;|&nbsp; Troubleshooting &nbsp;|&nbsp; FAQ &nbsp;|&nbsp; Notes Overview",
+      "title": "adobe-firefly: Adobe Firefly: generative AI image creation tool for Windows 10/11, with text-to-image generation, generative fill, text effects and vector recoloring for marketing and social media design teams",
+      "byline": "orlovchinedu",
+      "body": "Adobe Firefly - Generative AI Artwork Suite for Windows 10/11\n\nA desktop client for prompt-driven image generation, generative fill, and canvas expansion, built for designers, social media creators, and studios producing client artwork. This page covers system requirements, feature behavior, configuration paths, CLI flags, shortcut bindings, and Windows-specific troubleshooting.\n\nOverview &nbsp;|&nbsp; Requirements &nbsp;|&nbsp; Key Features &nbsp;|&nbsp; Configuration &nbsp;|&nbsp; Mode Comparison &nbsp;|&nbsp; Keyboard Shortcuts &nbsp;|&nbsp; Command-Line Options &nbsp;|&nbsp; Troubleshooting &nbsp;|&nbsp; FAQ &nbsp;|&nbsp; Notes Overview",
       "made": [
         "Rust"
       ],
       "signals": [
-        "127 stars this week"
+        "228 stars this week"
       ],
       "source": "GitHub",
-      "url": "https://github.com/quietbig/image-line-sytrus",
-      "short": "image-line-sytrus: Image Line Sytrus: hybrid…",
+      "url": "https://github.com/orlovchinedu/adobe-firefly",
+      "short": "adobe-firefly: Adobe Firefly: generative AI…",
       "minutes": 1
     },
     {
       "type": "debate",
-      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "body": "See also https://www.theguardian.com/technology/2026/nov/30/anthropic...\n\nhttps://scottaaronson.blog/?p=10405",
       "views": [
         {
-          "text": "It happens in EU too! Yours truly was held in immigration jail in Slovakia 5 years ago for 36 hours for exactly the same reason. \"Residence permit which took way too long to renew in spite of being applied for renewal on the first day when it became legally possible - simple processing delay - which is still valid because of renewal status, but no one gave a fuck\".",
-          "author": "anovikov"
+          "text": "He and another guy each published hashes of the title – one of them used SHA3, the other used SHA2-256 – just to prove to strangers on the internet that they really had exclusive access to the unreleased paper.\n\nThey should both understand that it's very possible to find the preimage when you know that it's the title of an academic paper within a narrow domain.\n\nBut these people are clout chasers and don't seem to have that level of cryptographic intuition.",
+          "author": "haakon"
         },
         {
-          "text": ">the school had applied for a renewal of his H-1B visa with months to spare, as well as starting the process for a green card application, but processing dragged on until after his original visa expired in December 2025. The pending cases together allowed him to remain in the country, however.\n\npretty easy to determine what happened: a poorly coded system flagged his expired visa and forwarded his case to the ICE agents, no other checks made (if even possible to make those checks).",
-          "author": "GeoAtreides"
+          "text": "My read on the whole situation:\n\n1. It's an interesting but far-off theoretical result that received far more attention than warranted. If a human discovered it, it would have not made any waves whatsoever.\n\n2. Perhaps unsurprisingly, the RSA-2048 rumor spread on Twitter by Elon Musk and his followers, and mentioned yesterday on HN, turned out to be dead wrong.\n\n3.",
+          "author": "humblefly"
         },
         {
-          "text": "This is how an empire bites the dust and a new banana republic is born. Historic times.",
-          "author": "mbxy"
+          "text": "This whole thing was very poorly handled, like previous Anthropic panics. I don’t understand how a company presumably so concerned about safety has such poor disclosure mechanics.",
+          "author": "cmovq"
         }
       ],
       "discussion": [
         {
-          "text": "As someone that went to work academically in Europe. I can't figure it out why going to USA and being exposes to those risks is a sane/smart choice. Can anyone explain to me?\n\nI had my fare share of racist exposure in Europe too, but I never feared to be arrested/kidnapped/shot for whom I am, for how I looks like, etc.",
-          "author": "EDTM"
+          "text": "My read on the whole situation:\n\n1. It's an interesting but far-off theoretical result that received far more attention than warranted. If a human discovered it, it would have not made any waves whatsoever.\n\n2. Perhaps unsurprisingly, the RSA-2048 rumor spread on Twitter by Elon Musk and his followers, and mentioned yesterday on HN, turned out to be dead wrong.\n\n3. More damningly, the whole HN news cycle was started by Scott Aaronson irresponsibly gossiping about AI apocalypse, and I think he should do some soul-searching after that (but probably won't).",
+          "author": "humblefly"
         },
         {
-          "text": "What’s the relevance of him being a “scientist”?",
-          "author": "avip"
+          "text": "That's an amusing failure of applied cryptography for someone whose professional title is \"applied cryptography\".\n\n(I guess an LLM generated a dictionary of candidate word sequences, and it was small enough to brute-force?)",
+          "author": "peri-cl"
         },
         {
-          "text": "Drug and gun culture is big no for many.\n\nEven software engineers are refusing to go there these days",
-          "author": "gsky"
+          "text": "A paper from May at [1] claims a polynomial-time quantum algorithm costing 1.4 million physical qubits / 1400 logical qubits for attacking ML-KEM-1024 (and also attacking NTRU, Falcon, Hawk and similar lattice-based schemes). It's not the only paper in recent years that has claimed polynomial-time quantum attacks.[2] Even if earlier papers were rescinded due to errors, it appears that cryptographers are expecting to eventually find that ML-KEM-1024 etc won't live up to their intended goal of providing long duration protection against quantum computers?\n\nPerhaps Anthrophic have made further…",
+          "author": "dhx"
         },
         {
-          "text": "He overstayed the original date of his H1-B visa, but was allowed to continue to work for an additional 240 days while his renewal application (since approved) was pending.\n\nIt seems that when his green card was denied during that period, ICE mistakenly thought he was illegally in the country either due to not checking the status of his pending renewal or by assuming his H1-B renewal was also denied.",
-          "author": "skew-aberration"
+          "text": "it will be funny if post quantum cyrpto is broken before quantum breaks traditional crypto.",
+          "author": "israrkhan"
         }
       ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50686093",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50701252",
       "signals": [
-        "447 points",
-        "442 comments"
+        "555 points",
+        "766 comments",
+        "Mentions Claude"
       ],
-      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
       "source": "Hacker News",
-      "short": "'Enormous fear': Scientist shares arrest by…",
+      "short": "Cryptanalytic result from Anthropic: paper…",
       "minutes": 2
     },
     {
       "type": "steal",
-      "title": "datasette-charts 0.5a0",
-      "body": "A charting plugin for Datasette\n\nRelease: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. Active over time , which detects start / end date pairs and uses them to determine how many records were active during different time periods. Here's a calendar heat map demo in Datasette Lite, showing the publish dates of releases in the Datasette package ecosystem.",
+      "title": "How I use AI as a solo designer",
+      "body": "Hand-picked design links from November 30, 2026: AI product evolution: Self-driving software, A spec-first component authoring harness, and more.\n\nAI product evolution: Self-driving software, A spec-first component authoring harness.",
       "signals": [
-        "New from Simon Willison"
+        "New from HeyDesigner"
       ],
-      "source": "Simon Willison",
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
-      "short": "datasette-charts 0.5a0",
+      "source": "HeyDesigner",
+      "url": "https://heydesigner.com/2026-11-30/",
+      "short": "How I use AI as a solo designer",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
+      "byline": "serpest",
+      "body": "AI fears grow as maker of Claude chatbot also delays next model to reduce safety threat",
+      "discussion": [
+        {
+          "text": "Comments moved to https://news.ycombinator.com/item?id=50701252 .",
+          "author": "dang"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50704044",
+      "signals": [
+        "55 points",
+        "1 comments",
+        "Mentions Claude"
+      ],
+      "source": "Hacker News",
+      "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "short": "Anthropic to announce it cracked…",
       "minutes": 1
     },
     {
       "type": "wildcard",
-      "title": "Bigfoot Footprint Records Released: Here’s What We Know",
-      "byline": "Daniel McDermon",
-      "body": "In what may be the weightiest Bigfoot news of 2026, we learned last week about the release of several government documents with cryptid claims. The most...\n\nIn what may be the weightiest Bigfoot news of 2026, we learned last week about the release of several government documents with cryptid claims. The most significant are two U.S. Forest Service documents focused on a series of suspiciously large footprints reported in the Umatilla National Forest, straddling the border of northeast Oregon and southeast Washington. The first and most informative is a six-page report, filed in June of 1982 by Rodney L. Johnson, a wildlife biologist working for the Forest Service.",
+      "title": "Fontaine de Barenton in Paimpont, France",
+      "body": "A cold spring in Brocéliande that seems to boil, said since the Middle Ages to summon storms when its water is poured on a stone.\n\nAround 1160, the Norman poet Wace described a fountain in the forest of Brocéliande: hunters would scoop up its water and splash it onto a nearby stone slab to make it rain. Wace was curious enough to make the trip himself. He found no marvel, no fairy, no storm, and summed up the outing in a famous couplet: he went there a fool, and came back a fool. His disappointment didn’t stop the legend. Chrétien de Troyes made the fountain the setting of Yvain, the Knight of the Lion, where pouring water on the stone unleashes a tempest and summons a black knight.",
       "signals": [
         "New from Atlas Obscura"
       ],
       "source": "Atlas Obscura",
-      "url": "https://www.atlasobscura.com/articles/bigfoot-footprint-records-released-here-s-what-we-know",
-      "short": "Bigfoot Footprint Records Released: Here’s…",
+      "url": "https://www.atlasobscura.com/places/fontaine-de-barenton",
+      "short": "Fontaine de Barenton in Paimpont, France",
       "minutes": 1
     }
   ]
