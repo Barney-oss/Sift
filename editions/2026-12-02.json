@@ -1,0 +1,126 @@
+{
+  "edition": 14,
+  "date": "2026-12-02",
+  "dateLabel": "Wednesday 2 Dec",
+  "minutes": 6,
+  "generatedAt": "2026-12-01T21:59:31.684Z",
+  "stories": [
+    {
+      "type": "build",
+      "title": "Week Progress",
+      "body": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tools",
+      "made": [
+        "Claude Code"
+      ],
+      "signals": [
+        "New from Simon Willison",
+        "Mentions Claude"
+      ],
+      "dek": "Week Progress",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "short": "Week Progress",
+      "minutes": 1
+    },
+    {
+      "type": "debate",
+      "title": "People must remain in control of the future",
+      "body": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "views": [
+        {
+          "text": "> We propose two principles for shaping such standards:\n\n> First, there should be evolving limits on how smart superintelligence becomes relative to people.\n\n> Second, progress beyond successive capability thresholds should require demonstrating that sufficient safeguards are in place.\n\nI'm a closed-AI skeptic.",
+          "author": "tomrod"
+        },
+        {
+          "text": "The best line form The Matrix:\n\nAgent Smith: “I say your civilization, because as soon as we started thinking for you, it really became our civilization.”",
+          "author": "UltraSane"
+        },
+        {
+          "text": "I think this blog post embodies the dilemma pretty well. OpenAI believes that\n\n> First, there should be evolving limits on how smart superintelligence becomes relative to people ... [and] progress beyond successive capability thresholds should require demonstrating that sufficient safeguards are in place.\n\nand yet\n\n> We believe it is imperative to continue building smarter AI.",
+          "author": "maplet"
+        }
+      ],
+      "discussion": [
+        {
+          "text": "> We propose two principles for shaping such standards:\n\n> First, there should be evolving limits on how smart superintelligence becomes relative to people.\n\n> Second, progress beyond successive capability thresholds should require demonstrating that sufficient safeguards are in place.\n\nI'm a closed-AI skeptic. These feel like the same calls that have been made for several years now to create a default regulatory moat for the big providers, and building in the excuse that their provided tools are too powerful to be appropriately delivered.\n\nIf these things were true, Anthropic would not have…",
+          "author": "tomrod"
+        },
+        {
+          "text": "\"Our core belief is that AI should maximize human empowerment and ensure that [three] people remain in control of the future\"",
+          "author": "idlewords"
+        },
+        {
+          "text": "I'm extraordinarily uninterested in letting Sam Altman, Dario Amodei, Elon Musk or anyone of their ilk decide what the public has access too. They should be kept as far away from shaping any legislation as possible. Any collusion between them should be crushed, and they should be prosecuted and held accountable. There is no one on earth I trust less than these people. They do not have the public's interest at heart.",
+          "author": "unitedfirmware"
+        },
+        {
+          "text": "OpenAI advocating for closed AI, nothing new.",
+          "author": "gonzalohm"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50704063",
+      "signals": [
+        "306 points",
+        "466 comments"
+      ],
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "source": "Hacker News",
+      "short": "People must remain in control of the future",
+      "minutes": 2
+    },
+    {
+      "type": "steal",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "byline": "danvdb",
+      "body": "Across 30 days of coding-agent traffic, Claude lost 15.2% of its bill to 5 to 30 minute pauses. GPT lost 0.8%.",
+      "discussion": [
+        {
+          "text": "Requisite smarmy comment about how this is not an issue with local models.\n\nThere's even the ability to persist your kv cache to disk, so future session resumptions load back into context instantly without needing to do a full prefill ingestion by the LLM. (CachyLLaMA, iirc, not sure where the project is now)",
+          "author": "julianlam"
+        },
+        {
+          "text": "These AI written articles are exhaustingly long, and the #s included make it feel very scientific but are one offs for one person.\n\nIt's self-labelled as a 15m read and a human in the loop should recognize it's about 3m, tops. Here:\n\nLLM API context caches, by default, only last for 5 minutes on Anthropic and 30m on OpenAI.\n\nIf you use Claude, there's an hour cache for 2x the cost of the 5 minute one.\n\nIf you use OpenAI, there's a 12 hour cache for 2.5x the cost of the 30m one.\n\nFWIW, it's very Chicken Little / \"the sky is falling!!111!\": the idea is if you walked away for > 5m between every…",
+          "author": "refulgentis"
+        },
+        {
+          "text": "Neon really cooked with tamping down on the inane incomprehensible Claude slop huh? It's so damn annoying when they spew this poetic babbling gibberish.\n\nTDLR prompts are cached. Prompt cache hit == $. Cache miss == $$$$$$$. Claude ttl is 5 min. Codex ttl is 30 min. If u take longer than 5 min between turns then $$$$",
+          "author": "vikramkr"
+        },
+        {
+          "text": "Where can I find cache \"duration\" of different providers? I have never seen such information, despite it being a very big deal in cost estimation. Or maybe it's dynamic?",
+          "author": "theanonymousone"
+        },
+        {
+          "text": "just use deepseek\n\n10-100x cheaper is not something to sneeze at",
+          "author": "NooneAtAll5"
+        },
+        {
+          "text": "What helps: run agents in a VM so they can have full control and don’t need to wait for your approval. Firewall it from your local network.\n\nAnd start a new blank session with its own branch (and have the agent update the project readme) so you can restart without context.",
+          "author": "superjan"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50717029",
+      "signals": [
+        "280 points",
+        "120 comments",
+        "Mentions Claude"
+      ],
+      "source": "Hacker News",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "short": "Claude 5-minute prompt cache vs GPT 30-minute…",
+      "minutes": 2
+    },
+    {
+      "type": "wildcard",
+      "title": "For the Art and Culture Lover with a Kind Heart, Curious Mind, and Impeccable Taste",
+      "body": "Become a Colossal Member for just $75 (usually $100) and receive our limited-edition chromatic mug in time for holiday gifting.\n\nPerfect for giving, perfect for receiving. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article For the Art and Culture Lover with a Kind Heart, Curious Mind, and Impeccable Taste appeared first on Colossal .",
+      "signals": [
+        "New from Colossal"
+      ],
+      "source": "Colossal",
+      "url": "https://www.thisiscolossal.com/2026/12/colossal-membership-2026-holiday-promo/",
+      "short": "For the Art and Culture Lover with a Kind…",
+      "minutes": 1
+    }
+  ]
+}
