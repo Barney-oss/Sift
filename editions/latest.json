@@ -1,125 +1,176 @@
 {
-  "edition": 14,
-  "date": "2026-12-02",
-  "dateLabel": "Wednesday 2 Dec",
-  "minutes": 6,
-  "generatedAt": "2026-12-01T21:59:31.684Z",
+  "edition": 15,
+  "date": "2026-12-03",
+  "dateLabel": "Thursday 3 Dec",
+  "minutes": 9,
+  "generatedAt": "2026-12-02T23:24:35.845Z",
   "stories": [
     {
       "type": "build",
-      "title": "Week Progress",
-      "body": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tools",
+      "title": "drawio-design: Agent skill that draws editorial diagrams as native, editable draw.io files: 52 types, brand profiles, a checker and CLI export",
+      "byline": "MitchStares",
+      "body": "An agent skill that draws editorial diagrams as native, editable draw.io files.\n\n52 visual types · brand profiles · light and dark · a technical checker · PNG, SVG and PDF export\n\n[](https://github.com/MitchStares/drawio-design/actions/workflows/validate.yml) [](https://agentskills.io) [](LICENSE)",
       "made": [
-        "Claude Code"
+        "Python"
       ],
       "signals": [
-        "New from Simon Willison",
+        "102 stars this week"
+      ],
+      "dek": "Agent skill that draws editorial diagrams as native, editable draw.io files: 52 types, brand profiles, a…",
+      "source": "GitHub",
+      "url": "https://github.com/MitchStares/drawio-design",
+      "short": "drawio-design: Agent skill that draws…",
+      "minutes": 1
+    },
+    {
+      "type": "claude",
+      "title": "rpocket-AI-Coding-Agent-Toolkit: A powerful all-in-one AI Coding Agent toolkit for Claude Code, OpenAI Codex, and more. Get started in just a few clicks with a simple setup designed for effortless installation, flexible workflows, and smarter AI-powered development across any project",
+      "byline": "OrderfenSapphire65294",
+      "body": "A powerful all-in-one AI Coding Agent toolkit for Claude Code, OpenAI Codex, and more. Get started in just a few clicks with a simple setup designed for effortless installation, flexible workflows, and smarter AI-powered development across any project.",
+      "made": [
+        "Claude Code",
+        "HTML"
+      ],
+      "signals": [
+        "50 stars this week",
         "Mentions Claude"
       ],
-      "dek": "Week Progress",
-      "source": "Simon Willison",
-      "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
-      "short": "Week Progress",
+      "source": "GitHub",
+      "url": "https://github.com/OrderfenSapphire65294/rpocket-AI-Coding-Agent-Toolkit",
+      "short": "rpocket-AI-Coding-Agent-Toolkit: A powerful…",
       "minutes": 1
     },
     {
       "type": "debate",
-      "title": "People must remain in control of the future",
-      "body": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+      "body": "It is going to be difficult for anyone in the greater Washington DC area this week to escape Nvidia’ ...",
       "views": [
         {
-          "text": "> We propose two principles for shaping such standards:\n\n> First, there should be evolving limits on how smart superintelligence becomes relative to people.\n\n> Second, progress beyond successive capability thresholds should require demonstrating that sufficient safeguards are in place.\n\nI'm a closed-AI skeptic.",
-          "author": "tomrod"
+          "text": "So my understanding is these are low earth orbit satellites and they follow the sun. There is ample electricity, the environment is cool, there is ample space (all existing satellites are the equivalent to 3 planes over California) and a 10 ms connection to the Earth.",
+          "author": "nailer"
         },
         {
-          "text": "The best line form The Matrix:\n\nAgent Smith: “I say your civilization, because as soon as we started thinking for you, it really became our civilization.”",
-          "author": "UltraSane"
+          "text": "HN has clearly been missing something about this. It’s been slowly becoming more and more serious while all I’ve read here is “haha dumb”. Does somebody actually have some knowledge or insight? For a while people were saying it’s dumb because cooling, but radiative cooling works. Then because power, but solar panels work better in space. The part I can’t figure out is how it can possibly be cheaper, especially as processors keep improving quickly.",
+          "author": "kqp"
         },
         {
-          "text": "I think this blog post embodies the dilemma pretty well. OpenAI believes that\n\n> First, there should be evolving limits on how smart superintelligence becomes relative to people ... [and] progress beyond successive capability thresholds should require demonstrating that sufficient safeguards are in place.\n\nand yet\n\n> We believe it is imperative to continue building smarter AI.",
-          "author": "maplet"
+          "text": "> finding ways to cool the space-based data centers\n\nReads like:\n\n1. Send datacenter to space\n\n2. ...\n\n3. Profit",
+          "author": "skywal_l"
         }
       ],
       "discussion": [
         {
-          "text": "> We propose two principles for shaping such standards:\n\n> First, there should be evolving limits on how smart superintelligence becomes relative to people.\n\n> Second, progress beyond successive capability thresholds should require demonstrating that sufficient safeguards are in place.\n\nI'm a closed-AI skeptic. These feel like the same calls that have been made for several years now to create a default regulatory moat for the big providers, and building in the excuse that their provided tools are too powerful to be appropriately delivered.\n\nIf these things were true, Anthropic would not have…",
-          "author": "tomrod"
+          "text": "If they enter warp, they might get corrupted by chaos.",
+          "author": "dude250711"
         },
         {
-          "text": "\"Our core belief is that AI should maximize human empowerment and ensure that [three] people remain in control of the future\"",
-          "author": "idlewords"
+          "text": "Over the recent break, I was reading a CACM article on Space-Based Solar Power ( https://cacm.acm.org/news/space-based-solar-power-is-on-its-... ) - and towards the end of the article they talk about orbital population of satellites - their reasoning was:\n\n> they threaten the dark skies that optical astronomers need to scan the heavens, not least for potential incoming near-Earth asteroids\n\n> radio signals from these satellites can interfere with radio astronomy\n\n> end-of-life reentry of these satellites (they run out of fuel after five years) deposits aluminum oxide in the upper atmosphere…",
+          "author": "pncnmnp"
         },
         {
-          "text": "I'm extraordinarily uninterested in letting Sam Altman, Dario Amodei, Elon Musk or anyone of their ilk decide what the public has access too. They should be kept as far away from shaping any legislation as possible. Any collusion between them should be crushed, and they should be prosecuted and held accountable. There is no one on earth I trust less than these people. They do not have the public's interest at heart.",
-          "author": "unitedfirmware"
+          "text": "Negativity abounds in this thread, but my take is this:\n\nRegardless of what you think about Elon Musk or Jensen Huang, history has taught me not to count these guys out when they are facing seemingly insurmountable odds.\n\nWill be interested to see how this goes.",
+          "author": "wilkystyle"
         },
         {
-          "text": "OpenAI advocating for closed AI, nothing new.",
-          "author": "gonzalohm"
+          "text": "My tendencies towards post-apocalyptic, dystopian futures makes me think about how all of the AI/SI systems will be in space orbit along with space weapons aimed at the human population, who will be unable to do anything about it. We've launched our robot overlords into orbit and the resistance can't touch them. Nvidia and SpaceX collaborating on this, along with their horribly evil CEOs, only makes me more wary and scared.",
+          "author": "stuff4ben"
         }
       ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50704063",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50730556",
       "signals": [
-        "306 points",
-        "466 comments"
+        "246 points",
+        "708 comments"
       ],
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
       "source": "Hacker News",
-      "short": "People must remain in control of the future",
+      "short": "Nvidia Partners with SpaceX to Launch…",
       "minutes": 2
     },
     {
       "type": "steal",
-      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "byline": "danvdb",
-      "body": "Across 30 days of coding-agent traffic, Claude lost 15.2% of its bill to 5 to 30 minute pauses. GPT lost 0.8%.",
+      "title": "Simplicity, not ease (video)",
+      "body": "Hand-picked design links from December 2, 2026: Fragments, A love letter to the infinite canvas, Style in body is now valid HTML, and more.\n\nFragments, A love letter to the infinite canvas, Style in body is now valid HTML, The discipline of deletion.",
+      "signals": [
+        "New from HeyDesigner"
+      ],
+      "source": "HeyDesigner",
+      "url": "https://heydesigner.com/2026-12-02/",
+      "short": "Simplicity, not ease (video)",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "How we secure Figma's multiplayer agent platform",
+      "byline": "paulproteus",
+      "body": "Sandboxing untrusted code is familiar, but giving it authority to act on behalf of a user in a shared file isn’t. Here’s how we isolate and limit agents in Figma Make and the Figma agent.",
       "discussion": [
         {
-          "text": "Requisite smarmy comment about how this is not an issue with local models.\n\nThere's even the ability to persist your kv cache to disk, so future session resumptions load back into context instantly without needing to do a full prefill ingestion by the LLM. (CachyLLaMA, iirc, not sure where the project is now)",
-          "author": "julianlam"
-        },
-        {
-          "text": "These AI written articles are exhaustingly long, and the #s included make it feel very scientific but are one offs for one person.\n\nIt's self-labelled as a 15m read and a human in the loop should recognize it's about 3m, tops. Here:\n\nLLM API context caches, by default, only last for 5 minutes on Anthropic and 30m on OpenAI.\n\nIf you use Claude, there's an hour cache for 2x the cost of the 5 minute one.\n\nIf you use OpenAI, there's a 12 hour cache for 2.5x the cost of the 30m one.\n\nFWIW, it's very Chicken Little / \"the sky is falling!!111!\": the idea is if you walked away for > 5m between every…",
-          "author": "refulgentis"
-        },
-        {
-          "text": "Neon really cooked with tamping down on the inane incomprehensible Claude slop huh? It's so damn annoying when they spew this poetic babbling gibberish.\n\nTDLR prompts are cached. Prompt cache hit == $. Cache miss == $$$$$$$. Claude ttl is 5 min. Codex ttl is 30 min. If u take longer than 5 min between turns then $$$$",
-          "author": "vikramkr"
-        },
-        {
-          "text": "Where can I find cache \"duration\" of different providers? I have never seen such information, despite it being a very big deal in cost estimation. Or maybe it's dynamic?",
-          "author": "theanonymousone"
-        },
-        {
-          "text": "just use deepseek\n\n10-100x cheaper is not something to sneeze at",
-          "author": "NooneAtAll5"
-        },
-        {
-          "text": "What helps: run agents in a VM so they can have full control and don’t need to wait for your approval. Firewall it from your local network.\n\nAnd start a new blank session with its own branch (and have the agent update the project readme) so you can restart without context.",
-          "author": "superjan"
+          "text": "Love this type of post, just wish it had more detail!",
+          "author": "corybrown"
         }
       ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50717029",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50735274",
       "signals": [
-        "280 points",
-        "120 comments",
+        "17 points",
+        "1 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
+      "short": "How we secure Figma's multiplayer agent platform",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "byline": "jekude",
+      "body": "Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!",
+      "discussion": [
+        {
+          "text": "\"Recursive self-improvement is by far the most dangerous thing our species will ever do, \" ... no. AI people need to get outside touch grass. Or go bowling and talk to actual people.",
+          "author": "bluegatty"
+        },
+        {
+          "text": "Lol. Bro just want to play with shiny toys.",
+          "author": "0c3ca83"
+        },
+        {
+          "text": "> I also think it might just become super unpopular to keep releasing more and more advanced models, and the labs might worry that if they keep doing so, there will be some strong government reaction. I think we’re probably only a year or two away from AIs that can finally start to automate some white-collar jobs end to end, which, by the way, has not actually happened yet, as far as the data can tell.",
+          "author": "nemomarx"
+        },
+        {
+          "text": "I would say that one thing he states in the article is a potential weak point in his argument :\n\n> You have to do all this additional training and build additional environments for general-use capabilities, because the RSI loop inside Anthropic doesn’t require Claude to be really good at making animated videos or designing PowerPoints.\n\nIs this post training actually harmful to RSI loop training ?",
+          "author": "rafaelmn"
+        },
+        {
+          "text": "The biggest problem in AI is actually that everyone in it loves to dump their thoughts in 5k word pieces, or talk for hours around a point in podcasts. It's so pretentious. (Especially the overlap between lesswrong/rationalist and AI people are so so verbose). Entire philosophies can be condensed into small pieces, its very unproductive.\n\nDistilling your own thoughts is very needed if you talk about AI ethics. We need outside people and government and so on to understand us, we need to be better than this.",
+          "author": "MikhailTal"
+        },
+        {
+          "text": "Steelman argument: If the labs do have secret models, given the amount of funding they have and the obligations its definitely in their best interest (minus few reasons) to release it. But, they also have to ensure its safety and alignment which are becoming more important these days else that alone will create more issues financially with all the litigations and other consequences. Just from financial perspective it makes no sense to release something that is not aligned (to whatever standards they hold to).",
+          "author": "gizmodo59"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50735572",
+      "signals": [
+        "387 points",
+        "209 comments",
         "Mentions Claude"
       ],
       "source": "Hacker News",
-      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-      "short": "Claude 5-minute prompt cache vs GPT 30-minute…",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "short": "Anthropic and OpenAI should release their…",
       "minutes": 2
     },
     {
       "type": "wildcard",
-      "title": "For the Art and Culture Lover with a Kind Heart, Curious Mind, and Impeccable Taste",
-      "body": "Become a Colossal Member for just $75 (usually $100) and receive our limited-edition chromatic mug in time for holiday gifting.\n\nPerfect for giving, perfect for receiving. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article For the Art and Culture Lover with a Kind Heart, Curious Mind, and Impeccable Taste appeared first on Colossal .",
+      "title": "Orrido di Bellano in Bellano, Italy",
+      "body": "A series of stairs and walkways, anchored directly to the cliffside, guide visitors through a narrow gorge to a towering waterfall.\n\nThe Orrido is a narrow gorge carved by the River Pioverna as it flows toward Lake Como in the town of Bellano. Visitors walk along a pathway anchored to the side of the gorge as the raging torrent of water rushes below. Winding through the narrow canyon, the path eventually reaches the base of a 40-meter waterfall. At night, colored lights illuminate the pathway and gorge. Also at the site is a three-story pentagonal tower known as Cà del Diavol (House of the Devil), with frescoes of mythological figures and the devil inside.",
       "signals": [
-        "New from Colossal"
+        "New from Atlas Obscura"
       ],
-      "source": "Colossal",
-      "url": "https://www.thisiscolossal.com/2026/12/colossal-membership-2026-holiday-promo/",
-      "short": "For the Art and Culture Lover with a Kind…",
+      "source": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/places/orrido-di-bellano",
+      "short": "Orrido di Bellano in Bellano, Italy",
       "minutes": 1
     }
   ]
