@@ -1,176 +1,204 @@
 {
-  "edition": 15,
-  "date": "2026-12-03",
-  "dateLabel": "Thursday 3 Dec",
-  "minutes": 9,
-  "generatedAt": "2026-12-02T23:24:35.845Z",
+  "edition": 16,
+  "date": "2026-12-04",
+  "dateLabel": "Friday 4 Dec",
+  "minutes": 13,
+  "generatedAt": "2026-12-04T02:34:22.791Z",
   "stories": [
     {
-      "type": "build",
-      "title": "drawio-design: Agent skill that draws editorial diagrams as native, editable draw.io files: 52 types, brand profiles, a checker and CLI export",
-      "byline": "MitchStares",
-      "body": "An agent skill that draws editorial diagrams as native, editable draw.io files.\n\n52 visual types · brand profiles · light and dark · a technical checker · PNG, SVG and PDF export\n\n[](https://github.com/MitchStares/drawio-design/actions/workflows/validate.yml) [](https://agentskills.io) [](LICENSE)",
+      "type": "claude",
+      "title": "designtaste: Curated website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists",
+      "byline": "ethanplusai",
+      "body": "Curated website design inspiration for humans and the agents that build for them.\n\n274+ hand-picked websites in a fast, dark-studio gallery — paired with an open, zero-auth MCP server and shareable moodboard IDs so Cursor, Claude Code, Codex and ChatGPT can inspect real visual references while they build.\n\nWant to browse it live or connect your agent right now? designtaste.wtf is free, open, and needs no account.",
       "made": [
-        "Python"
+        "Claude Code",
+        "MCP",
+        "ChatGPT",
+        "JavaScript"
       ],
       "signals": [
-        "102 stars this week"
+        "37 stars this week",
+        "Mentions Claude"
       ],
-      "dek": "Agent skill that draws editorial diagrams as native, editable draw.io files: 52 types, brand profiles, a…",
+      "dek": "Curated website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard…",
       "source": "GitHub",
-      "url": "https://github.com/MitchStares/drawio-design",
-      "short": "drawio-design: Agent skill that draws…",
+      "url": "https://github.com/ethanplusai/designtaste",
+      "short": "designtaste: Curated website design…",
       "minutes": 1
     },
     {
       "type": "claude",
-      "title": "rpocket-AI-Coding-Agent-Toolkit: A powerful all-in-one AI Coding Agent toolkit for Claude Code, OpenAI Codex, and more. Get started in just a few clicks with a simple setup designed for effortless installation, flexible workflows, and smarter AI-powered development across any project",
-      "byline": "OrderfenSapphire65294",
-      "body": "A powerful all-in-one AI Coding Agent toolkit for Claude Code, OpenAI Codex, and more. Get started in just a few clicks with a simple setup designed for effortless installation, flexible workflows, and smarter AI-powered development across any project.",
+      "title": "cara-propria: Skill para Claude Code, Codex e Cursor que tira a cara de IA de qualquer interface: método, tokens, DESIGN.md e verificação no navegador",
+      "byline": "matheusmongarde",
+      "body": "A cara-propria é grátis para sempre. O pedágio é outro, e não custa nada:\n\n1. Seguir o @mongarde_ no X. 2. Cadastrar o seu projeto no ranking do mamaevireidev.com.br. 3. Dar uma força ao Clara Finance, projeto de um amigo (uma estrela já ajuda). 4. Dar uma olhada no deidegraca.com.br: lá estão os outros projetos abertos e o que eu vendo. 5. Entrar na comunidade do X no WhatsApp.\n\nPeça uma página para qualquer modelo e vem a mesma coisa: fundo branco, Inter, gradiente roxo-azul, três cards iguais com ícone colorido, todas as seções com o mesmo espaçamento, toda tela de painel virando \"4 KPIs + tabela\". Não é falta de talento do modelo. É que ninguém decidiu nada, então ele tira a média da internet.",
       "made": [
         "Claude Code",
-        "HTML"
+        "JavaScript"
       ],
       "signals": [
-        "50 stars this week",
+        "29 stars this week",
         "Mentions Claude"
       ],
       "source": "GitHub",
-      "url": "https://github.com/OrderfenSapphire65294/rpocket-AI-Coding-Agent-Toolkit",
-      "short": "rpocket-AI-Coding-Agent-Toolkit: A powerful…",
+      "url": "https://github.com/matheusmongarde/cara-propria",
+      "short": "cara-propria: Skill para Claude Code, Codex e…",
       "minutes": 1
     },
     {
+      "type": "build",
+      "title": "geefox: GeeFox, AI Agent 驱动的无代码可视化爬虫，一句话即可生成/修复/迭代爬虫工作流程，适用于数据采集、网页抓取和自动化测试。 / An AI agent-powered, no-code visual web scraper that generates, fixes, and iterates scraping workflows with a single natural language prompt, designed for data collection, web scraping, and automated testing",
+      "byline": "gee-fox",
+      "body": "GeeFox Desktop 是一款开箱即用的跨平台桌面应用，将 可视化流程编排画布、AI 对话式采集助手（GeeFox Agent）、真机与反检测浏览器执行引擎、定时调度引擎、全链路数据中心 与 企业级代理网络管理 融为一体，无需编写复杂脚本即可完成动态网页抓取、交互自动化、数据入库与定时监控。\n\n--- 目录 • 核心亮点 • 界面与功能全景 • 双主题可视化工作台：AI 协驾编辑与执行回放 • 流程管理与任务中心 • 计划任务调度与数据中心 • 代理网络池与多浏览器运行环境 • 下载与安装 • 软件使用指南 • 1. 配置浏览器运行环境 • 2. 准备代理网络（可选） • 3. 构建采集流程：AI 自动生成或可视化编排 • 4. 真机试跑与调试台逐节点排错 • 5. 运行任务与定时调度 • 6. 数据查看、去重缓存联动与外部投递 • 7. 自定义节点封装（.gfn）与工作区设置 • 常见问题与反馈 • 开源与商业许可\n\n--- 核心亮点 • 自然语言一键生成可运行流程：内置 GeeFox Agent，描述想抓取的站点与字段后，自动完成站点侦察、节点拼装、真机试跑、样本质量验收，并在试跑通过后生成可一键确认的定时方案卡片。 • 自由画布与结构化提取工作台：提供导航交互、条件分支、分页循环容器、CSS/XPath 多策略容错定位、结构化列表提取及增量去重节点，并支持实时高亮正在运行的节点与边。 • 任务全链路回放与调试台：每一次手动执行或定时下发的任务都会保留完整工作流快照、逐节点耗时、输入输出 JSON 与调试截图，支持浅色 / 深色双主题无损复盘。 • 开箱即用的双内核浏览器支持：桌面安装包已内嵌本地运行引擎与隔离的环境依赖，支持本机 Chrome、Edge、Chromium 以及带随机指纹抗风控能力的 CloakBrowser，同时支持 CDP 接管已登录会话。 • 企业级代理池与自动故障切换：统一管理 HTTP / HTTPS / SOCKS5 节点，提供多维度筛选、真实出口 IP / 地理归属 /…",
+      "made": [
+        "Python"
+      ],
+      "signals": [
+        "124 stars this week"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/gee-fox/geefox",
+      "short": "geefox: GeeFox, AI Agent…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "AI-rpocket-FPS-BOOSTER-MAIN: AI FPS Booster is a Windows optimization tool designed to improve FPS, enhance gameplay stability, reduce unnecessary background processes, and make your system more responsive, helping you get the most out of your hardware without intentionally sacrificing visual quality",
+      "byline": "RangerneDaring89150",
+      "body": "AI FPS Booster is a Windows optimization tool designed to improve FPS, enhance gameplay stability, reduce unnecessary background processes, and make your system more responsive, helping you get the most out of your hardware without intentionally sacrificing visual quality.",
+      "signals": [
+        "58 stars this week"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/RangerneDaring89150/AI-rpocket-FPS-BOOSTER-MAIN",
+      "short": "AI-rpocket-FPS-BOOSTER-MAIN: AI FPS Booster is…",
+      "minutes": 1
+    },
+    {
+      "type": "claude",
+      "title": "Pump Up – Build agentic workflows to grow your startup",
+      "byline": "pea",
+      "body": "Hello HN! We’re Leo and Mandeep, founders of Pump Up ( https://pumpup.com ).\n\nPump Up makes it easy to build fully agentic workflows, specifically for operators in early stage companies.\n\nWe have been running start-ups for fourteen years, as the founders of companies like Kivo (YC S13) and Datapane. This time around, we wanted to automate as much of our company as possible. So we took the playbooks we used to manually run across product, analytics, sales, and marketing, and tried to implement them as agents.\n\nWe initially tried to do this through chat agents like Claude, OpenClaw, and Grokbot, but got stuck in the same mess: scrolling through thousands of messages to find results, no visibility into hundreds of items in-flight, and trust in what was happening.\n\nAt the time, we were consulting with a few growth stage start-ups, helping them built agents in their ops and GTM teams. They had the same problem: they’d give 500 people Claude and end up with thousands of disparate chat sessions and no real automation.\n\nOn the other hand, we found legacy workflow tools like n8n weren’t nearly flexible enough to fully automate a process. They could run a fixed workflow with an occasional AI block, but couldn’t adapt and learn like an agent, and we’d end up babysitting an increasingly convoluted mess of blocks.\n\nWe built Pump Up to get the intelligence of an agent, with the visibility, concurrency, and durability of a workflow.\n\nYou describe an idea or repeat process in your company. Pump Up breaks down the process with you, and builds a team of “workflow agents”: agents which follow defined steps and improve over time.\n\nThese can handle 1 or 1M runs concurrently, with full visibility into each run’s status and history. Actions are written to an immutable audit log, so you can see what has happened, and your agents use this to improve their instructions/performance.\n\nChat is a terrible UI for working with lots of agents. So when they need approvals or info, they open tickets for you in a multiplayer inbox. This makes it easy for multiple people to work with lots of agent threads at once.\n\nWe also found that agents in the real world needed many of the components of traditional apps: reports, forms (to trigger runs or respond to agents), and tables (databases). Your Pump Up agents can use these primitives to build really rich experiences.\n\nYou can try it for free at https://pumpup.com , and we have shared the templates we use to run Pump Up ourselves: https://pumpup.com/marketplace\n\nSome of the things we’ve been using Pump Up for:\n\n* Metrics: Each week an agent pulls data from PostHog, Stripe, and Granola, and prefills a form based on YC’s start-up school questions to track growth and PMF; we confirm/edit, and then it builds a report tracking weekly progress\n\n* Product: An agent looks at our Granola calls and extracts user stories; these are reviewed in our Pump Up inbox, where we add context, and are written to our feature tracker.",
+      "made": [
+        "Claude"
+      ],
+      "discussion": [
+        {
+          "text": "congrats on the launch guys! checking out the grok integration for X search now... took some finagling because of the async nature of how grok returns the X results. maybe i'm doing something wrong. hopefully this run will work.",
+          "author": "carimura"
+        },
+        {
+          "text": "Congrats on the launch!\n\nI've been using Hermes on slack and tried building my own UI to run it on top because managing multiple Hermes profiles, work streams and agent workflows is just...a mess. And that's within my own OS. I can just imagine how that looks at scale within a company.\n\nLooking forward to trying pump up.",
+          "author": "ogiberstein"
+        },
+        {
+          "text": "Congrats on launch! Can external agents connect in and manage these automations or it’s gotta be the pump up agent ?",
+          "author": "henrino3"
+        },
+        {
+          "text": "Interesting, love the idea of a shared inbox for the agents much like a massive actionable feed. One concern, how do you handle agents processing 100s, 1000s and 10s of thousands of jobs that require a response or action in the shared inbox? Obviously one job could completely overwhelm and flood the inbox if you happen to have a viral event or particularly useful agent that finds issues that it needs to address.\n\nAnother question, are agents codable?",
+          "author": "Mark20Builds"
+        },
+        {
+          "text": "How are you tracking provenance as outputs evolve over time?",
+          "author": "cipherbasis"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50733032",
+      "signals": [
+        "Show HN",
+        "19 points",
+        "19 comments",
+        "Mentions Claude"
+      ],
+      "source": "Hacker News",
+      "url": "https://pumpup.com",
+      "short": "Pump Up – Build agentic workflows to grow your…",
+      "minutes": 4
+    },
+    {
       "type": "debate",
-      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
-      "body": "It is going to be difficult for anyone in the greater Washington DC area this week to escape Nvidia’ ...",
+      "title": "After a year of tinkering, my factory is finally running smoothly",
+      "body": "I've been working with software factories every day since I launched Gas Town on January 1st. It was arguably the first software factory in the world. I'm on my sixth factory now, having burned down the previous five. I've spent over half a trillion tokens. And even now there's a lot left to figure…",
       "views": [
         {
-          "text": "So my understanding is these are low earth orbit satellites and they follow the sun. There is ample electricity, the environment is cool, there is ample space (all existing satellites are the equivalent to 3 planes over California) and a 10 ms connection to the Earth.",
-          "author": "nailer"
+          "text": "this comment made me laugh\n\n> Soon he will achieve the fabled Class AbstractSingletonProxyFactoryBean",
+          "author": "cobbzilla"
         },
         {
-          "text": "HN has clearly been missing something about this. It’s been slowly becoming more and more serious while all I’ve read here is “haha dumb”. Does somebody actually have some knowledge or insight? For a while people were saying it’s dumb because cooling, but radiative cooling works. Then because power, but solar panels work better in space. The part I can’t figure out is how it can possibly be cheaper, especially as processors keep improving quickly.",
-          "author": "kqp"
+          "text": "I read the post (tweet? not sure what they’re called now), and as someone who idolized Steve Yegge for a very long time, I’m disillusioned with both what he’s advocating for and now my judgment of him.\n\nDo people actually want this?\n\n> I see this as the interaction model going of the future. \"I'll have my people talk to your people,\" a running gag in the 1980s, will become a reality in 2027, where everyone interacts through their agents.\n\n> Horrific? Maybe, but get used to it.",
+          "author": "gortok"
         },
         {
-          "text": "> finding ways to cool the space-based data centers\n\nReads like:\n\n1. Send datacenter to space\n\n2. ...\n\n3. Profit",
-          "author": "skywal_l"
+          "text": "The game developed by the Steve and others with the factory: https://play.ghosttrack.com/login\n\nWhich forces me to use Google SSO as the only option to play...",
+          "author": "darkwater"
         }
       ],
       "discussion": [
         {
-          "text": "If they enter warp, they might get corrupted by chaos.",
-          "author": "dude250711"
+          "text": "https://x.com/Pinboard/status/2127993612323668208",
+          "author": "blast"
         },
         {
-          "text": "Over the recent break, I was reading a CACM article on Space-Based Solar Power ( https://cacm.acm.org/news/space-based-solar-power-is-on-its-... ) - and towards the end of the article they talk about orbital population of satellites - their reasoning was:\n\n> they threaten the dark skies that optical astronomers need to scan the heavens, not least for potential incoming near-Earth asteroids\n\n> radio signals from these satellites can interfere with radio astronomy\n\n> end-of-life reentry of these satellites (they run out of fuel after five years) deposits aluminum oxide in the upper atmosphere…",
-          "author": "pncnmnp"
+          "text": "I read the post (tweet? not sure what they’re called now), and as someone who idolized Steve Yegge for a very long time, I’m disillusioned with both what he’s advocating for and now my judgment of him.\n\nDo people actually want this?\n\n> I see this as the interaction model going of the future. \"I'll have my people talk to your people,\" a running gag in the 1980s, will become a reality in 2027, where everyone interacts through their agents.\n\n> Horrific? Maybe, but get used to it. Demands on your own attention are going to increase dramatically, as people interact with you via their entourages.",
+          "author": "gortok"
         },
         {
-          "text": "Negativity abounds in this thread, but my take is this:\n\nRegardless of what you think about Elon Musk or Jensen Huang, history has taught me not to count these guys out when they are facing seemingly insurmountable odds.\n\nWill be interested to see how this goes.",
-          "author": "wilkystyle"
+          "text": "> I've spent over half a trillion tokens\n\nCalculating $1 per million tokens (which is far below any of Sonnet, Opus or Fable, looking at non-cached tokens) he managed to burn at least $500,000. That's not a lot as an investment, I get that part. I don't follow Steve or any of his outputs, what products has he managed to develop with this?\n\n> I see this as the interaction model going of the future. \"I'll have my people talk to your people,\" a running gag in the 1980s, will become a reality in 2027, where everyone interacts through their agents. Horrific?",
+          "author": "misterderpie"
         },
         {
-          "text": "My tendencies towards post-apocalyptic, dystopian futures makes me think about how all of the AI/SI systems will be in space orbit along with space weapons aimed at the human population, who will be unable to do anything about it. We've launched our robot overlords into orbit and the resistance can't touch them. Nvidia and SpaceX collaborating on this, along with their horribly evil CEOs, only makes me more wary and scared.",
-          "author": "stuff4ben"
+          "text": "I miss twitter being limited to 140 characters.",
+          "author": "RobotToaster"
         }
       ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50730556",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50736864",
       "signals": [
-        "246 points",
-        "708 comments"
+        "330 points",
+        "417 comments"
       ],
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
       "source": "Hacker News",
-      "short": "Nvidia Partners with SpaceX to Launch…",
+      "short": "After a year of tinkering, my factory is…",
       "minutes": 2
     },
     {
       "type": "steal",
-      "title": "Simplicity, not ease (video)",
-      "body": "Hand-picked design links from December 2, 2026: Fragments, A love letter to the infinite canvas, Style in body is now valid HTML, and more.\n\nFragments, A love letter to the infinite canvas, Style in body is now valid HTML, The discipline of deletion.",
+      "title": "Rebuilding the Metabase MCP server: lessons for MCP tool design",
+      "byline": "a_lesnenko",
+      "body": "Building an MCP server? Learn from our rebuild of the Metabase MCP server: fewer tools, edits instead of rewrites, and errors that tell the model how to fix them.",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50748452",
+      "signals": [
+        "11 points",
+        "0 comments",
+        "Mentions Claude"
+      ],
+      "source": "Hacker News",
+      "url": "https://www.metabase.com/blog/mcp-tool-design-lessons",
+      "short": "Rebuilding the Metabase MCP server: lessons…",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "Designers in the repo",
+      "body": "Hand-picked design links from December 3, 2026: What makes a great early stage designer (video), Process Journal, and more.\n\nWhat makes a great early stage designer (video), Process Journal, A design system AI can build from.",
       "signals": [
         "New from HeyDesigner"
       ],
       "source": "HeyDesigner",
-      "url": "https://heydesigner.com/2026-12-02/",
-      "short": "Simplicity, not ease (video)",
+      "url": "https://heydesigner.com/2026-12-03/",
+      "short": "Designers in the repo",
       "minutes": 1
-    },
-    {
-      "type": "steal",
-      "title": "How we secure Figma's multiplayer agent platform",
-      "byline": "paulproteus",
-      "body": "Sandboxing untrusted code is familiar, but giving it authority to act on behalf of a user in a shared file isn’t. Here’s how we isolate and limit agents in Figma Make and the Figma agent.",
-      "discussion": [
-        {
-          "text": "Love this type of post, just wish it had more detail!",
-          "author": "corybrown"
-        }
-      ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50735274",
-      "signals": [
-        "17 points",
-        "1 comments"
-      ],
-      "source": "Hacker News",
-      "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
-      "short": "How we secure Figma's multiplayer agent platform",
-      "minutes": 1
-    },
-    {
-      "type": "news",
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "byline": "jekude",
-      "body": "Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!",
-      "discussion": [
-        {
-          "text": "\"Recursive self-improvement is by far the most dangerous thing our species will ever do, \" ... no. AI people need to get outside touch grass. Or go bowling and talk to actual people.",
-          "author": "bluegatty"
-        },
-        {
-          "text": "Lol. Bro just want to play with shiny toys.",
-          "author": "0c3ca83"
-        },
-        {
-          "text": "> I also think it might just become super unpopular to keep releasing more and more advanced models, and the labs might worry that if they keep doing so, there will be some strong government reaction. I think we’re probably only a year or two away from AIs that can finally start to automate some white-collar jobs end to end, which, by the way, has not actually happened yet, as far as the data can tell.",
-          "author": "nemomarx"
-        },
-        {
-          "text": "I would say that one thing he states in the article is a potential weak point in his argument :\n\n> You have to do all this additional training and build additional environments for general-use capabilities, because the RSI loop inside Anthropic doesn’t require Claude to be really good at making animated videos or designing PowerPoints.\n\nIs this post training actually harmful to RSI loop training ?",
-          "author": "rafaelmn"
-        },
-        {
-          "text": "The biggest problem in AI is actually that everyone in it loves to dump their thoughts in 5k word pieces, or talk for hours around a point in podcasts. It's so pretentious. (Especially the overlap between lesswrong/rationalist and AI people are so so verbose). Entire philosophies can be condensed into small pieces, its very unproductive.\n\nDistilling your own thoughts is very needed if you talk about AI ethics. We need outside people and government and so on to understand us, we need to be better than this.",
-          "author": "MikhailTal"
-        },
-        {
-          "text": "Steelman argument: If the labs do have secret models, given the amount of funding they have and the obligations its definitely in their best interest (minus few reasons) to release it. But, they also have to ensure its safety and alignment which are becoming more important these days else that alone will create more issues financially with all the litigations and other consequences. Just from financial perspective it makes no sense to release something that is not aligned (to whatever standards they hold to).",
-          "author": "gizmodo59"
-        }
-      ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50735572",
-      "signals": [
-        "387 points",
-        "209 comments",
-        "Mentions Claude"
-      ],
-      "source": "Hacker News",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "short": "Anthropic and OpenAI should release their…",
-      "minutes": 2
     },
     {
       "type": "wildcard",
-      "title": "Orrido di Bellano in Bellano, Italy",
-      "body": "A series of stairs and walkways, anchored directly to the cliffside, guide visitors through a narrow gorge to a towering waterfall.\n\nThe Orrido is a narrow gorge carved by the River Pioverna as it flows toward Lake Como in the town of Bellano. Visitors walk along a pathway anchored to the side of the gorge as the raging torrent of water rushes below. Winding through the narrow canyon, the path eventually reaches the base of a 40-meter waterfall. At night, colored lights illuminate the pathway and gorge. Also at the site is a three-story pentagonal tower known as Cà del Diavol (House of the Devil), with frescoes of mythological figures and the devil inside.",
+      "title": "Take a 'Heat Check' in Jorge Mañes Rubio's Game of Basketball Made of Glass",
+      "body": "A series of 24 blown-glass basketballs complement beaded jerseys and more at the National Glass Museum in Leerdam.\n\nA series of 24 blown-glass basketballs complement beaded jerseys and trading cards paired with talismans. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article Take a 'Heat Check' in Jorge Mañes Rubio's Game of Basketball Made of Glass appeared first on Colossal .",
       "signals": [
-        "New from Atlas Obscura"
+        "New from Colossal"
       ],
-      "source": "Atlas Obscura",
-      "url": "https://www.atlasobscura.com/places/orrido-di-bellano",
-      "short": "Orrido di Bellano in Bellano, Italy",
+      "source": "Colossal",
+      "url": "https://www.thisiscolossal.com/2026/12/jorge-manes-rubio-heat-check-basketball-glass-exhibition/",
+      "short": "Take a 'Heat Check' in Jorge Mañes Rubio's…",
       "minutes": 1
     }
   ]
