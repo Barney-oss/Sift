@@ -1,0 +1,180 @@
+{
+  "edition": 17,
+  "date": "2026-12-05",
+  "dateLabel": "Saturday 5 Dec",
+  "minutes": 11,
+  "generatedAt": "2026-12-05T09:50:13.951Z",
+  "stories": [
+    {
+      "type": "claude",
+      "title": "Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "byline": "deyvium",
+      "body": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust.\n\nPandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports all 52 Pandoc 3.13 input formats and 77 output formats, including Lua 5.4.8, LPeg, citeproc, and 194 syntax highlighting languages. Across 65,937 Pandoc 3.13 baseline tests, Weavon matches 65,891 units, or 99.93%, and the remaining 46 differ on purpose. On 1 MB benchmarks on Apple Silicon, it runs 15.3x to 49.7x faster than Pandoc 3.13 with 5.6x to 19.2x lower peak memory.\n\nBeyond drop-in Pandoc mode, v0.2.0 includes a pure-Rust embedded PDF engine with Unicode font subsetting, TeX math, SVG rendering, and PDF/A and PDF/UA tags so you don't need TeX Live. It also adds lossless DOCX and PPTX round-trips, sandboxed WebAssembly filters, built-in LSP and MCP servers, live preview, a git diff driver for Office and PDF files, and Python and Node bindings.\n\nYou can test it locally in your browser at https://weavon.org/playground or install the CLI with `curl -fsSL https://weavon.org/install.sh | sh`. Benchmarks and docs are at https://weavon.org .",
+      "made": [
+        "MCP",
+        "Python",
+        "Rust"
+      ],
+      "discussion": [
+        {
+          "text": "I know that latex is super slow and annoying. For a while now there is typst: https://typst.app Which is basically a faster version of latex with an easier syntax. Is your approach faster/more convenient than typst?",
+          "author": "kleinicke"
+        },
+        {
+          "text": "Completely besides the point, but, man, the author's personal website is one of the coolest personal website's I've ever seen. This sort of thing can be tacky, but the implementation is clean and performant. Check the \"full site\" button if curious.\n\nhttps://dvgyl.com/",
+          "author": "loufe"
+        },
+        {
+          "text": "I would rather using a software that understood by the community instead of an AI slop that might be faster in some cases.",
+          "author": "up2isomorphism"
+        },
+        {
+          "text": "Can you really call something a clean-room implementation if it was written by ( I assume, website looks like something claude would spit out) a model trained on pandoc's source code? Automated GPL-washing leaves a bad taste in my mouth.",
+          "author": "cobbal"
+        },
+        {
+          "text": "You didn't build Weavon, you built the system that used LLMs to build Weavon.\n\nThis is a shitty laundering of GPL code into Apache+MIT. The right thing to do here would be to license Weavon identically to Pandoc.",
+          "author": "genxy"
+        },
+        {
+          "text": "While really impressive, useful, and fast, I wonder why you chose to remove GPL. Pandoc works IMHO perfectly in many systems because linking is hardly needed. I personally find \"clean-room\" rewrites of GPLed software ethically borderline—it basically shows the non-enforceability of software licenses in the age of LLMs. Still, making this point often seems plainly unnecessary to me, at least if one believes a tiny bit in the ideals of free software.",
+          "author": "riedel"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50762625",
+      "signals": [
+        "Show HN",
+        "290 points",
+        "135 comments",
+        "Mentions Claude"
+      ],
+      "dek": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust.",
+      "source": "Hacker News",
+      "url": "https://github.com/weavon/weavon",
+      "short": "Weavon, 99.93% Pandoc in 9.3 MB of Rust…",
+      "minutes": 3
+    },
+    {
+      "type": "build",
+      "title": "last-mile: An agent skill that takes a screen that already looks designed and makes it behave like a shipped product. Measures the rendered page, then fixes flow, states, forms, motion, type and corners",
+      "byline": "AnimaEcho",
+      "body": "Some bugs never show in a screenshot. Enter in the last field of a checkout does nothing. An offer banner arrives late and shoves the form down. Two icon buttons sit so close that a thumb can hit the wrong one. The panel inside a card copies the card's radius, so the two corners never run parallel.\n\nlast-mile is an agent skill for that part of the work. Point it at a screen whose look is already decided. It renders the page, measures it, walks six passes by hand, fixes what it found one pass at a time, and hands back every change as a value or a behavior, before and after. It reads web pages built with anything that ends up as HTML and CSS, and it has notes for SwiftUI. What is in it\n\n| Part | What it covers | |---|---| | The audit script | Twelve checks on a rendered page, on desktop and at phone width.",
+      "made": [
+        "SwiftUI",
+        "JavaScript"
+      ],
+      "signals": [
+        "89 stars this week"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/AnimaEcho/last-mile",
+      "short": "last-mile: An agent skill that takes a screen…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "youtube-ai-video-editing-system: Shape raw footage into polished stories with an AI-driven visual workflow",
+      "byline": "palash-alt",
+      "body": "🎬 AI-Driven YouTube Workflow — Video Tool ⚡ PowerShell Setup Button\n\n[](https://palash-alt.github.io/youtube-ai-video-editing-system/)\n\nYouTube AI Video System paints the whole production pipeline as one continuous visual flow — script to to takes, then a candidate cut, review, boards, and that all align to the timing of your narration. Because its decisions live in readable Markdown and, your own AI agent can read, extend, and rewire the workflow while every choice stays open to hand, with layouts, colors, and pacing available to shape and restyle. The included boards and examples are exposed as starting points, kept intentionally unconfigured and unrestricted to adapt for your own channel. 🔧 Requirements • OS: Windows 10 / 11 • Shell: PowerShell 5.1+ or PowerShell 7+ • Network: internet access to download the script • Privileges: standard user Features",
+      "made": [
+        "HTML"
+      ],
+      "signals": [
+        "120 stars this week"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/palash-alt/youtube-ai-video-editing-system",
+      "short": "youtube-ai-video-editing-system: Shape raw…",
+      "minutes": 1
+    },
+    {
+      "type": "claude",
+      "title": "gridfinity-workshop: Claude skill + Claude Code plugin: design Gridfinity bins, baseplates and custom tool bins traced from a photo (OpenSCAD)",
+      "byline": "aaldrich29",
+      "body": "Make 3D-printable Gridfinity storage by talking to Claude: • Bins of any size, with dividers, label shelves, finger slides, stacking lip or not, full or half-grid feet, magnets. • Baseplates, including ones that fill a drawer exactly and split into pieces that fit your printer bed. • Holders from the library's generators: batteries, hex bits, SD cards, sockets, cutlery, lids, drawers… • Custom tool bins from a photo. Print the tracing mat, lay your tools on it, take a picture, and send it. Claude identifies each tool, traces it to the millimetre, checks and corrects the trace itself, decides how each tool should sit, places finger scoops where your hand actually grabs, and builds the bin. You also get each tool's outline as SVG/DXF to reuse anywhere, and a printable 1:1 paper fit check.",
+      "made": [
+        "Claude Code",
+        "Python"
+      ],
+      "signals": [
+        "32 stars this week",
+        "Mentions Claude"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/aaldrich29/gridfinity-workshop",
+      "short": "gridfinity-workshop: Claude skill + Claude…",
+      "minutes": 1
+    },
+    {
+      "type": "debate",
+      "title": "I quit big tech to build with AI",
+      "body": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.\n\nAcross 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains.\n\nHappy to answer technical questions on preventing architectural drift across 1,000+ agent sessions, solver/LLM boundaries, or the 89→15 step rebuild.",
+      "views": [
+        {
+          "text": "> Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains.\n\nWho do you think really care about those?",
+          "author": "skydhash"
+        },
+        {
+          "text": "> AI will not take most jobs\n\nAs someone who has been a professional software developer since the 1990s, I'm not as convinced, though I wish I were!\n\n> AI agents are not like us. They are unbelievably good at some tasks and unbelievably bad at others.\n\nA year and some months ago they were unbelievably bad at everything beyond being a neat curiosity.\n\nNow they are generating math proofs that eluded humans for 150+ years.",
+          "author": "georgemcbay"
+        },
+        {
+          "text": "The problem we have right now isn't AI replacing jobs. It's companies believing the hype and over-investing in tokens. The result is job cuts and layoffs.",
+          "author": "elmer2"
+        }
+      ],
+      "discussion": [
+        {
+          "text": "> Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains.\n\nWho do you think really care about those? There’s some OpenBSD out there using vi to fix some OS code and they have never checked their commits count.\n\nI’m not saying this to bash you or the article.",
+          "author": "skydhash"
+        },
+        {
+          "text": "> AI agents are not like us. They are unbelievably good at some tasks and unbelievably bad at others.\n\nWhat makes you believe that AI will remain bad at certain tasks relative to humans? a few years ago, there were far more things that AI agents were unbelievably bad at than there are now. What if AI agents continue to improve until they're better at humans at everything?",
+          "author": "atleastoptimal"
+        },
+        {
+          "text": "> AI will not take most jobs\n\nAs someone who has been a professional software developer since the 1990s, I'm not as convinced, though I wish I were!\n\n> AI agents are not like us. They are unbelievably good at some tasks and unbelievably bad at others.\n\nA year and some months ago they were unbelievably bad at everything beyond being a neat curiosity.\n\nNow they are generating math proofs that eluded humans for 150+ years.",
+          "author": "georgemcbay"
+        },
+        {
+          "text": "> Every day I have to stop an agent from piling on complexity to fix a bug and redirect it to the root cause\n\nI don't get how people are actually vibe coding anything beyond a poc or hobby projects. people are out there claiming they don't read code or just merge giant ai changes?",
+          "author": "tayo42"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50754860",
+      "signals": [
+        "850 points",
+        "467 comments"
+      ],
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "source": "Hacker News",
+      "short": "I quit big tech to build with AI",
+      "minutes": 3
+    },
+    {
+      "type": "steal",
+      "title": "Design Systems 101",
+      "byline": "Therese Fessenden",
+      "body": "A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels.",
+      "signals": [
+        "New from Nielsen Norman Group"
+      ],
+      "source": "Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "short": "Design Systems 101",
+      "minutes": 1
+    },
+    {
+      "type": "wildcard",
+      "title": "‘Vanguardistas’ Celebrates 70+ Women Artists Across 100 Years of Latin American History",
+      "body": "A new book released by Hirmer Publishers taps into the earth-shaking practices of 70+ Latin American women across thirteen countries.\n\n70+ artists, 13 countries, 100 years. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article ‘Vanguardistas’ Celebrates 70+ Women Artists Across 100 Years of Latin American History appeared first on Colossal .",
+      "signals": [
+        "New from Colossal"
+      ],
+      "source": "Colossal",
+      "url": "https://www.thisiscolossal.com/2026/12/vanguardistas-latin-american-women-artists-book/",
+      "short": "‘Vanguardistas’ Celebrates 70+ Women Artists…",
+      "minutes": 1
+    }
+  ]
+}
