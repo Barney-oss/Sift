@@ -60,8 +60,8 @@ const TOPICS = [
   { id: 'claude', label: 'Built with Claude', re: /\bclaude\b|anthropic|\bmcp\b/i, masto: ['claude', 'claudecode'], devto: ['claude'] },
   { id: 'ux-research', label: 'UX research', re: /\b(ux research|user research|usability|user interviews?|user testing|surveys?|personas?|journey map|card sort|a\/b test|research ?ops|ux metrics)\b/i,
     hn: ['user research', 'usability'], masto: ['uxresearch', 'ux'], devto: ['ux'] },
-  { id: 'ui-craft', label: 'UI craft', re: /\b(ui design|user interface|interaction design|micro-?interactions?|dark mode|visual design|icon (set|design)|ui patterns?|onboarding flow|empty states?)\b/i,
-    masto: ['uidesign', 'uxdesign'], devto: ['design'] },
+  { id: 'ui-craft', label: 'UI craft', re: /\b(ui design|user interface|interaction design|micro-?interactions?|dark mode|visual design|icon (set|design)|ui patterns?|onboarding flow|empty states?|ux design|ui\/ux|ux\/ui|interfaces?)\b/i,
+    hn: ['ui design', 'interface design'], masto: ['uidesign', 'uxdesign'], devto: ['design'] },
   { id: 'design-systems', label: 'Design systems', re: /\b(design systems?|design tokens?|component librar(y|ies)|storybook|figma variables)\b/i,
     hn: ['design system'], gh: ['design tokens'], masto: ['designsystems'], devto: ['designsystem'] },
   { id: 'frontend', label: 'Front-end', re: /\b(css|html|javascript|typescript|react|svelte|vue|astro|tailwind|web components?|frontend|front-end|view transitions?)\b/i,
@@ -384,7 +384,14 @@ async function devto() {
   const seen = new Set();
   for (const tag of tags) {
     try {
-      const list = await get(`https://dev.to/api/articles?tag=${encodeURIComponent(tag)}&top=2&per_page=12`);
+      // Dev.to allows only a few requests a second: wait between tags, and once more if it says slow down.
+      await new Promise((r) => setTimeout(r, 1500));
+      const url = `https://dev.to/api/articles?tag=${encodeURIComponent(tag)}&top=2&per_page=12`;
+      const list = await get(url).catch(async (e) => {
+        if (!/429/.test(e.message)) throw e;
+        await new Promise((r) => setTimeout(r, 5000));
+        return get(url);
+      });
       for (const a of list || []) {
         if (seen.has(a.id) || (a.positive_reactions_count || 0) < 10) continue;
         seen.add(a.id);
