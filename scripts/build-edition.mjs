@@ -346,7 +346,7 @@ async function mastodon() {
       kind: 'masto',
       id: p.uri,
       source: 'Mastodon',
-      title: cut(text.split(/(?<=[.!?])\s/)[0].replace(/#\w+/g, '').trim(), 90),
+      title: cut(text.split(/(?<=[.!?])\s/)[0].replace(/#(\w)/g, '$1').trim(), 90),
       url: p.url,
       link,
       author: (p.account && (p.account.display_name || p.account.acct)) || undefined,
