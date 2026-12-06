@@ -50,7 +50,8 @@ const RSS_FEEDS = [
   ['Colossal', 'https://www.thisiscolossal.com/feed/', 'wildcard'],
   ['Atlas Obscura', 'https://www.atlasobscura.com/feeds/latest', 'wildcard']
 ];
-const BSKY_QUERIES = ['claude design', 'claude figma', 'claude code design', 'figma ai', 'google stitch', 'vibe design'];
+const BSKY_QUERIES = ['claude design', 'claude figma', 'claude code design', 'figma ai', 'google stitch', 'vibe design',
+  'figma', 'ux design', 'ux research', 'design system', 'claude code', 'css', 'typography', 'accessibility'];
 
 // Topics people can pick in Sift. The daily edition (`stories`) stays on AI design tools; each other topic
 // gets a few extra cards (`more`), and every card says which topics it fits. Sift on the device mixes them.
@@ -306,7 +307,7 @@ async function bluesky() {
     for (const p of data.posts || []) {
       const likes = p.likeCount || 0;
       const text = clean(p.record && p.record.text, 500);
-      if (likes < 30 || text.length < 60) continue;
+      if (likes < 15 || text.length < 60) continue;
       out.push({
         kind: 'bsky',
         id: p.uri,
