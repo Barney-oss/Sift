@@ -2,8 +2,8 @@
   "edition": 18,
   "date": "2026-12-06",
   "dateLabel": "Sunday 6 Dec",
-  "minutes": 14,
-  "generatedAt": "2026-12-06T08:11:32.276Z",
+  "minutes": 12,
+  "generatedAt": "2026-12-06T08:16:17.398Z",
   "topicList": [
     {
       "id": "ai-design",
@@ -56,51 +56,6 @@
   ],
   "stories": [
     {
-      "type": "claude",
-      "title": "Show DEV: I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely",
-      "byline": "QuantumTechCoder",
-      "body": "If you use claude.ai in the browser for coding, you already know the workflow tax: ask Claude for a...",
-      "made": [
-        "Claude",
-        "MCP"
-      ],
-      "discussionUrl": "https://dev.to/necoz/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-580b",
-      "signals": [
-        "58 reactions",
-        "47 comments",
-        "Mentions Claude"
-      ],
-      "dek": "If you use claude.ai in the browser for coding, you already know the workflow tax: ask Claude for a...",
-      "source": "Dev.to",
-      "url": "https://dev.to/necoz/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-580b",
-      "topics": [
-        "ai-design",
-        "claude"
-      ],
-      "short": "Show DEV: I Built a Zero-Knowledge MCP Bridge…",
-      "minutes": 1
-    },
-    {
-      "type": "build",
-      "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
-      "byline": "EffessDev",
-      "body": "Here's a simplified look at what happens behind the scenes when an AI agent works: You type a...",
-      "discussionUrl": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
-      "signals": [
-        "108 reactions",
-        "109 comments"
-      ],
-      "source": "Dev.to",
-      "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
-      "topics": [
-        "ai-design",
-        "ai-news",
-        "dev-tools"
-      ],
-      "short": "I built a VS Code extension to replace paid AI…",
-      "minutes": 1
-    },
-    {
       "type": "build",
       "title": "rpocket-team-JKRiver: Riverse, A personal AI agent designed for your own devices. Persistent memory, offline cognition, grows with every conversation. River Algorithm. Local-first",
       "byline": "DrakOutsideProton",
@@ -108,6 +63,7 @@
       "signals": [
         "43 stars this week"
       ],
+      "dek": "Riverse, A personal AI agent designed for your own devices. Persistent memory, offline cognition, grows with…",
       "source": "GitHub",
       "url": "https://github.com/DrakOutsideProton/rpocket-team-JKRiver",
       "topics": [
@@ -229,24 +185,6 @@
     },
     {
       "type": "steal",
-      "title": "The Flower Hair-Clip Hotfix: A 6:30 AM Bus Ride Lesson in Problem Solving",
-      "byline": "Dhruv Jani",
-      "body": "Semester 7 just wrapped up, and it got me thinking back to some commute lore from Phase 1—about three...",
-      "discussionUrl": "https://dev.to/thethirdcup/the-flower-hair-clip-hotfix-a-630-am-bus-ride-lesson-in-problem-solving-41lg",
-      "signals": [
-        "32 reactions",
-        "12 comments"
-      ],
-      "source": "Dev.to",
-      "url": "https://dev.to/thethirdcup/the-flower-hair-clip-hotfix-a-630-am-bus-ride-lesson-in-problem-solving-41lg",
-      "topics": [
-        "ai-design"
-      ],
-      "short": "The Flower Hair-Clip Hotfix: A 6:30 AM Bus…",
-      "minutes": 1
-    },
-    {
-      "type": "steal",
       "title": "How I almost found the eMudhra d=4 Private Key",
       "byline": "fanf",
       "discussion": [
@@ -270,6 +208,23 @@
         "ai-design"
       ],
       "short": "How I almost found the eMudhra d=4 Private Key",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "UX Research Cheat Sheet",
+      "byline": "Susan Farrell, Maria Rosala",
+      "body": "Use this cheat sheet to choose UX research methods and activities for each stage of product development: Discover, Explore, Test, and Listen.",
+      "signals": [
+        "New from Nielsen Norman Group"
+      ],
+      "source": "Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "topics": [
+        "ai-design",
+        "ux-research"
+      ],
+      "short": "UX Research Cheat Sheet",
       "minutes": 1
     },
     {
@@ -340,7 +295,7 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=50777628",
       "signals": [
         "344 points",
-        "230 comments",
+        "232 comments",
         "Mentions Claude"
       ],
       "source": "Hacker News",
@@ -352,6 +307,31 @@
       ],
       "short": "Anthropic is not living up to its ideals",
       "minutes": 2
+    },
+    {
+      "type": "claude",
+      "title": "Show DEV: I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely",
+      "byline": "QuantumTechCoder",
+      "body": "If you use claude.ai in the browser for coding, you already know the workflow tax: ask Claude for a...",
+      "made": [
+        "Claude",
+        "MCP"
+      ],
+      "discussionUrl": "https://dev.to/necoz/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-580b",
+      "signals": [
+        "58 reactions",
+        "47 comments",
+        "Mentions Claude"
+      ],
+      "source": "Dev.to",
+      "url": "https://dev.to/necoz/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-580b",
+      "for": "claude",
+      "topics": [
+        "claude",
+        "ai-design"
+      ],
+      "short": "Show DEV: I Built a Zero-Knowledge MCP Bridge…",
+      "minutes": 1
     },
     {
       "type": "news",
@@ -418,46 +398,9 @@
     },
     {
       "type": "news",
-      "title": "Inside Ode with Anthropic&apos;s $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-      "byline": "Basil Chatha",
-      "body": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
-      "signals": [
-        "New from Latent Space",
-        "Mentions Claude"
-      ],
-      "source": "Latent Space",
-      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
-      "for": "claude",
-      "topics": [
-        "claude",
-        "product",
-        "ai-news"
-      ],
-      "short": "Inside Ode with Anthropic&apos;s $1.5B AI…",
-      "minutes": 1
-    },
-    {
-      "type": "steal",
-      "title": "UX Research Cheat Sheet",
-      "byline": "Susan Farrell, Maria Rosala",
-      "body": "Use this cheat sheet to choose UX research methods and activities for each stage of product development: Discover, Explore, Test, and Listen.",
-      "signals": [
-        "New from Nielsen Norman Group"
-      ],
-      "source": "Nielsen Norman Group",
-      "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-      "for": "ux-research",
-      "topics": [
-        "ux-research"
-      ],
-      "short": "UX Research Cheat Sheet",
-      "minutes": 1
-    },
-    {
-      "type": "news",
       "title": "A peer-reviewed study published Dec 4 in Expert Systems tested LLM-simulated users…",
       "byline": "Scott Jenson",
-      "body": "A peer-reviewed study published Dec 4 in Expert Systems tested LLM-simulated users against real human usability testing. Persona-grounded simulated users reproduced only 35% of the human themes; grounding in interview transcripts reached 81%, but that's an upper bound since the transcripts came from the same sessions. Precision stayed at or below 30%, and three practicing designers rated the simulated feedback of little use for redesign. Conclusion: simulation can complement, not replace, real user participation. # UX # LLM # AI\n\nhttps:// onlinelibrary.wiley.com/doi/10 .1111/exsy.70518",
+      "body": "A peer-reviewed study published Dec 4 in Expert Systems tested LLM-simulated users against real human usability testing. Persona-grounded simulated users reproduced only 35% of the human themes; grounding in interview transcripts reached 81%, but that's an upper bound since the transcripts came from the same sessions. Precision stayed at or below 30%, and three practicing designers rated the simulated feedback of little use for redesign. Conclusion: simulation can complement, not replace, real user participation. #UX #LLM #AI\n\nhttps:// onlinelibrary.wiley.com/doi/10 .1111/exsy.70518",
       "signals": [
         "19 boosts and favourites"
       ],
@@ -473,28 +416,11 @@
     },
     {
       "type": "news",
-      "title": "RE: https:// mastodon.gamedev.place/@grumpy gamer/117735076515298102\n\nAs I said and…",
-      "byline": "dusoft",
-      "body": "RE: https:// mastodon.gamedev.place/@grumpy gamer/117735076515298102\n\nAs I said and couple of people here argued that everything's fine. Modals are shit. # usability # ux # ui # design # mastodon # mastoadmin",
-      "signals": [
-        "9 boosts and favourites"
-      ],
-      "source": "Mastodon",
-      "url": "https://fosstodon.org/@dusoft/117737915678799197",
-      "for": "ux-research",
-      "topics": [
-        "ux-research"
-      ],
-      "short": "RE: https:// mastodon.gamedev.place/@grumpy…",
-      "minutes": 1
-    },
-    {
-      "type": "news",
-      "title": "Dear # Mastodon Admins*\n\nafter the # upgrade to 5.0.0, there are many issues with the…",
+      "title": "Dear  Admins*\n\nafter the  to 5.0.0, there are many issues with the new  .",
       "byline": "🏳️‍⚧️ Christin Löhner 🏳️‍🌈",
-      "body": "Dear # Mastodon Admins*\n\nafter the # upgrade to 5.0.0, there are many issues with the new # design . The composer is way too small, private communication has no indicator (background color) and many more. These first two problems can be fixed in Administration -> Server Settings -> Design.\n\nPut this inside the # CSS Box:\n\n@media screen and (width >= 320px) { textarea._feat_compose__textarea { resize: vertical; min-height: 15lh; } }\n\n.notification-ungrouped--direct { background-color: var(--color-bg-highlight); }\n\n[data-variant=page]._comp_status__isMessage,…",
+      "body": "Dear #Mastodon Admins*\n\nafter the #upgrade to 5.0.0, there are many issues with the new #design . The composer is way too small, private communication has no indicator (background color) and many more. These first two problems can be fixed in Administration -> Server Settings -> Design.\n\nPut this inside the #CSS Box:\n\n@media screen and (width >= 320px) { textarea._feat_compose__textarea { resize: vertical; min-height: 15lh; } }\n\n.notification-ungrouped--direct { background-color: var(--color-bg-highlight); }\n\n[data-variant=page]._comp_status__isMessage,…",
       "signals": [
-        "51 boosts and favourites"
+        "53 boosts and favourites"
       ],
       "source": "Mastodon",
       "url": "https://lsbt.me/@christin/117732800204412180",
@@ -502,7 +428,7 @@
       "topics": [
         "frontend"
       ],
-      "short": "Dear # Mastodon Admins*\n\nafter the # upgrade…",
+      "short": "Dear  Admins*\n\nafter the  to 5.0.0, there are…",
       "minutes": 1
     },
     {
@@ -538,28 +464,27 @@
       "minutes": 1
     },
     {
-      "type": "news",
-      "title": "RE: https:// front-end.social/@SaraSoueidan /117664792551800227\n\n📣 Hey fellow…",
-      "byline": "Sara Soueidan",
-      "body": "RE: https:// front-end.social/@SaraSoueidan /117664792551800227\n\n📣 Hey fellow responsible devs and accessibility enthusiasts, today is the last day of my Black Friday sale.\n\nMy accessibility course is on sale for 30% till midnight tonight. If you've been thinking about enrolling, this is the time to act. ⏳\n\nThis is the final call and final reminder. I hope to see you in the course!\n\nhttps:// practical-accessibility.today\n\n# a11y # accessibility",
+      "type": "build",
+      "title": "I have built a thing!",
+      "byline": "Keith J Grant",
+      "body": "I have built a thing! You should check it out if you CSS!\n\nI'm really excited to share this. So much so that I haven't actually formally done a write-up introduction post yet; I'll just let this speak for itself until I do:\n\nArgot - a set of modern CSS development tools\n\n#css #webdev\n\nhttps:// argot-css.dev",
       "signals": [
-        "20 boosts and favourites"
+        "9 boosts and favourites"
       ],
       "source": "Mastodon",
-      "url": "https://front-end.social/@SaraSoueidan/117727229887771025",
+      "url": "https://front-end.social/@keithjgrant/117729837011388046",
       "for": "frontend",
       "topics": [
-        "frontend",
-        "accessibility"
+        "frontend"
       ],
-      "short": "RE: https:// front-end.social/@SaraSoueidan…",
+      "short": "I have built a thing!",
       "minutes": 1
     },
     {
       "type": "news",
       "title": "Rendered this in the background while I worked on some other stuff today!",
       "byline": "Marty",
-      "body": "Rendered this in the background while I worked on some other stuff today! Not sure why there are some slight shifts in the color on some frames.\n\n# blender # blender3d # b3d # render # animation # loop # cycles",
+      "body": "Rendered this in the background while I worked on some other stuff today! Not sure why there are some slight shifts in the color on some frames.\n\n#blender #blender3d #b3d #render #animation #loop #cycles",
       "signals": [
         "24 boosts and favourites"
       ],
@@ -619,42 +544,27 @@
     },
     {
       "type": "news",
-      "title": "Pioneer Head Unit Animations",
-      "byline": "kakadu",
-      "body": "Decode forgotten Pioneer car-stereo .lkd animations and watch them glow again, live in your browser or as a Linux desktop visualizer. - youxufkhan/carozerra",
-      "discussion": [
-        {
-          "text": "I love this as the perfect thing for AI to make. Who cares that someone didn't spend 200 hours studying an obscure file format that likely has no documentation. There are no stakes here. Cool project.",
-          "author": "mrstone"
-        },
-        {
-          "text": "Watch out - when I clicked the \"Live and playing right now\" the page was hijacked and redirected to some gambling site.",
-          "author": "jrmg"
-        },
-        {
-          "text": "Very cool, I remember staring at that exact head unit at a shop I used to work at briefly.",
-          "author": "esseph"
-        }
-      ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50781172",
+      "title": "Molmo 3",
+      "byline": "Zac Zuo",
+      "body": "Open 4B/8B vision-language models with 3D grounding Discussion | Link",
       "signals": [
-        "18 points",
-        "4 comments"
+        "New from Product Hunt"
       ],
-      "source": "Hacker News",
-      "url": "https://github.com/youxufkhan/carozerra",
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence",
       "for": "motion",
       "topics": [
-        "motion"
+        "motion",
+        "ai-news"
       ],
-      "short": "Pioneer Head Unit Animations",
+      "short": "Molmo 3",
       "minutes": 1
     },
     {
       "type": "news",
-      "title": "I’ve never felt so at home with a # CAD program; so satisfying, flawless results and…",
+      "title": "I’ve never felt so at home with a  program; so satisfying, flawless results and absolute…",
       "byline": "pafurijaz",
-      "body": "I’ve never felt so at home with a # CAD program; so satisfying, flawless results and absolute control, plus simple, great looking surfaces. A CAD for # Blender that does what I want, how I want, with no surprises. # design # hull # boat # nurbs # b3d # Blender3d https:// github.com/cekuhnen/blender-nu rbs/releases",
+      "body": "I’ve never felt so at home with a #CAD program; so satisfying, flawless results and absolute control, plus simple, great looking surfaces. A CAD for #Blender that does what I want, how I want, with no surprises. #design #hull #boat #nurbs #b3d #Blender3d https:// github.com/cekuhnen/blender-nu rbs/releases",
       "signals": [
         "9 boosts and favourites"
       ],
@@ -664,14 +574,14 @@
       "topics": [
         "motion"
       ],
-      "short": "I’ve never felt so at home with a # CAD…",
+      "short": "I’ve never felt so at home with a  program; so…",
       "minutes": 1
     },
     {
       "type": "news",
       "title": "Illustration by Ernst Schneidler, from Deutsche Märchen seit Grimm (1919).",
       "byline": "Public Domain Image Archive",
-      "body": "Illustration by Ernst Schneidler, from Deutsche Märchen seit Grimm (1919).\n\nSource: University of Connecticut Libraries / Internet Archive\n\nhttps:// pdimagearchive.org/images/7ff7 2257-873f-42bb-809a-f44118421197\n\n# initials # typography # design # lettering # bookillustration # woodcut # art # publicdomain",
+      "body": "Illustration by Ernst Schneidler, from Deutsche Märchen seit Grimm (1919).\n\nSource: University of Connecticut Libraries / Internet Archive\n\nhttps:// pdimagearchive.org/images/7ff7 2257-873f-42bb-809a-f44118421197\n\n#initials #typography #design #lettering #bookillustration #woodcut #art #publicdomain",
       "signals": [
         "8 boosts and favourites"
       ],
@@ -686,26 +596,9 @@
     },
     {
       "type": "news",
-      "title": "RE: https:// mastodon.social/@AltTextHealth Check/117733648409361811\n\nLET'S GO…",
-      "byline": "Gina",
-      "body": "RE: https:// mastodon.social/@AltTextHealth Check/117733648409361811\n\nLET'S GO FOSSTODON, WE GOTTA WIN THIS ONE NEXT MONTH 🔥🔥🔥\n\n# alttext # fosstodon # fediverse # accessibility",
-      "signals": [
-        "56 boosts and favourites"
-      ],
-      "source": "Mastodon",
-      "url": "https://fosstodon.org/@Gina/117734784887047857",
-      "for": "accessibility",
-      "topics": [
-        "accessibility"
-      ],
-      "short": "RE: https:// mastodon.social/@AltTextHealth…",
-      "minutes": 1
-    },
-    {
-      "type": "news",
-      "title": "For anyone who's heard about the new # Accessible space heater, I did a little research.",
+      "title": "For anyone who's heard about the new  space heater, I did a little research.",
       "byline": "Robin Frost",
-      "body": "For anyone who's heard about the new # Accessible space heater, I did a little research. It's the Beyond Heat Voice Pilot 23-inch ceramic tower heater, manufactured by Albatross Industry, Inc., featuring Braille buttons, spoken feedback and offline voice control.\n\nIt's available in champagne gold and silver through several retailers, including Amazon, Home Depot, Target, Walmart and the manufacturer. As of today, Amazon has it for $59.99.\n\nI'm grateful to the specialty vendors who seek out and bring accessible products like these to our attention.",
+      "body": "For anyone who's heard about the new #Accessible space heater, I did a little research. It's the Beyond Heat Voice Pilot 23-inch ceramic tower heater, manufactured by Albatross Industry, Inc., featuring Braille buttons, spoken feedback and offline voice control.\n\nIt's available in champagne gold and silver through several retailers, including Amazon, Home Depot, Target, Walmart and the manufacturer. As of today, Amazon has it for $59.99.\n\nI'm grateful to the specialty vendors who seek out and bring accessible products like these to our attention.",
       "signals": [
         "46 boosts and favourites"
       ],
@@ -715,7 +608,44 @@
       "topics": [
         "accessibility"
       ],
-      "short": "For anyone who's heard about the new #…",
+      "short": "For anyone who's heard about the new  space…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Extreme heat can make everyday activities dangerous for people with certain disabilities…",
+      "byline": "Puneet Singh Singhal",
+      "body": "Extreme heat can make everyday activities dangerous for people with certain disabilities and chronic illnesses. Accessible cooling infrastructure must be a climate adaptation priority.\n\n#Disability #Inclusion #Accessibility #DisabilityRights #ClimateJustice",
+      "signals": [
+        "9 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.social/@puneetsiinghal01/117737325079592775",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "Extreme heat can make everyday activities…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "byline": "Basil Chatha",
+      "body": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+      "signals": [
+        "New from Latent Space",
+        "Mentions Claude"
+      ],
+      "source": "Latent Space",
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "for": "product",
+      "topics": [
+        "product",
+        "claude",
+        "ai-news"
+      ],
+      "short": "Inside Ode with Anthropic's $1.5B AI Services…",
       "minutes": 1
     },
     {
@@ -804,23 +734,6 @@
       "minutes": 1
     },
     {
-      "type": "news",
-      "title": "ICE agent kicked IN THE FACE during kidnapping attempt in LA\n\nUPDATE: someone on IG…",
-      "byline": "LukefromDC",
-      "body": "ICE agent kicked IN THE FACE during kidnapping attempt in LA\n\nUPDATE: someone on IG reports the person on the ground escaped, and that the ice agents \"attempted\" tp pursue the kicker.\n\nRecently in LA an ICE agent tried to kidnap someone in front of the wrong people. He wasn't watching his six, and got a slamming, powerful kick from someone who chose to be more than a bystander.\n\nThis is from r/ACAB on Reddit, not sharing the link due to trackers auto-regenerated from the link and refuse to feeding trackers.",
-      "signals": [
-        "325 boosts and favourites"
-      ],
-      "source": "Mastodon",
-      "url": "https://kolektiva.social/@LukefromDC/117736664054709643",
-      "for": "ai-news",
-      "topics": [
-        "ai-news"
-      ],
-      "short": "ICE agent kicked IN THE FACE during kidnapping…",
-      "minutes": 1
-    },
-    {
       "type": "build",
       "title": "My OpenAI Dot made a discovery without me asking",
       "byline": "maplet",
@@ -897,7 +810,7 @@
       ],
       "discussionUrl": "https://news.ycombinator.com/item?id=50774578",
       "signals": [
-        "387 points",
+        "388 points",
         "132 comments"
       ],
       "source": "Hacker News",
@@ -910,22 +823,46 @@
       "minutes": 1
     },
     {
-      "type": "steal",
-      "title": "Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D < N * C Law, and Keeping Agent Guardrails Fresh After Compaction",
-      "byline": "Randal L. Schwartz",
-      "body": "Answering the toughest engineering questions from Part 5: why prose rules still lose 9.87% of the time, the D < N * C crossover law for deterministic locks, garbage-collecting stale scars with Turn-2 probes, and surviving context compaction and anchoring.",
-      "discussionUrl": "https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4",
-      "signals": [
-        "17 reactions",
-        "21 comments"
+      "type": "build",
+      "title": "wellmade: Skills that make coding agents build software that looks made, not generated. Design, UI, writing, testing, backend, shipping",
+      "byline": "arjanchaudharyy",
+      "body": "Skills that make coding agents build software that looks made, not generated.\n\nDesign, landing pages, UI engineering, launch films, reels, animation, sound design, writing, testing, backend correctness, shipping, and how to drive an agent. Fifteen in-depth skills for Claude Code and any agent that reads SKILL.md files.\n\nMost AI-built software fails the same way. The landing page looks like a template. The component works on the happy path and breaks on real data. The PR claims \"done\" but was never run. The backend passes review and then races in production.",
+      "made": [
+        "Claude Code",
+        "Python"
       ],
-      "source": "Dev.to",
-      "url": "https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4",
+      "signals": [
+        "32 stars this week"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/arjanchaudharyy/wellmade",
       "for": "ai-news",
       "topics": [
-        "ai-news"
+        "ai-news",
+        "claude",
+        "motion"
       ],
-      "short": "Why Your AGENTS.md Rots: The 9.87% Reflex…",
+      "short": "wellmade: Skills that make coding agents build…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
+      "byline": "EffessDev",
+      "body": "Here's a simplified look at what happens behind the scenes when an AI agent works: You type a...",
+      "discussionUrl": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
+      "signals": [
+        "108 reactions",
+        "109 comments"
+      ],
+      "source": "Dev.to",
+      "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
+      "for": "ai-news",
+      "topics": [
+        "ai-news",
+        "dev-tools"
+      ],
+      "short": "I built a VS Code extension to replace paid AI…",
       "minutes": 1
     },
     {
