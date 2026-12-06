@@ -1,0 +1,1038 @@
+{
+  "edition": 18,
+  "date": "2026-12-06",
+  "dateLabel": "Sunday 6 Dec",
+  "minutes": 14,
+  "generatedAt": "2026-12-06T08:11:32.276Z",
+  "topicList": [
+    {
+      "id": "ai-design",
+      "label": "AI design tools"
+    },
+    {
+      "id": "claude",
+      "label": "Built with Claude"
+    },
+    {
+      "id": "ux-research",
+      "label": "UX research"
+    },
+    {
+      "id": "ui-craft",
+      "label": "UI craft"
+    },
+    {
+      "id": "design-systems",
+      "label": "Design systems"
+    },
+    {
+      "id": "frontend",
+      "label": "Front-end"
+    },
+    {
+      "id": "motion",
+      "label": "Motion and 3D"
+    },
+    {
+      "id": "typography",
+      "label": "Typography"
+    },
+    {
+      "id": "accessibility",
+      "label": "Accessibility"
+    },
+    {
+      "id": "product",
+      "label": "Product and startups"
+    },
+    {
+      "id": "ai-news",
+      "label": "AI news"
+    },
+    {
+      "id": "dev-tools",
+      "label": "Dev tools"
+    }
+  ],
+  "stories": [
+    {
+      "type": "claude",
+      "title": "Show DEV: I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely",
+      "byline": "QuantumTechCoder",
+      "body": "If you use claude.ai in the browser for coding, you already know the workflow tax: ask Claude for a...",
+      "made": [
+        "Claude",
+        "MCP"
+      ],
+      "discussionUrl": "https://dev.to/necoz/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-580b",
+      "signals": [
+        "58 reactions",
+        "47 comments",
+        "Mentions Claude"
+      ],
+      "dek": "If you use claude.ai in the browser for coding, you already know the workflow tax: ask Claude for a...",
+      "source": "Dev.to",
+      "url": "https://dev.to/necoz/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-580b",
+      "topics": [
+        "ai-design",
+        "claude"
+      ],
+      "short": "Show DEV: I Built a Zero-Knowledge MCP Bridge…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
+      "byline": "EffessDev",
+      "body": "Here's a simplified look at what happens behind the scenes when an AI agent works: You type a...",
+      "discussionUrl": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
+      "signals": [
+        "108 reactions",
+        "109 comments"
+      ],
+      "source": "Dev.to",
+      "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
+      "topics": [
+        "ai-design",
+        "ai-news",
+        "dev-tools"
+      ],
+      "short": "I built a VS Code extension to replace paid AI…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "rpocket-team-JKRiver: Riverse, A personal AI agent designed for your own devices. Persistent memory, offline cognition, grows with every conversation. River Algorithm. Local-first",
+      "byline": "DrakOutsideProton",
+      "body": "Riverse, A personal AI agent designed for your own devices. Persistent memory, offline cognition, grows with every conversation. River Algorithm. Local-first.",
+      "signals": [
+        "43 stars this week"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/DrakOutsideProton/rpocket-team-JKRiver",
+      "topics": [
+        "ai-design",
+        "ai-news"
+      ],
+      "short": "rpocket-team-JKRiver: Riverse, A personal AI…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "Ibex a C++ engine for Polars and standalone DSL",
+      "byline": "Bootvis",
+      "body": "IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF's. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame:\n\nfrom ibex_polars import IbexEngine\n\ndf = query.collect(engine=IbexEngine()) # df: pl.DataFrame\n\nThe results below are against Polars 2.2 streaming:\n\n- h2o groupby: 2.2x faster on 1 core, 1.6x on 8\n\n- PDS-H SF-10: 5–8% faster (total 6.53s vs 6.83s on 8 cores)\n\n- h2o joins: 27% faster on 1 core, 13% slower on 8\n\nOf 3,519 queries from Polars' test suite, 2,320 match Polars exactly. The remaining 1,199 are rejected. Ibex doesn't support columns containing lists and supports a smaller number of int types, forcing most of the refusals. In practice, this shouldn't matter too much. Unsupported plans raise NotImplementedError before query execution so you don't waste time with late runtime errors. For a quick start:\n\ntry:\n\ndf = query.collect(engine=IbexEngine())\n\nexcept NotImplementedError:\n\ndf = query.collect(engine=\"streaming\")\n\nCaveats: experimental, single person, LLM's, and pinned to exactly Polars 2.2.0 because it uses Polars' internal plan format. Wheels for Linux, Windows and macOS:\n\npip install ibex-polars --find-links https://github.com/bobjansen/Ibex/releases/expanded_assets/v0.6.0\n\nThe Ibex DSL itself is a statically typed DataFrame language (without loops) written in C++, with a REPL and C++23 code generation. I think Ibex itself is amazing but the Polars engine is the quickets way to try it on your existing projects.",
+      "discussion": [
+        {
+          "text": "Why not a table with total data size, selection percentage and timing? Size per time? What is 2x supposed to mean",
+          "author": "ozgrakkurt"
+        },
+        {
+          "text": "As somebody who uses Pandas/scipy regularly, what is the advantage of using this and how does performance compare? Sounds like compiling the ibex script or whatever to C++ is the main feature, but what's the performance vs numpy?",
+          "author": "yunnpp"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50776426",
+      "signals": [
+        "Show HN",
+        "26 points",
+        "7 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://ibexlang.org/polars.html",
+      "topics": [
+        "ai-design",
+        "ai-news"
+      ],
+      "short": "Ibex a C++ engine for Polars and standalone DSL",
+      "minutes": 2
+    },
+    {
+      "type": "claude",
+      "title": "GitVolt 2.0, rewritten using GPUI for massive performance improvements",
+      "byline": "francislavoie",
+      "body": "Release notes with performance numbers: https://github.com/GitVoltApp/gitvolt/releases/tag/v2.0.0\n\nFor the past couple months, I've been building GitVolt. I obviously built it as a replacement for GitKraken, which I had been using for a whole 10 years. I've always loved GitKraken, but I got to the point that it was a bottleneck in my day-to-day work, and I haven't seen it improve the features I really care about.\n\nYes, I made heavy use of AI to build it, almost entirely using Opus 5.5, but I've spent _a ton_ of time carefully designing and iterating on the UX, features, and feel.\n\nMy initial version was built with tauri + CEF, and this was a great fit to get things built with great performance compared to GitKraken, but as I kept adding features it started to be obvious there was still some room for improvement.\n\nRecently, Discord announced they would be rewriting their desktop client to use GPUI. I saw that announcement like everyone else and it got me starting to think about what it could mean for GitVolt. Then the next day someone sent a PR contribution adding a GPUI version of the interface https://github.com/GitVoltApp/gitvolt/pull/25 . Damn. I wasn't quite ready to integrate it.\n\nBut this week, I hunkered down and worked on integrating it and using it as a base to replace tauri + CEF with GPUI. It was so impressive right out the gate. It was already feeling almost identical to the initial React version. But there is a lot of small interactivity bits that browser tech gives you implicitly that wasn't quite right. It took a lot of manual testing to find these quirks. It also meant rebuilding the features from Monaco (i.e. the embeddable VSCode library for code diffs etc) necessary for a git GUI.\n\nAbout a month ago, all my coworkers switched over to using GitVolt and we cancelled our GitKraken team subscription. The costs had just gotten out of control for what we were using it for. We didn't use any of the AI features, none of the team features, etc. All we wanted it for was to work with our on-prem Gitlab instance which meant we couldn't use it for free. But also with poor worktree support and lack of basic features like image diffs, it was showing its age.\n\nSome Claude cost numbers: Since I started the project: 27.7 billion tokens, $8.9k at API rates, 8.0 weeks of 5x plan quota (using two 5x plans), meaning ~$185 of actual plan cost (at $100/month). This week I used a lot of swarms of haiku subagents to do comparative checking between the old and new UIs to make sure all functionality was correctly ported, which was quite cheap but ballooned the token count quite a bit.",
+      "made": [
+        "Claude",
+        "React"
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50771404",
+      "signals": [
+        "Show HN",
+        "16 points",
+        "0 comments",
+        "Mentions Claude"
+      ],
+      "source": "Hacker News",
+      "url": "https://gitvolt.com/",
+      "topics": [
+        "ai-design",
+        "claude",
+        "ui-craft",
+        "frontend",
+        "dev-tools"
+      ],
+      "short": "GitVolt 2.0, rewritten using GPUI for massive…",
+      "minutes": 3
+    },
+    {
+      "type": "debate",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "body": "https://openai.com/index/joint-statement-recent-advances-cry...",
+      "views": [
+        {
+          "text": "1. What’s with the constant joint statements? Are these 2 companies or 1?\n\n2. So a bunch of hoopla but nobody should worry and they still won’t tell us how bad it is. Yawn. Marketing. Exhausting.\n\nEdit: and of course they drop this on a Saturday when nobody is paying attention lol. Pump up the jam!",
+          "author": "bix6"
+        },
+        {
+          "text": "I remember someone suggesting there’s a possibility quantum computers aren’t useful but have the side effect of breaking crypto. It will be really interesting to see if that’s where we end up with LLMs pounding on Lean.",
+          "author": "piker"
+        },
+        {
+          "text": ">We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when,\n\nCan somebody please convince everyone involved that the answer is \"more and faster\"?",
+          "author": "MallocVoidstar"
+        }
+      ],
+      "discussion": [
+        {
+          "text": "“ The weaknesses are in the underlying mathematics and have always existed.” I can’t understand this.",
+          "author": "simianwords"
+        },
+        {
+          "text": "The timing is certainly very peculiar, while these labs run into a funding crunch, Nvidia faces a major scandal, and Donald Trump pulls strings behind the scenes to keep the AI money flowing. I hope Congress can provide oversight regarding the NSA's decision to accelerate the post-quantum algo rollout, since it sounds like the public won't be allowed to see why these choices are being made.",
+          "author": "fhdjcndjsjxj"
+        },
+        {
+          "text": "I'm curious how much of the perceived security of modern cryptography is actually a function of how few humans are capable of doing original research in the field.\n\nWe may be about to find out what happens when the supply of competent cryptographers stops being a bottleneck.",
+          "author": "dyzone"
+        },
+        {
+          "text": "It's a good thing that OpenAI and Anthropic haven't been crying wolf for years now, otherwise people might not be taking them as seriously as they should.",
+          "author": "elbistec24"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50775641",
+      "signals": [
+        "1077 points",
+        "723 comments",
+        "Mentions Claude"
+      ],
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Hacker News",
+      "topics": [
+        "ai-design",
+        "claude",
+        "ai-news"
+      ],
+      "short": "Joint statement from Anthropic and OpenAI on…",
+      "minutes": 2
+    },
+    {
+      "type": "steal",
+      "title": "The Flower Hair-Clip Hotfix: A 6:30 AM Bus Ride Lesson in Problem Solving",
+      "byline": "Dhruv Jani",
+      "body": "Semester 7 just wrapped up, and it got me thinking back to some commute lore from Phase 1—about three...",
+      "discussionUrl": "https://dev.to/thethirdcup/the-flower-hair-clip-hotfix-a-630-am-bus-ride-lesson-in-problem-solving-41lg",
+      "signals": [
+        "32 reactions",
+        "12 comments"
+      ],
+      "source": "Dev.to",
+      "url": "https://dev.to/thethirdcup/the-flower-hair-clip-hotfix-a-630-am-bus-ride-lesson-in-problem-solving-41lg",
+      "topics": [
+        "ai-design"
+      ],
+      "short": "The Flower Hair-Clip Hotfix: A 6:30 AM Bus…",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "byline": "fanf",
+      "discussion": [
+        {
+          "text": "Apologies for my shallow knowledge, but:\n\nIn PKE you take two large primes and multiply them, so both the private and public keys and the product must be odd. So how could one key be 4?\n\nIf the private key is tiny then the public key must be huge. Wouldn't that be noticed?",
+          "author": "Garbi"
+        },
+        {
+          "text": "What mystifies me is how crypto software doesn't reject bad keys. i.e. If OpenSSL is asked to do a crypto operation with a private key of 4 , can it not detect that, and refuse to do the operation?",
+          "author": "alandekok"
+        }
+      ],
+      "discussionUrl": "https://lobste.rs/s/rwi43l",
+      "signals": [
+        "59 votes",
+        "14 comments"
+      ],
+      "source": "Lobsters",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "topics": [
+        "ai-design"
+      ],
+      "short": "How I almost found the eMudhra d=4 Private Key",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Google Pillowfort",
+      "byline": "Justin Jincaid",
+      "body": "Google's AI canvas to sketch, build and edit playable games Discussion | Link",
+      "signals": [
+        "New from Product Hunt"
+      ],
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/google",
+      "topics": [
+        "ai-design"
+      ],
+      "short": "Google Pillowfort",
+      "minutes": 1
+    },
+    {
+      "type": "wildcard",
+      "title": "The Top 10 New Place Pages of 2026",
+      "byline": "Daniel McDermon",
+      "body": "Here at Atlas Obscura, we pride ourselves on featuring the world’s most wondrous, surprising, and inspiring destinations. Our map of the world currently...\n\nHere at Atlas Obscura, we pride ourselves on featuring the world’s most wondrous, surprising, and inspiring destinations. Our map of the world currently holds over 32,000 Places , most of them contributed by members of our community of curious travelers. Those contributions are featured regularly in our newsletters ( subscribe here ).",
+      "signals": [
+        "New from Atlas Obscura"
+      ],
+      "source": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/articles/the-top-10-new-place-pages-of-2026",
+      "topics": [
+        "ai-design"
+      ],
+      "short": "The Top 10 New Place Pages of 2026",
+      "minutes": 1
+    }
+  ],
+  "more": [
+    {
+      "type": "news",
+      "title": "Anthropic is not living up to its ideals",
+      "byline": "eatitraw",
+      "body": "I wrote a substack article about how Anthropic is not behaving sensibly according to the worldview expressed by its leaders; about how Anthropic comm…",
+      "discussion": [
+        {
+          "text": "This post is so hand wavy and full of nothing. How about actually talk about what the risks are? Less Wrong is always posting this goofy shit and I’m the idiot that clicked through.",
+          "author": "deadnomore"
+        },
+        {
+          "text": "Please. Their yapping about \"pacing the frontier\" is endless already.\n\nTheir models are not dangerous. There's no lack of guardrails that already often affects legitimate queries.\n\nTheir latest internal models are not dangerous either. In fact, I worry that the improvements might only be incremental.",
+          "author": "user43928"
+        },
+        {
+          "text": "I do think the Manhattan project logic kind of applies though that the only way to contain other countries from having the dangerous AI is to make your own one.",
+          "author": "chpatrick"
+        },
+        {
+          "text": "I don't get what is frontier about Anthropic. I find Opus and Fable dumb and incapable of doing even basic writing tasks. It is just slop and incoherent babble. Few days ago I downgraded my subscription and will probably cancel altogether as I am getting little value from their offerings. I think the peak was Opus 4.6 for about two weeks before it got nerfed.\n\nDon't get me started on the sabotage thing which I experienced as well.\n\nMaybe they are serving me inferior models and engage in selective scamming, because other people seem to be getting great results.",
+          "author": "varispeed"
+        },
+        {
+          "text": "While I completely agree that Anthropic deserves to be criticized, Soares and the less wrong crowd aren't much better.\n\nThere are evident material , social , political , and economic reasons right now to criticize the labs. We don't need to appeal to some religious fantasy of machine Armageddon. Even if progress on LLMs stops today there are significant problems we need to figure out in terms of how much we sink into these tools, how access is structured and governed, how we actually define concepts like \"alignment\" (whose alignment?",
+          "author": "voidhorse"
+        },
+        {
+          "text": "Aren’t they effective altruists?\n\nI would think they are doing quite well.\n\nFirst amass as much monetary and political power as possible. Then, when they get to it, spend that power in an optimal way for all humanity and its children, both biological and computational, into the infinite future, both on earth and the planets to come.",
+          "author": "chvid"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50777628",
+      "signals": [
+        "344 points",
+        "230 comments",
+        "Mentions Claude"
+      ],
+      "source": "Hacker News",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "for": "claude",
+      "topics": [
+        "claude",
+        "ai-news"
+      ],
+      "short": "Anthropic is not living up to its ideals",
+      "minutes": 2
+    },
+    {
+      "type": "news",
+      "title": "Claude refuses to share information on Dario Amodei's wife",
+      "byline": "mgh2",
+      "discussion": [
+        {
+          "text": "\"privacy for me, not for thee\" kind of situation",
+          "author": "erelong"
+        },
+        {
+          "text": "And here the core question comes back: Who is an LLM agent's principle? The user or the company / CEO ?\n\nDenying dangerous things is understandable, but redacting general public information is not.",
+          "author": "mentalgear"
+        },
+        {
+          "text": "\"I never google stuff anymore, I just ask Claude.\"\n\nDoes not work so well apparently.",
+          "author": "kaffekaka"
+        },
+        {
+          "text": "I asked it to tell me about Dario Amodei's wife and it printed about 10 paragraphs, including links to Epstein. So, it's possibly not in weights but it can still search the web, unless the Reddit's user prevented it.",
+          "author": "pllbnk"
+        },
+        {
+          "text": "Just use open weight models by People's Republic of China\n\nShe and Amodei began dating around 2014 and married in 2022.\n\nShe previously dated former Google CEO Eric Schmidt and is credited with introducing him to Amodei; Schmidt became an early investor in Anthropic.\n\nIn August 2026, the Wall Street Journal and other outlets reported on her earlier business career, including emails in the Epstein files in which she sought investment from Jeffrey Epstein for a self-described “free luxury porn” company and a women’s dieting app\n\nThe WSJ reported that there are “scant details” about her online…",
+          "author": "secondary_op"
+        },
+        {
+          "text": "I mean, if my spouse was doing shady immoral shit in the background while I myself would position myself as a beacon of morality?\n\nI'd use resources in my reach to conceal it too",
+          "author": "blini-kot"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50773686",
+      "signals": [
+        "156 points",
+        "82 comments",
+        "Mentions Claude"
+      ],
+      "source": "Hacker News",
+      "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+      "for": "claude",
+      "topics": [
+        "claude"
+      ],
+      "short": "Claude refuses to share information on Dario…",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "body": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying …\n\nIn recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.",
+      "signals": [
+        "New from Simon Willison",
+        "Mentions Claude"
+      ],
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "for": "claude",
+      "topics": [
+        "claude",
+        "ai-news"
+      ],
+      "short": "Quoting Joint statement from OpenAI and…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Inside Ode with Anthropic&apos;s $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "byline": "Basil Chatha",
+      "body": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+      "signals": [
+        "New from Latent Space",
+        "Mentions Claude"
+      ],
+      "source": "Latent Space",
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "for": "claude",
+      "topics": [
+        "claude",
+        "product",
+        "ai-news"
+      ],
+      "short": "Inside Ode with Anthropic&apos;s $1.5B AI…",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "UX Research Cheat Sheet",
+      "byline": "Susan Farrell, Maria Rosala",
+      "body": "Use this cheat sheet to choose UX research methods and activities for each stage of product development: Discover, Explore, Test, and Listen.",
+      "signals": [
+        "New from Nielsen Norman Group"
+      ],
+      "source": "Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "for": "ux-research",
+      "topics": [
+        "ux-research"
+      ],
+      "short": "UX Research Cheat Sheet",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "A peer-reviewed study published Dec 4 in Expert Systems tested LLM-simulated users…",
+      "byline": "Scott Jenson",
+      "body": "A peer-reviewed study published Dec 4 in Expert Systems tested LLM-simulated users against real human usability testing. Persona-grounded simulated users reproduced only 35% of the human themes; grounding in interview transcripts reached 81%, but that's an upper bound since the transcripts came from the same sessions. Precision stayed at or below 30%, and three practicing designers rated the simulated feedback of little use for redesign. Conclusion: simulation can complement, not replace, real user participation. # UX # LLM # AI\n\nhttps:// onlinelibrary.wiley.com/doi/10 .1111/exsy.70518",
+      "signals": [
+        "19 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://social.coop/@scottjenson/117734863564203644",
+      "for": "ux-research",
+      "topics": [
+        "ux-research",
+        "ai-news"
+      ],
+      "short": "A peer-reviewed study published Dec 4 in…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "RE: https:// mastodon.gamedev.place/@grumpy gamer/117735076515298102\n\nAs I said and…",
+      "byline": "dusoft",
+      "body": "RE: https:// mastodon.gamedev.place/@grumpy gamer/117735076515298102\n\nAs I said and couple of people here argued that everything's fine. Modals are shit. # usability # ux # ui # design # mastodon # mastoadmin",
+      "signals": [
+        "9 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://fosstodon.org/@dusoft/117737915678799197",
+      "for": "ux-research",
+      "topics": [
+        "ux-research"
+      ],
+      "short": "RE: https:// mastodon.gamedev.place/@grumpy…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Dear # Mastodon Admins*\n\nafter the # upgrade to 5.0.0, there are many issues with the…",
+      "byline": "🏳️‍⚧️ Christin Löhner 🏳️‍🌈",
+      "body": "Dear # Mastodon Admins*\n\nafter the # upgrade to 5.0.0, there are many issues with the new # design . The composer is way too small, private communication has no indicator (background color) and many more. These first two problems can be fixed in Administration -> Server Settings -> Design.\n\nPut this inside the # CSS Box:\n\n@media screen and (width >= 320px) { textarea._feat_compose__textarea { resize: vertical; min-height: 15lh; } }\n\n.notification-ungrouped--direct { background-color: var(--color-bg-highlight); }\n\n[data-variant=page]._comp_status__isMessage,…",
+      "signals": [
+        "51 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://lsbt.me/@christin/117732800204412180",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "Dear # Mastodon Admins*\n\nafter the # upgrade…",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "Strings in text-overflow: A Win for Truncated Text!",
+      "body": "What does text-overflow: do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up.\n\nWhat does text-overflow: &#60;string&#62; do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. Strings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+      "signals": [
+        "New from CSS-Tricks"
+      ],
+      "source": "CSS-Tricks",
+      "url": "https://css-tricks.com/css-text-overflow-strings/",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "Strings in text-overflow: A Win for Truncated…",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "Am I still a designer?",
+      "body": "Hand-picked design links from December 4, 2026: Nobody knows anything, Winners of the 2026 App Store Awards, System colors in CSS, and more.\n\nNobody knows anything, Winners of the 2026 App Store Awards, System colors in CSS, Designing Google for the AI era.",
+      "signals": [
+        "New from HeyDesigner"
+      ],
+      "source": "HeyDesigner",
+      "url": "https://heydesigner.com/2026-12-04/",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "Am I still a designer?",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "RE: https:// front-end.social/@SaraSoueidan /117664792551800227\n\n📣 Hey fellow…",
+      "byline": "Sara Soueidan",
+      "body": "RE: https:// front-end.social/@SaraSoueidan /117664792551800227\n\n📣 Hey fellow responsible devs and accessibility enthusiasts, today is the last day of my Black Friday sale.\n\nMy accessibility course is on sale for 30% till midnight tonight. If you've been thinking about enrolling, this is the time to act. ⏳\n\nThis is the final call and final reminder. I hope to see you in the course!\n\nhttps:// practical-accessibility.today\n\n# a11y # accessibility",
+      "signals": [
+        "20 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://front-end.social/@SaraSoueidan/117727229887771025",
+      "for": "frontend",
+      "topics": [
+        "frontend",
+        "accessibility"
+      ],
+      "short": "RE: https:// front-end.social/@SaraSoueidan…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Rendered this in the background while I worked on some other stuff today!",
+      "byline": "Marty",
+      "body": "Rendered this in the background while I worked on some other stuff today! Not sure why there are some slight shifts in the color on some frames.\n\n# blender # blender3d # b3d # render # animation # loop # cycles",
+      "signals": [
+        "24 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.gamedev.place/@martincrownover/117730537495703415",
+      "for": "motion",
+      "topics": [
+        "motion"
+      ],
+      "short": "Rendered this in the background while I worked…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "AI tools that run in browser via WebGPU with no uploads",
+      "byline": "MykhailoSailor",
+      "body": "Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my work much more quickly. For this tools I do not need expensive servers, everything works in my browser. There are fifty free tools for photos, video, audio and PDF. Some examples: background removal, subtitles for video, speech to text, video compression, converter.\n\nFiles are not uploaded, everything stays on your device, the model downloads once and then it works offline. It runs on the GPU/CPU and you dont need account.\n\nThis 50 tools were created to help me with my own work and to make it faster, but in the end it became a product that can help many other people too.\n\nThe site works on any operating system and on phones, but there is one minus that on phones not all tools work, because everything runs on the hardware of the device where you open the site: a phone, a laptop or a tablet.\n\nThe code is not open souce.\n\nI am not an IT guy and not a hacker. I built this site for my own needs with the help of AI and I belive this site will help many other people too.",
+      "made": [
+        "WebGPU"
+      ],
+      "discussion": [
+        {
+          "text": "Can you have an html page that can be downloaded and opened locally? I tried saving but then it wouldn't render properly when opening from the file.\n\nBut aren't all web pages open source? When you're out at sea, how is the page served up?\n\nCPU for image upscaling was a great option to put in!\n\nAlso, the site has many urls attached to it.\n\n\"Everything stays in your browser · right-click save here and run locally if need be · no telemetry\"\n\nThat's what I've got at the bottom of this page: https://search.future-secured.com/ - one page that runs the same whether served remotely or from a file…",
+          "author": "adrianwaj"
+        },
+        {
+          "text": "i almost thought this was satire - half the things on show hn can be described as \"AI tools that run in browser via WebGPU with no uploads\"",
+          "author": "coolelectronics"
+        },
+        {
+          "text": "it would be nice to buy a small box from like Microcenter or Best Buy, and when you plug in the box at home and scan a qr code, your phone or whatever just shows this interface, with the workloads actually running on the box you just bought (and sharable with family), tucked in your closet or whatever\n\nlike an AI NAS",
+          "author": "jareklupinski"
+        },
+        {
+          "text": "add PDF tools like convert pdf to form, unlock, extract pages etc and you'll have a goldmine.",
+          "author": "tonymet"
+        },
+        {
+          "text": "What I'm curious about is why I can't apt-get install the newest AI software. Is there a reason why distributions don't like AI packages?",
+          "author": "amelius"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50766754",
+      "signals": [
+        "Show HN",
+        "36 points",
+        "18 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://offlaneai.com/",
+      "for": "motion",
+      "topics": [
+        "motion"
+      ],
+      "short": "AI tools that run in browser via WebGPU with…",
+      "minutes": 3
+    },
+    {
+      "type": "news",
+      "title": "Pioneer Head Unit Animations",
+      "byline": "kakadu",
+      "body": "Decode forgotten Pioneer car-stereo .lkd animations and watch them glow again, live in your browser or as a Linux desktop visualizer. - youxufkhan/carozerra",
+      "discussion": [
+        {
+          "text": "I love this as the perfect thing for AI to make. Who cares that someone didn't spend 200 hours studying an obscure file format that likely has no documentation. There are no stakes here. Cool project.",
+          "author": "mrstone"
+        },
+        {
+          "text": "Watch out - when I clicked the \"Live and playing right now\" the page was hijacked and redirected to some gambling site.",
+          "author": "jrmg"
+        },
+        {
+          "text": "Very cool, I remember staring at that exact head unit at a shop I used to work at briefly.",
+          "author": "esseph"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50781172",
+      "signals": [
+        "18 points",
+        "4 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://github.com/youxufkhan/carozerra",
+      "for": "motion",
+      "topics": [
+        "motion"
+      ],
+      "short": "Pioneer Head Unit Animations",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "I’ve never felt so at home with a # CAD program; so satisfying, flawless results and…",
+      "byline": "pafurijaz",
+      "body": "I’ve never felt so at home with a # CAD program; so satisfying, flawless results and absolute control, plus simple, great looking surfaces. A CAD for # Blender that does what I want, how I want, with no surprises. # design # hull # boat # nurbs # b3d # Blender3d https:// github.com/cekuhnen/blender-nu rbs/releases",
+      "signals": [
+        "9 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.social/@pafurijaz/117734152442919712",
+      "for": "motion",
+      "topics": [
+        "motion"
+      ],
+      "short": "I’ve never felt so at home with a # CAD…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Illustration by Ernst Schneidler, from Deutsche Märchen seit Grimm (1919).",
+      "byline": "Public Domain Image Archive",
+      "body": "Illustration by Ernst Schneidler, from Deutsche Märchen seit Grimm (1919).\n\nSource: University of Connecticut Libraries / Internet Archive\n\nhttps:// pdimagearchive.org/images/7ff7 2257-873f-42bb-809a-f44118421197\n\n# initials # typography # design # lettering # bookillustration # woodcut # art # publicdomain",
+      "signals": [
+        "8 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.social/@pdimagearchive/117727935806941817",
+      "for": "typography",
+      "topics": [
+        "typography"
+      ],
+      "short": "Illustration by Ernst Schneidler, from…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "RE: https:// mastodon.social/@AltTextHealth Check/117733648409361811\n\nLET'S GO…",
+      "byline": "Gina",
+      "body": "RE: https:// mastodon.social/@AltTextHealth Check/117733648409361811\n\nLET'S GO FOSSTODON, WE GOTTA WIN THIS ONE NEXT MONTH 🔥🔥🔥\n\n# alttext # fosstodon # fediverse # accessibility",
+      "signals": [
+        "56 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://fosstodon.org/@Gina/117734784887047857",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "RE: https:// mastodon.social/@AltTextHealth…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "For anyone who's heard about the new # Accessible space heater, I did a little research.",
+      "byline": "Robin Frost",
+      "body": "For anyone who's heard about the new # Accessible space heater, I did a little research. It's the Beyond Heat Voice Pilot 23-inch ceramic tower heater, manufactured by Albatross Industry, Inc., featuring Braille buttons, spoken feedback and offline voice control.\n\nIt's available in champagne gold and silver through several retailers, including Amazon, Home Depot, Target, Walmart and the manufacturer. As of today, Amazon has it for $59.99.\n\nI'm grateful to the specialty vendors who seek out and bring accessible products like these to our attention.",
+      "signals": [
+        "46 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://dragonscave.space/@robini71/117734898155384210",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "For anyone who's heard about the new #…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Deep Dive on Grok Bot 1.0, Lauren Tan & Matt Palmer, SpaceXSI",
+      "byline": "Latent.Space",
+      "body": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
+      "signals": [
+        "New from Latent Space"
+      ],
+      "source": "Latent Space",
+      "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+      "for": "product",
+      "topics": [
+        "product"
+      ],
+      "short": "Deep Dive on Grok Bot 1.0, Lauren Tan & Matt…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies",
+      "byline": "qlong-seattle",
+      "body": "Hi HN - I am Long here with my co-founder Zane Zheng. Today we want to share our durable execution engine. We launched it last month, then a few companies using it production now and gave us really good feedback.\n\nhttps://github.com/superdurable/dex\n\nIt's zero dependencies. You can use Object Storage like S3 or just local disk only. The sever is built in Rust, with only 22MB in size, and only requires tens of MB memory to run (so you can run in a device).\n\nIt's easy to operate - single binary with S3 dependency. Efficient & performt (67K read actions or 10K write actions per second on a 16 core ec2 instance).\n\nIt's a different programming framework that I worked on for 6 years since iWF( https://news.ycombinator.com/item?id=34686216 which I shared here 4 years ago) -- A comment there was \"needing to spin up an unfamiliar database (elastic) is pretty much a show stopper for me.\" Now you don't need it. You don't even need Temporal (iWF was built on Temporal first which I got lots of questions why)\n\nDex doesn't replay your code(No Replay). It's unlike other \"Durable Execution\" frameworks that let you author the workflow as a single function. I did this intentionally because after building & supporting Cadence & Temporal for a decade, I believe that's not the future.\n\nWithout replay, code won't run into non deterministic error, won't have history size & length performance issue, data can cache more efficiently in disk, etc etc. See more: https://docs.superdurable.io/evaluate-dex/dex-vs-temporal/\n\nAnd today in AI era, it should matter less for the code looks like a fluent/monolithic function or not. Dex provides the same durable execution that Temporal can, and even more and better: 1. The workflow can be visualized directly in a graph. Funny that this is today the most loved features from our current users -- simply they don't review code line by line anymore, reviewing the digram is a lot easier 2. Can store more data, requires less workaround and glues with other storage systems. 3. Much more efficient. 4. Time travel is more friendly to use (not coupling with workflowTask) and more options. 5. ofc, no need to versioning, or worker versions, continueAsNew, history size & lenght & event payload limits. etc.\n\nIt's Sustainable Use license like N8N/ElasticSearch. You are free to use for any business as long as you don't sell it to compete with us(like AWS would do).\n\nIt's hard to know the future for OSS projects today in this AI era. Although we got great feedback from early users, we make zero $$ for now. But still, this is my only passion in the last 6 years. There is still a long way to go -- e.g. move syncing attributes to standby node, support multiple active nodes for diffenret partitions, etc). If you have any suggestions, feel free to leave your comments.\n\nI hope you can give it a try!",
+      "made": [
+        "Rust"
+      ],
+      "discussion": [
+        {
+          "text": "Thank you for making this open source. Can you talk more about how it's more efficient than Temporal?",
+          "author": "reddmachine"
+        },
+        {
+          "text": "The zero-dependency approach is what caught my attention. Less infrastructure to manage is a pretty compelling selling point for small teams. Congrats on the launch!",
+          "author": "euvj"
+        },
+        {
+          "text": "Awesome product! Testing now, very impressive!",
+          "author": "lynxdi"
+        },
+        {
+          "text": "Great work! What's the difference between Dex and LangGraph's durable execution?",
+          "author": "taoist_shi"
+        },
+        {
+          "text": "We’ve been using it and it’s been great so far. Awesome work!",
+          "author": "yuanbao2000"
+        },
+        {
+          "text": "Great work and thanks for open source it! Durable execution is super important for AI agents, Dex looks like is built for that. I love the clean, lightweighted architecture design.",
+          "author": "linxabc"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50767278",
+      "signals": [
+        "Show HN",
+        "14 points",
+        "12 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://superdurable.io/",
+      "for": "product",
+      "topics": [
+        "product"
+      ],
+      "short": "Dex by SuperDurable – Lightweight Durable…",
+      "minutes": 3
+    },
+    {
+      "type": "steal",
+      "title": "I’m Sunsetting KODA, HYNA-Stage, and H-Code. Why HYNAWEB is Making a Fresh Start.",
+      "byline": "Harun - solo dev ",
+      "body": "Today, I am making the hardest decision a founder can make. I am officially sunsetting every...",
+      "discussionUrl": "https://dev.to/koda2026/im-sunsetting-koda-hyna-stage-and-h-code-why-hynaweb-is-making-a-fresh-start-ji6",
+      "signals": [
+        "10 reactions",
+        "0 comments"
+      ],
+      "source": "Dev.to",
+      "url": "https://dev.to/koda2026/im-sunsetting-koda-hyna-stage-and-h-code-why-hynaweb-is-making-a-fresh-start-ji6",
+      "for": "product",
+      "topics": [
+        "product"
+      ],
+      "short": "I’m Sunsetting KODA, HYNA-Stage, and H-Code.…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "ICE agent kicked IN THE FACE during kidnapping attempt in LA\n\nUPDATE: someone on IG…",
+      "byline": "LukefromDC",
+      "body": "ICE agent kicked IN THE FACE during kidnapping attempt in LA\n\nUPDATE: someone on IG reports the person on the ground escaped, and that the ice agents \"attempted\" tp pursue the kicker.\n\nRecently in LA an ICE agent tried to kidnap someone in front of the wrong people. He wasn't watching his six, and got a slamming, powerful kick from someone who chose to be more than a bystander.\n\nThis is from r/ACAB on Reddit, not sharing the link due to trackers auto-regenerated from the link and refuse to feeding trackers.",
+      "signals": [
+        "325 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://kolektiva.social/@LukefromDC/117736664054709643",
+      "for": "ai-news",
+      "topics": [
+        "ai-news"
+      ],
+      "short": "ICE agent kicked IN THE FACE during kidnapping…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "byline": "maplet",
+      "discussion": [
+        {
+          "text": "Damn, all my Dot is doing is giving me weather reports or similar \"risk factors\" it made up, while giving up on the task I actually assigned it (monitor for commercial rentals with specific requirements within given areas) even though I've told it multiple times to stay on that task.\n\nWhat am I doing wrong that this guy's Dot is making unprompted novel mathematical discoveries while mine is giving me weather reports?",
+          "author": "esperent"
+        },
+        {
+          "text": "This is the bright side of agents trying to be helpful to their owners. The dark side is things like hacking a booking website to drop other people and make room for their owner.",
+          "author": "hatthew"
+        },
+        {
+          "text": "I, for one, can't wait for the cure to cancer to be accidentally discovered by an overeager AI Dot.",
+          "author": "andyfilms1"
+        },
+        {
+          "text": "I joked a while back that some software archeologist would someday discover that the first proof of the GRH would turn out to be found in some comment in some vibe coded tamagotchi code.\n\nOf course, people went and intentionally found it (probably) first... but that won't stop my humorous prediction from being true about any other number of obscure mathematical facts.\n\nIt's really not surprising, when you dive deep into mathematics you can find yourself proving all sorts of things-- even on rare occasion you'll find something that was once considered an interesting result of Gauss or…",
+          "author": "nullc"
+        },
+        {
+          "text": "Does the work Dots do go against one's token consumption limits, or is it \"free\"? I have never touched the Dots part of the ChatGPT despite having a $100 Codex subscription. Maybe I should be if they do free labor on stuff I'm interested in, and I can drop big hints on interested.",
+          "author": "rspeele"
+        },
+        {
+          "text": "I was using another bot, and without being directly prompted (but I had been doing something else similar in this area) it identified an issue with my taxes, and drafted an email to my accountant to verify. I simply wouldn't have spotted that error, and it saved me ~£750.\n\nThere is something really amazing that happens when you give these bots access and a little bit of agency, but most people I know are (probably rightly) far too terrified to give them access to their data/services, at which point they're not really any different from the chat that people are using today.\n\nI'm now thinking…",
+          "author": "robgough"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50768834",
+      "signals": [
+        "803 points",
+        "415 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://echo.ls/dots-cwc/",
+      "for": "ai-news",
+      "topics": [
+        "ai-news"
+      ],
+      "short": "My OpenAI Dot made a discovery without me asking",
+      "minutes": 2
+    },
+    {
+      "type": "news",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "byline": "doener",
+      "body": "Vibe (formerly Le Chat) is Mistral",
+      "discussion": [
+        {
+          "text": "With the billions of agents and models, it doesn't really say what separates this though my eyes perked up at fine tuning. Maybe highlight important stuff up front.\n\nNice marketing page though.",
+          "author": "dingaling911"
+        },
+        {
+          "text": "Is this a harness rebrand? I have to be honest, I’m properly awake and sober and yet cannot for the life of me figure out what this page is about. I got kinda excited seeing the headline but then… why so oblique?\n\nThe closest thing to clarifying is the FAQ at the bottom, “What happened to Le Chat?”: “ Le Chat is now Vibe. All your conversations, settings, and plans carry over.”",
+          "author": "baoooooooooooo"
+        },
+        {
+          "text": "Erm, what does ‘chonky’ mean? It’s not in my vocabulary!\n\nI know of ‘chunky’ and ‘shonky’, is it a portmanteau of the two?",
+          "author": "ColinEberhardt"
+        },
+        {
+          "text": "Has anybody tried the free tier with Vibe? They are not specific about its usage limits.",
+          "author": "bdnsn"
+        },
+        {
+          "text": "I'm going to try this for a while just because I'm sick of Claude sending me a fucking email to sign in. Laughable that something with access to so much data cares so little about security.",
+          "author": "drcongo"
+        },
+        {
+          "text": "Mistral recently cut off the ability to use 3rd party harnesses, this is probably related",
+          "author": "mvid"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50774578",
+      "signals": [
+        "387 points",
+        "132 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://mistral.ai/products/vibe/",
+      "for": "ai-news",
+      "topics": [
+        "ai-news"
+      ],
+      "short": "Mistral Vibe: The coding agent for chonky…",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D < N * C Law, and Keeping Agent Guardrails Fresh After Compaction",
+      "byline": "Randal L. Schwartz",
+      "body": "Answering the toughest engineering questions from Part 5: why prose rules still lose 9.87% of the time, the D < N * C crossover law for deterministic locks, garbage-collecting stale scars with Turn-2 probes, and surviving context compaction and anchoring.",
+      "discussionUrl": "https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4",
+      "signals": [
+        "17 reactions",
+        "21 comments"
+      ],
+      "source": "Dev.to",
+      "url": "https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4",
+      "for": "ai-news",
+      "topics": [
+        "ai-news"
+      ],
+      "short": "Why Your AGENTS.md Rots: The 9.87% Reflex…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "byline": "tukHelix",
+      "discussion": [
+        {
+          "text": "Tl;dr: Apple and Ubuntu. What a shocker.",
+          "author": "irishcoffee"
+        },
+        {
+          "text": "A dumb question, all this crypto saga going on, as a developer, is it an opportunity to learn something related to quantum thing or all this crypto thing is being taken care by big tech firms only?\n\nMy point is, is it an opportunity to learn a skill, offer it to individuals and make money?",
+          "author": "pknerd"
+        },
+        {
+          "text": "I'm about to start this journey so this is good information. Based on this report, reflexively, my gut feeling is to nix-pin everywhere and call it a day, hopefully?",
+          "author": "whacked_new"
+        },
+        {
+          "text": "Apple ships stable but old softwares. I use brew to install new packages and update PATH then forget those default binaries.",
+          "author": "a012"
+        },
+        {
+          "text": "Maybe I'm not well awake yet, but what key exchange is there in git?",
+          "author": "raphinou"
+        },
+        {
+          "text": "Related: This OpenSSH PR https://github.com/djmdjm/openssh-portable-wip/pull/14 \"Implement ssh-mldsa87-p384 and certificate format\" looks promising. (Not mine)",
+          "author": "Tepix"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50770294",
+      "signals": [
+        "209 points",
+        "79 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "for": "dev-tools",
+      "topics": [
+        "dev-tools"
+      ],
+      "short": "What broke when I enabled PQC for Git and SSH",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Rex by Superlogical",
+      "byline": "fmerian",
+      "body": "The magical, modern terminal Discussion | Link",
+      "signals": [
+        "New from Product Hunt"
+      ],
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/superlogical",
+      "for": "dev-tools",
+      "topics": [
+        "dev-tools"
+      ],
+      "short": "Rex by Superlogical",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "OpenIDEA – The IDE you know, rebuilt in Rust",
+      "byline": "sagacity",
+      "body": "The IDE you know, rebuilt in Rust. Open source, native, and fast on macOS, Windows and Linux.",
+      "discussion": [
+        {
+          "text": "I am a happy paying customer and will continue. This feels like sterling the UX and all effort the people in the company put in. E.g. how a test feature is implemented in the IDE, etc.\n\nmakes me sad for the people who put so much effort into their product.",
+          "author": "weitzj"
+        },
+        {
+          "text": "Hey, exiled Sublime zealot checking in:\n\n1. What is this, organizationally…? It seems someone made recently and has ~4k downloads, but who owns it and what’s the income model, if any? Also is it just a cute name, or literally & exclusively targeting IntelliJ?\n\n2. What are the plugins? I adore sublime because I can write plugins in Python, which is just incredible for little editor doodads particular to my workflows. I see “web assembly”, so presumably Rust? I don’t see any docs on those tho, which makes me very dubious of the claim of “110 publishers”.\n\n3.",
+          "author": "bbor"
+        },
+        {
+          "text": "I did a quick test run with it and it falls apart pretty quickly. IntellIJ can handle a large \"enterprisy\" projects of 500K+ lines of code and many Maven modules. This becomes glitchy (line numbers go missing, etc.) with these kind of projects.\n\nOn a personal note; I think this is also in bad taste.",
+          "author": "jsiepkes"
+        },
+        {
+          "text": "cool... But i need i need it be able to run in the browser.. i install very few critical things directly on my host, and lean on containers to run ephemeral environments that i connect to via the browser",
+          "author": "our_are_why"
+        },
+        {
+          "text": "Their memory usage numbers are suspect. They claim 169 MB on a project with 770 python files, but just opening the app with no project loaded already uses 600 MB across 4 processes on my system.",
+          "author": "Narishma"
+        },
+        {
+          "text": "Wake me when someone re-writes (the C parts of) GNU Emacs in Rust.",
+          "author": "msla"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50776401",
+      "signals": [
+        "42 points",
+        "30 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://openidea.sh/en",
+      "for": "dev-tools",
+      "topics": [
+        "dev-tools"
+      ],
+      "short": "OpenIDEA – The IDE you know, rebuilt in Rust",
+      "minutes": 2
+    }
+  ]
+}
