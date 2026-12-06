@@ -1049,21 +1049,59 @@
     }
   });
 
-  fetch('editions/latest.json', { cache: 'no-store' })
-    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(function (data) {
-      if (!data || !data.stories || !data.stories.length) throw new Error('empty');
-      edition = data;
+  // ---------- loading the edition ----------
+  // GitHub rebuilds the site every time the edition or the app changes; for a minute or so
+  // the file can be missing. So: try a few times, then use the last edition this phone saw.
+  var started = false;
+  function start(data, stale) {
+    edition = data;
+    if (!started) {
+      started = true;
       // New people see the topic picker once. Anyone who has used Sift before skips it.
       if (!store('sift-welcomed', false)) {
         var used = store('sift-saved', []).length || store('sift-sparks', []).length || store('sift-install-dismissed', false) || Object.keys(readDays()).length;
         save('sift-welcomed', true);
         if (!used && (location.hash || '#/') === '#/') location.hash = '#/welcome';
       }
-      window.addEventListener('hashchange', function () { if (location.hash !== '#/welcome' && location.hash !== '#/topics') draft = null; route(); });
-      route();
-    })
-    .catch(function () {
-      app.innerHTML = '<p class="error">Today\'s edition isn\'t ready yet. Check back soon.</p>';
-    });
+      window.addEventListener('hashchange', function () { if (location.hash !== '#/welcome' && location.hash !== '#/topics') draft = null; safeRoute(); });
+    }
+    safeRoute();
+  }
+  // A screen that breaks shows a way back instead of a blank page.
+  function safeRoute() {
+    try { route(); }
+    catch (err) {
+      console.error(err);
+      app.innerHTML = '<p class="error">Something went wrong on this screen.</p>' +
+        '<a class="btn btn--solid" href="#/" style="flex:none">Back to today</a>';
+    }
+  }
+  function loadEdition(attempt, quiet) {
+    fetch('editions/latest.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (data) {
+        if (!data || !data.stories || !data.stories.length) throw new Error('empty');
+        try { localStorage.setItem('sift-last-edition', JSON.stringify(data)); } catch (e) { /* full: fine */ }
+        var changed = !edition || edition.date !== data.date || edition.generatedAt !== data.generatedAt;
+        if (!started || changed) start(data);
+      })
+      .catch(function () {
+        // Show the last edition this phone saw straight away, and keep trying quietly.
+        var last = store('sift-last-edition', null);
+        if (!started && last && last.stories && last.stories.length) start(last);
+        if (attempt < 3) { setTimeout(function () { loadEdition(attempt + 1, quiet); }, [2000, 5000, 10000][attempt]); return; }
+        if (quiet || started) return;
+        app.innerHTML = '<p class="error">Sift couldn\'t reach today\'s edition.</p>' +
+          '<button type="button" class="btn btn--solid" data-action="retry" style="flex:none">Try again</button>';
+      });
+  }
+  app.addEventListener('click', function (e) {
+    if (e.target.closest('[data-action="retry"]')) { app.innerHTML = '<p class="loading">Loading today\'s edition…</p>'; loadEdition(0); }
+  });
+  // Coming back online, or back to Sift after a while: check for a newer edition.
+  window.addEventListener('online', function () { loadEdition(0, started); });
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'visible' && edition && /^#\/?$/.test(location.hash || '#/')) loadEdition(0, true);
+  });
+  loadEdition(0);
 })();

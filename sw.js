@@ -2,7 +2,7 @@
 // - The app files are served from cache instantly and refreshed in the background.
 // - Today's edition is fetched fresh when online, and the last copy is shown when offline.
 // Bump VERSION when you want every phone to drop the old cache.
-const VERSION = 'sift-v9';
+const VERSION = 'sift-v10';
 const SHELL = [
   './',
   './index.html',
@@ -28,13 +28,15 @@ self.addEventListener('activate', (event) => {
 });
 
 function networkFirst(request) {
+  // A missing file (GitHub rebuilding the site) counts as offline: use the saved copy.
   return fetch(request)
     .then((res) => {
       if (res.ok) {
         const copy = res.clone();
         caches.open(VERSION).then((c) => c.put(request, copy));
+        return res;
       }
-      return res;
+      return caches.match(request, { ignoreSearch: true }).then((cached) => cached || res);
     })
     .catch(() => caches.match(request, { ignoreSearch: true }));
 }
