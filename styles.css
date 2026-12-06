@@ -14,7 +14,7 @@
   --on-solid: #FFFFFF;
   --code-bg: #121212;
   --code-ink: #EDEDED;
-  --serif: 'Fraunces', Georgia, serif;
+  --serif: 'Syne', 'Inter', system-ui, sans-serif;
   --sans: 'Inter', system-ui, -apple-system, sans-serif;
   --mono: 'JetBrains Mono', ui-monospace, monospace;
 }
