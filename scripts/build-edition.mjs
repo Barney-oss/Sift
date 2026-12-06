@@ -1,6 +1,6 @@
 // Sift: builds today's edition. No AI, no API keys, free to run.
 //
-// 1. Gathers fresh posts from Hacker News, Reddit, GitHub, Bluesky and design blogs.
+// 1. Gathers fresh posts from Hacker News, Reddit, GitHub, Bluesky, Mastodon, Lobsters, Dev.to and design blogs.
 // 2. Ranks them with simple, editable rules (see TASTE below).
 // 3. Picks a flexible number of cards (up to 12): things shipped with Claude, builds, debates,
 //    "steal this", news and one wildcard. Quiet days are shorter, busy days longer.
@@ -41,10 +41,45 @@ const RSS_FEEDS = [
   ['Latent Space', 'https://www.latent.space/feed', 'any'],
   ['Sidebar', 'https://sidebar.io/feed.xml', 'any'],
   ['The Verge', 'https://www.theverge.com/rss/index.xml', 'news'],
+  ['Codrops', 'https://tympanus.net/codrops/feed/', 'steal'],
+  ['Product Hunt', 'https://www.producthunt.com/feed', 'news'],
+  ['The Verge AI', 'https://www.theverge.com/rss/ai-artificial-intelligence/index.xml', 'news'],
+  ['I Love Typography', 'https://ilovetypography.com/feed/', 'steal'],
+  ['Medium: UX research', 'https://medium.com/feed/tag/ux-research', 'steal'],
+  ['Medium: design systems', 'https://medium.com/feed/tag/design-systems', 'steal'],
   ['Colossal', 'https://www.thisiscolossal.com/feed/', 'wildcard'],
   ['Atlas Obscura', 'https://www.atlasobscura.com/feeds/latest', 'wildcard']
 ];
 const BSKY_QUERIES = ['claude design', 'claude figma', 'claude code design', 'figma ai', 'google stitch', 'vibe design'];
+
+// Topics people can pick in Sift. The daily edition (`stories`) stays on AI design tools; each other topic
+// gets a few extra cards (`more`), and every card says which topics it fits. Sift on the device mixes them.
+//   hn: extra Hacker News searches   gh: GitHub searches   masto: Mastodon hashtags   devto: Dev.to tags
+const TOPICS = [
+  { id: 'ai-design', label: 'AI design tools', re: TOPIC },
+  { id: 'claude', label: 'Built with Claude', re: /\bclaude\b|anthropic|\bmcp\b/i, masto: ['claude', 'claudecode'], devto: ['claude'] },
+  { id: 'ux-research', label: 'UX research', re: /\b(ux research|user research|usability|user interviews?|user testing|surveys?|personas?|journey map|card sort|a\/b test|research ?ops|ux metrics)\b/i,
+    hn: ['user research', 'usability'], masto: ['uxresearch', 'ux'], devto: ['ux'] },
+  { id: 'ui-craft', label: 'UI craft', re: /\b(ui design|user interface|interaction design|micro-?interactions?|dark mode|visual design|icon (set|design)|ui patterns?|onboarding flow|empty states?)\b/i,
+    masto: ['uidesign', 'uxdesign'], devto: ['design'] },
+  { id: 'design-systems', label: 'Design systems', re: /\b(design systems?|design tokens?|component librar(y|ies)|storybook|figma variables)\b/i,
+    hn: ['design system'], gh: ['design tokens'], masto: ['designsystems'], devto: ['designsystem'] },
+  { id: 'frontend', label: 'Front-end', re: /\b(css|html|javascript|typescript|react|svelte|vue|astro|tailwind|web components?|frontend|front-end|view transitions?)\b/i,
+    hn: ['css'], masto: ['css', 'webdev'], devto: ['css', 'frontend'] },
+  { id: 'motion', label: 'Motion and 3D', re: /\b(animations?|motion design|lottie|rive|after effects|3d|blender|three\.js|threejs|webgl|webgpu|shaders?|spline)\b/i,
+    hn: ['animation', 'webgl'], masto: ['motiondesign', 'blender', 'threejs'], devto: ['threejs', 'animation'] },
+  { id: 'typography', label: 'Typography', re: /\b(typograph\w*|typefaces?|fonts?|lettering|type design|variable fonts?|kerning)\b/i,
+    hn: ['typography', 'font'], masto: ['typography', 'fonts'] },
+  { id: 'accessibility', label: 'Accessibility', re: /\b(accessib\w*|a11y|wcag|screen readers?|aria|inclusive design|color contrast)\b/i,
+    hn: ['accessibility'], masto: ['a11y', 'accessibility'], devto: ['a11y', 'accessibility'] },
+  { id: 'product', label: 'Product and startups', re: /\b(product managers?|product management|startups?|founders?|pricing|onboarding|retention|product hunt|indie hackers?|bootstrapp\w*)\b/i,
+    hn: ['startup'], devto: ['startup'] },
+  { id: 'ai-news', label: 'AI news', re: /\b(openai|anthropic|gemini|gpt-?\d|llms?|language models?|deepmind|mistral|llama|ai models?|agents?)\b/i,
+    hn: ['llm', 'openai', 'anthropic'], devto: ['ai'] },
+  { id: 'dev-tools', label: 'Dev tools', re: /\b(cli|terminal|editors?|vs ?code|neovim|git|devtools?|compilers?|debugg\w*|ide|zed)\b/i,
+    devto: ['productivity', 'tooling'] }
+];
+const MORE_PER_TOPIC = 4;
 
 const BOOST_CLAUDE = /\bclaude\b|anthropic|\bmcp\b/i;
 const BOOST_DESIGN = /\b(design|designer|ux|ui|figma|typograph|font|color|colour|interface|prototype|accessib|animation|css|layout|icon)/i;
@@ -173,7 +208,8 @@ async function hackerNews() {
     get(`${base}created_at_i>${since},points>20&tags=show_hn`),
     get(`${base}created_at_i>${since},points>15&tags=story&query=claude`),
     get(`${base}created_at_i>${since},points>10&tags=story&query=figma`),
-    get(`${base}created_at_i>${since},points>10&tags=story&query=design`)
+    get(`${base}created_at_i>${since},points>10&tags=story&query=design`),
+    ...TOPICS.flatMap((t) => t.hn || []).map((q) => get(`${base}created_at_i>${since},points>10&tags=story&query=${encodeURIComponent(q)}`).catch(() => ({ hits: [] })))
   ]);
   const seen = new Set();
   return lists.flatMap((l) => l.hits)
@@ -225,7 +261,8 @@ async function github() {
   const since = new Date(NOW - HOURS(24 * 7)).toISOString().slice(0, 10);
   const headers = { Accept: 'application/vnd.github+json' };
   if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
-  const queries = [`figma mcp created:>${since}`, `claude figma created:>${since}`, `design skill created:>${since}`, `ai design created:>${since}`, `claude design created:>${since}`];
+  const queries = [`figma mcp created:>${since}`, `claude figma created:>${since}`, `design skill created:>${since}`, `ai design created:>${since}`, `claude design created:>${since}`,
+    ...TOPICS.flatMap((t) => t.gh || []).map((q) => `${q} created:>${since}`)];
   const out = [];
   for (const q of queries) {
     const data = await get(`https://api.github.com/search/repositories?q=${encodeURIComponent(q)}&sort=stars&order=desc&per_page=10`, { headers });
@@ -287,6 +324,91 @@ async function bluesky() {
   return out;
 }
 
+// Mastodon: public hashtag timelines and today's trending posts on mastodon.social. No sign-up.
+async function mastodon() {
+  const host = 'https://mastodon.social';
+  const tags = [...new Set(['figma', ...TOPICS.flatMap((t) => t.masto || [])])];
+  const lists = await Promise.all([
+    get(`${host}/api/v1/trends/statuses?limit=40`).catch(() => []),
+    ...tags.map((t) => get(`${host}/api/v1/timelines/tag/${encodeURIComponent(t)}?limit=40`).catch(() => []))
+  ]);
+  const seen = new Set();
+  const out = [];
+  for (const p of lists.flat()) {
+    if (!p || !p.id || seen.has(p.url) || p.sensitive || p.reblog) continue;
+    seen.add(p.url);
+    if (NOW - Date.parse(p.created_at) > HOURS(48)) continue;
+    const text = clean(p.content, 600, true);
+    const likes = (p.favourites_count || 0) + (p.reblogs_count || 0);
+    if (likes < 8 || text.length < 80) continue;
+    const link = p.card && p.card.url && /^https?:/.test(p.card.url) ? p.card.url : '';
+    out.push({
+      kind: 'masto',
+      id: p.uri,
+      source: 'Mastodon',
+      title: cut(text.split(/(?<=[.!?])\s/)[0].replace(/#\w+/g, '').trim(), 90),
+      url: p.url,
+      link,
+      author: (p.account && (p.account.display_name || p.account.acct)) || undefined,
+      score: likes,
+      comments: p.replies_count || 0,
+      text,
+      isPost: true
+    });
+  }
+  return out;
+}
+
+// Lobsters: a small, careful link site for programmers, with good comments.
+async function lobsters() {
+  const data = await get('https://lobste.rs/hottest.json');
+  return (data || []).map((x) => ({
+    kind: 'lobsters',
+    id: x.short_id,
+    source: 'Lobsters',
+    title: x.title,
+    url: x.url || x.short_id_url,
+    discussion: x.short_id_url,
+    author: typeof x.submitter_user === 'string' ? x.submitter_user : x.submitter_user && x.submitter_user.username,
+    score: x.score || 0,
+    comments: x.comment_count || 0,
+    text: clean(x.description, 3000, true),
+    tags: x.tags || []
+  }));
+}
+
+// Dev.to: articles people liked most in the last two days, by tag.
+async function devto() {
+  const tags = [...new Set(['figma', ...TOPICS.flatMap((t) => t.devto || [])])];
+  const out = [];
+  const seen = new Set();
+  for (const tag of tags) {
+    try {
+      const list = await get(`https://dev.to/api/articles?tag=${encodeURIComponent(tag)}&top=2&per_page=12`);
+      for (const a of list || []) {
+        if (seen.has(a.id) || (a.positive_reactions_count || 0) < 10) continue;
+        seen.add(a.id);
+        out.push({
+          kind: 'devto',
+          id: String(a.id),
+          source: 'Dev.to',
+          role: 'steal',
+          title: a.title,
+          url: a.url,
+          discussion: a.url,
+          author: a.user && a.user.name,
+          score: a.positive_reactions_count || 0,
+          comments: a.comments_count || 0,
+          text: clean(a.description, 400)
+        });
+      }
+    } catch (e) {
+      console.log(`    dev.to #${tag} skipped (${e.message})`);
+    }
+  }
+  return out;
+}
+
 function parseFeed(name, role, xml) {
   const blocks = xml.match(/<item[\s\S]*?<\/item>/g) || xml.match(/<entry[\s\S]*?<\/entry>/g) || [];
   const pick = (b, tag) => {
@@ -338,6 +460,11 @@ async function commentsFor(c, n = 8) {
       return (item.children || []).filter((x) => x.text && x.author)
         .slice(0, n).map((x) => ({ text: clean(x.text, 700, true), author: x.author }));
     }
+    if (c.kind === 'lobsters') {
+      const item = await get(`https://lobste.rs/s/${c.id}.json`);
+      return (item.comments || []).filter((x) => x.comment && (x.depth || 0) === 0 && !x.is_deleted)
+        .slice(0, n).map((x) => ({ text: clean(x.comment, 700, true), author: typeof x.commenting_user === 'string' ? x.commenting_user : (x.commenting_user && x.commenting_user.username) || '' }));
+    }
     if (c.kind === 'reddit') {
       const data = await get(`https://www.reddit.com/comments/${c.id}.json?sort=top&limit=${n}`);
       return (data[1].data.children || []).map((x) => x.data)
@@ -349,7 +476,7 @@ async function commentsFor(c, n = 8) {
 }
 
 async function pageDescription(url) {
-  if (MOCK || !url || /news\.ycombinator|reddit\.com|bsky\.app/.test(url)) return '';
+  if (MOCK || !url || /news\.ycombinator|reddit\.com|bsky\.app|mastodon\.social|lobste\.rs|dev\.to/.test(url)) return '';
   try {
     const html = (await get(url, { json: false, timeout: 10000 })).slice(0, 300000);
     const m = html.match(/<meta[^>]+(?:property|name)=["'](?:og:description|description|twitter:description)["'][^>]*content=["']([^"']+)["']/i)
@@ -403,6 +530,9 @@ function signals(c) {
   else if (c.kind === 'reddit') s.push(`${c.score} upvotes`, `${c.comments} comments`);
   else if (c.kind === 'github') s.push(`${c.score} stars this week`);
   else if (c.kind === 'bsky') s.push(`${c.score} likes`);
+  else if (c.kind === 'masto') s.push(`${c.score} boosts and favourites`);
+  else if (c.kind === 'lobsters') s.push(`${c.score} votes`, `${c.comments} comments`);
+  else if (c.kind === 'devto') s.push(`${c.score} reactions`, `${c.comments} comments`);
   else s.push(`New from ${c.source}`);
   if (BOOST_CLAUDE.test(blob(c))) s.push('Mentions Claude');
   return s;
@@ -485,7 +615,7 @@ async function recentUrls() {
     const files = (await readdir(EDITIONS)).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort().slice(-7);
     for (const f of files) {
       const e = JSON.parse(await readFile(path.join(EDITIONS, f), 'utf8'));
-      e.stories.forEach((s) => s.url && urls.add(normUrl(s.url)));
+      [...(e.stories || []), ...(e.more || [])].forEach((s) => s.url && urls.add(normUrl(s.url)));
     }
   } catch { /* first run */ }
   return urls;
@@ -551,7 +681,7 @@ async function simpleCard(type, c) {
   const page = await pageDescription(c.url);
   // Articles from other sites: their own summary, not the full piece (that would be republishing it).
   const body = c.kind === 'feed' ? [page, c.text].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join('\n\n') : (c.text || page);
-  const comments = c.kind === 'hn' || c.kind === 'reddit' ? await commentsFor(c) : [];
+  const comments = c.kind === 'hn' || c.kind === 'reddit' || c.kind === 'lobsters' ? await commentsFor(c) : [];
   return {
     type,
     title: tidyTitle(c.title),
@@ -589,6 +719,9 @@ async function main() {
       safe('Reddit', reddit),
       safe('GitHub', github),
       safe('Bluesky', bluesky),
+      safe('Mastodon', mastodon),
+      safe('Lobsters', lobsters),
+      safe('Dev.to', devto),
       safe('Blogs and feeds', feeds)
     ])).flat();
   }
@@ -605,6 +738,10 @@ async function main() {
   console.log(`Candidates after filtering: ${pool.length}`);
   if (pool.length < 12) throw new Error('Too few candidates today; keeping the previous edition.');
 
+  const bySource = {};
+  pool.forEach((c) => (bySource[c.source] = (bySource[c.source] || 0) + 1));
+  console.log('By source:', JSON.stringify(bySource));
+  console.log('By topic:', JSON.stringify(Object.fromEntries(TOPICS.map((t) => [t.id, pool.filter((c) => t.re.test(blob(c))).length]))));
   if (process.env.DRY_RUN) {
     await writeFile(path.join(ROOT, 'candidates.json'), JSON.stringify(pool, null, 2));
     console.log('DRY_RUN: wrote candidates.json');
@@ -650,7 +787,7 @@ async function main() {
 
   // Debates: lots of comments relative to points, so people disagree
   const debatable = pool
-    .filter((c) => !used.has(c) && (c.kind === 'hn' || c.kind === 'reddit') && c.comments >= 40)
+    .filter((c) => !used.has(c) && (c.kind === 'hn' || c.kind === 'reddit' || c.kind === 'lobsters') && c.comments >= 40)
     .map((c) => ({ c, v: c.comments * Math.min(2, c.comments / Math.max(1, c.score)) * (TOPIC.test(blob(c)) ? 3 : 1) }))
     .sort((a, b) => b.v - a.v).map((x) => x.c)
     .slice(0, 6);
@@ -690,8 +827,50 @@ async function main() {
     stories.length = 0; stories.push(...rest, ...w);
   }
 
+  // A few more cards for each topic people can pick (the edition above is the AI design one).
+  const more = [];
+  const topicScore = (c) => (c.pct || 0) + ((c.text || '').length > 80 ? 0.1 : 0) + (BOOST_DESIGN.test(blob(c)) ? 0.1 : 0);
+  async function topicCard(c) {
+    if (isClaudeBuild(c) || isBuild(c)) {
+      const s = await buildCard(c, false);
+      s.type = isClaudeBuild(c) ? 'claude' : 'build'; s.source = c.source; s.url = c.url;
+      return s;
+    }
+    if ((c.kind === 'hn' || c.kind === 'lobsters') && c.comments >= 60 && c.comments / Math.max(1, c.score) > 0.8) {
+      const d = await debateCard(c);
+      if (d) { d.source = c.source; return d; }
+    }
+    const s = await simpleCard(c.role === 'steal' || STEAL_WORDS.test(c.title) ? 'steal' : 'news', c);
+    s.source = c.source; s.url = c.url;
+    return s;
+  }
+  for (const t of TOPICS) {
+    if (t.id === 'ai-design') continue;
+    const counts = {};
+    const picks = pool
+      .filter((c) => !used.has(c) && c.role !== 'wildcard' && t.re.test(blob(c)))
+      .sort((a, b) => topicScore(b) - topicScore(a))
+      .filter((c) => (counts[c.source] = (counts[c.source] || 0) + 1) <= 2)
+      .slice(0, MORE_PER_TOPIC);
+    for (const c of picks) {
+      used.add(c);
+      try {
+        const s = await topicCard(c);
+        s.for = t.id;
+        more.push(s);
+      } catch (e) {
+        console.log(`    ${t.id}: ${c.title} skipped (${e.message})`);
+      }
+    }
+  }
+
+  // Which topics each card fits, so Sift can mix an edition for each person.
+  const fits = (s) => TOPICS.filter((t) => t.re.test(`${s.title} ${s.body || ''}`)).map((t) => t.id);
+  for (const s of stories) s.topics = [...new Set(['ai-design', ...fits(s)])];
+  for (const s of more) s.topics = [...new Set([s.for, ...fits(s)])];
+
   // Short list titles, reading time, tidy empties
-  for (const s of stories) {
+  for (const s of [...stories, ...more]) {
     s.short = shortTitle(s.title);
     s.minutes = minutesFor(s);
     Object.keys(s).forEach((k) => (s[k] === undefined || s[k] === '' || (Array.isArray(s[k]) && !s[k].length)) && delete s[k]);
@@ -705,7 +884,9 @@ async function main() {
     dateLabel,
     minutes: Math.max(4, stories.reduce((t, s) => t + s.minutes, 0)),
     generatedAt: new Date(NOW).toISOString(),
-    stories
+    topicList: TOPICS.map((t) => ({ id: t.id, label: t.label })),
+    stories,
+    more
   };
 
   await mkdir(EDITIONS, { recursive: true });
@@ -714,6 +895,8 @@ async function main() {
   await writeFile(path.join(EDITIONS, 'latest.json'), out);
   console.log(`Wrote edition ${edition.edition}:`);
   stories.forEach((s) => console.log(`  ${s.type.padEnd(8)} ${s.title} (${s.source})`));
+  console.log(`More for topics: ${more.length}`);
+  more.forEach((s) => console.log(`  ${s.for.padEnd(15)} ${s.type.padEnd(8)} ${s.title} (${s.source})`));
 }
 
 main().catch((e) => {

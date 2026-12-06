@@ -8,7 +8,12 @@ on:
     - cron: '47 1 * * *'
     - cron: '23 2 * * *'
     - cron: '53 3 * * *'
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Only gather and count (no new edition)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -35,9 +40,18 @@ jobs:
           BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
           # Running it by hand from the Actions tab always rebuilds today's edition.
           FORCE: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
         run: node scripts/build-edition.mjs
 
+      - name: Keep the gathered list (dry run)
+        if: ${{ inputs.dry_run }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: candidates
+          path: candidates.json
+
       - name: Publish it
+        if: ${{ !inputs.dry_run }}
         run: |
           git config user.name "sift-bot"
           git config user.email "sift-bot@users.noreply.github.com"
