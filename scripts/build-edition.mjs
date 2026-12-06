@@ -74,7 +74,7 @@ const TOPICS = [
     hn: ['accessibility'], masto: ['a11y', 'accessibility'], devto: ['a11y', 'accessibility'] },
   { id: 'product', label: 'Product and startups', re: /\b(product managers?|product management|startups?|founders?|pricing|onboarding|retention|product hunt|indie hackers?|bootstrapp\w*)\b/i,
     hn: ['startup'], devto: ['startup'] },
-  { id: 'ai-news', label: 'AI news', re: /\b(openai|anthropic|gemini|gpt-?\d|llms?|language models?|deepmind|mistral|llama|ai models?|agents?)\b/i,
+  { id: 'ai-news', label: 'AI news', re: /\b(openai|anthropic|gemini|gpt-?\d|llms?|language models?|deepmind|mistral|llama|ai models?|ai agents?|coding agents?)\b/i,
     hn: ['llm', 'openai', 'anthropic'], devto: ['ai'] },
   { id: 'dev-tools', label: 'Dev tools', re: /\b(cli|terminal|editors?|vs ?code|neovim|git|devtools?|compilers?|debugg\w*|ide|zed)\b/i,
     devto: ['productivity', 'tooling'] }
@@ -91,7 +91,7 @@ const WILD_WORDS = /\b(science|space|nasa|planets?|art|artists?|history|historic
 const NOT_WILD = /\b(ai|llm|gpt|claude|startup|saas|api|javascript|python|rust)\b/i;
 const DEBATE_HINTS = /\b(disagree|but|however|not sure|on the other hand|i think|actually|wrong|problem|counter|instead|unless|depends)\b/gi;
 // Skip outrage, drama and hype.
-const BLOCK = /\b(trump|biden|election|democrat|republican|senate|congress|israel|gaza|ukraine|russia|war\b|killed|murder|shooting|layoffs?|fired|lawsuit|sues|crypto|bitcoin|ethereum|nft|memecoin|porn|nsfw|scam)\b/i;
+const BLOCK = /\b(ice agents?|immigration|deport\w*|police|protest\w*|trump|biden|election|democrat|republican|senate|congress|israel|gaza|ukraine|russia|war\b|killed|murder|shooting|layoffs?|fired|lawsuit|sues|crypto|bitcoin|ethereum|nft|memecoin|porn|nsfw|scam)\b/i;
 
 const TECH = [
   'Claude Code', 'Claude', 'MCP', 'ChatGPT', 'GPT', 'Gemini', 'Llama', 'Ollama', 'Figma', 'Framer', 'Blender',
@@ -118,7 +118,7 @@ async function get(url, { json = true, headers = {}, timeout = 15000 } = {}) {
 function decode(s) {
   return String(s || '')
     .replace(/<!\[CDATA\[|\]\]>/g, '')
-    .replace(/&quot;/g, '"').replace(/&#x27;|&#39;|&#8217;|&rsquo;/g, "'").replace(/&#8216;|&lsquo;/g, "'")
+    .replace(/&quot;/g, '"').replace(/&#x27;|&#39;|&apos;|&#8217;|&rsquo;/g, "'").replace(/&#8216;|&lsquo;/g, "'")
     .replace(/&#8220;|&#8221;|&ldquo;|&rdquo;/g, '"').replace(/&#8230;|&hellip;/g, '…')
     .replace(/&#8211;|&ndash;/g, '-').replace(/&#8212;|&mdash;/g, ', ')
     .replace(/&#x2F;/g, '/').replace(/&nbsp;/g, ' ')
@@ -329,16 +329,16 @@ async function mastodon() {
   const host = 'https://mastodon.social';
   const tags = [...new Set(['figma', ...TOPICS.flatMap((t) => t.masto || [])])];
   const lists = await Promise.all([
-    get(`${host}/api/v1/trends/statuses?limit=40`).catch(() => []),
     ...tags.map((t) => get(`${host}/api/v1/timelines/tag/${encodeURIComponent(t)}?limit=40`).catch(() => []))
   ]);
   const seen = new Set();
   const out = [];
   for (const p of lists.flat()) {
-    if (!p || !p.id || seen.has(p.url) || p.sensitive || p.reblog) continue;
+    if (!p || !p.id || seen.has(p.url) || p.sensitive || p.reblog || p.in_reply_to_id || p.spoiler_text) continue;
     seen.add(p.url);
     if (NOW - Date.parse(p.created_at) > HOURS(48)) continue;
-    const text = clean(p.content, 600, true);
+    const text = clean(p.content, 600, true).replace(/#\s+(\w)/g, '#$1');
+    if (/^RE:|^@/i.test(text)) continue;
     const likes = (p.favourites_count || 0) + (p.reblogs_count || 0);
     if (likes < 8 || text.length < 80) continue;
     const link = p.card && p.card.url && /^https?:/.test(p.card.url) ? p.card.url : '';
@@ -557,6 +557,8 @@ function percentiles(pool) {
   }
   // Blog posts have no votes, so they start in the middle instead of on top.
   pool.forEach((c) => { if (c.kind === 'feed') c.pct = 0.4; });
+  // Dev.to and Mastodon have many small posts: their best one isn't as strong as the best on Hacker News.
+  pool.forEach((c) => { if (c.kind === 'devto' || c.kind === 'masto') c.pct *= 0.6; });
 }
 
 function base(c) {
@@ -757,6 +759,9 @@ async function main() {
 
   const used = new Set();
   const take = (c) => { if (c) used.add(c); return c; };
+  // Dev.to and Mastodon only feed the topic cards below; the main edition stays as it was.
+  const topicOnly = pool.filter((c) => c.kind === 'devto' || c.kind === 'masto');
+  topicOnly.forEach((c) => used.add(c));
 
   // How many of each card Sift may show, and how good a story must be to earn the extra slots.
   // The first card of a kind only needs to exist; extra ones need a score of at least `bar`.
@@ -835,6 +840,7 @@ async function main() {
   }
 
   // A few more cards for each topic people can pick (the edition above is the AI design one).
+  topicOnly.forEach((c) => used.delete(c));
   const more = [];
   const topicScore = (c) => (c.pct || 0) + ((c.text || '').length > 80 ? 0.1 : 0) + (BOOST_DESIGN.test(blob(c)) ? 0.1 : 0);
   async function topicCard(c) {
