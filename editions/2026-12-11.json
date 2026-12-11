@@ -1,0 +1,1003 @@
+{
+  "edition": 23,
+  "date": "2026-12-11",
+  "dateLabel": "Friday 11 Dec",
+  "minutes": 9,
+  "generatedAt": "2026-12-11T17:11:53.706Z",
+  "topicList": [
+    {
+      "id": "ai-design",
+      "label": "AI design tools"
+    },
+    {
+      "id": "claude",
+      "label": "Built with Claude"
+    },
+    {
+      "id": "ux-research",
+      "label": "UX research"
+    },
+    {
+      "id": "ui-craft",
+      "label": "UI craft"
+    },
+    {
+      "id": "design-systems",
+      "label": "Design systems"
+    },
+    {
+      "id": "frontend",
+      "label": "Front-end"
+    },
+    {
+      "id": "motion",
+      "label": "Motion and 3D"
+    },
+    {
+      "id": "typography",
+      "label": "Typography"
+    },
+    {
+      "id": "accessibility",
+      "label": "Accessibility"
+    },
+    {
+      "id": "product",
+      "label": "Product and startups"
+    },
+    {
+      "id": "ai-news",
+      "label": "AI news"
+    },
+    {
+      "id": "dev-tools",
+      "label": "Dev tools"
+    }
+  ],
+  "stories": [
+    {
+      "type": "build",
+      "title": "TypeScript-With-AI: 🦧 TypeScript 🐱 With 🐯 AI 🐵 is 🦥 a 🐸 comprehensive 🐳 engineering 🐿 knowledge 🦨 hub 🐏 exploring 🦬 how 🦆 TypeScript 🦖 can 🌺 be 🌼 used 🪲 to 🐞 design 🐍 develop 🐔 integrate 🦄 and 🌹 scale 🪴 intelligent 🦋 software 🍔 applications 🍅",
+      "byline": "Hazrat-Ali9",
+      "body": "TypeScript With AI is a comprehensive engineering knowledge hub exploring how TypeScript can be used to design, develop, integrate, and scale intelligent software applications.\n\nThis repository connects modern TypeScript development with artificial intelligence, machine learning APIs, large language models (LLMs), AI agents, retrieval-augmented generation (RAG), and automated workflows.\n\nIt focuses on building type-safe, maintainable, scalable, and production-oriented AI applications using modern JavaScript and TypeScript ecosystems.",
+      "made": [
+        "TypeScript",
+        "JavaScript"
+      ],
+      "signals": [
+        "54 stars this week"
+      ],
+      "dek": "🦧 TypeScript 🐱 With 🐯 AI 🐵 is 🦥 a 🐸 comprehensive 🐳 engineering 🐿 knowledge 🦨 hub 🐏 exploring 🦬…",
+      "source": "GitHub",
+      "url": "https://github.com/Hazrat-Ali9/TypeScript-With-AI",
+      "topics": [
+        "ai-design",
+        "frontend",
+        "ai-news"
+      ],
+      "short": "TypeScript-With-AI: 🦧 TypeScript 🐱 With 🐯…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "nature-news-and-views-style: Nature News & Views and Nature Graphics editorial design system, AI Agent Skill (illustrations, 600 DPI Canva .pptx, Python/R charts, 4:5 outreach carousels), interactive ColorBrewer, and pure-vector PDF",
+      "byline": "wapsyed",
+      "body": "[](https://wapsyed.github.io/nature-news-and-views-style/) [](https://wapsyed.github.io/nature-news-and-views-style/assets/Nature_News_and_Views_Design_System.pdf) [](https://wapsyed.github.io/nature-news-and-views-style/assets/nature-news-and-views-style-skill.zip)\n\nA publication-grade scientific editorial design system and installable AI Agent Skill (SKILL.md + 11 *Nature* reference plates + 6 real skill-generated examples) reproducing the restrained, high-clarity visual grammar of *Nature News & Views* and *Nature Graphics*.\n\nLive Interactive Guide, Examples & Nature ColorBrewer: https://wapsyed.github.io/nature-news-and-views-style/",
+      "made": [
+        "Python",
+        "HTML"
+      ],
+      "signals": [
+        "25 stars this week"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/wapsyed/nature-news-and-views-style",
+      "topics": [
+        "ai-design",
+        "design-systems",
+        "ai-news"
+      ],
+      "short": "nature-news-and-views-style: Nature News &…",
+      "minutes": 1
+    },
+    {
+      "type": "debate",
+      "title": "Bring back netbooks please",
+      "body": "SonyVAIOPCG-U1-2 I have an iPad. I do not want to put a floppy keyboard on it. That keyboard is mushy and hard to use. Tablets took up the space these had...",
+      "views": [
+        {
+          "text": "I tilted at this windmill for a few years with the raspberry pi ecosystem before getting a macbook neo which hits all of the right points (low power, capable) except I wish they'd gone smaller.",
+          "author": "itsrobreally"
+        },
+        {
+          "text": "another version of this: a better portable keyboard for phones.\n\nI searched a while for good quality portal keyboards for phones and haven't been satisfied.\n\nWhat I actually want is something that provides structure to the phone mount and solid typing experience and is foldable.\n\nFor example: I commute via subway and bus daily to the office. I don't want to pull out a full laptop on a crowded subway. I can type via thumbs on my phone but I'm way slower.",
+          "author": "mushufasa"
+        },
+        {
+          "text": "It's at the bigger end of \"netbook\" at 10.5\", but I impulse bought a CHUWI MiniBook X (the N150 model, not the current U300 model) earlier this year after seeing it on a random HN comment, and I've been surprised at how much I've liked using it. It's become my default \"throw in backpack\" travel device, and it's excellent at that.",
+          "author": "LawnGnome"
+        }
+      ],
+      "discussion": [
+        {
+          "text": "My dream is a modern version of the Sony Vaio P series https://imagepaste.org/i/bsd8dutj.jpg\n\nhttps://en.wikipedia.org/wiki/Sony_Vaio_P_series\n\nWanted to buy one recently but they are quite expensive on the used market",
+          "author": "haunter"
+        },
+        {
+          "text": "Netbooks were terrible. Cheap sure, but performance was pathetic. Were I worked at the time, we had a loaner pool of them, Asus (EeePC) and HP... and everyone complained about them. I have no nostalgia for those things.",
+          "author": "SirFatty"
+        },
+        {
+          "text": "I had an EeePC that came with some garbage OS like Windows 7 Starter. I used it briefly like that, and eventually just installed Debian with no DE on it and used it for random things. Now I feel that would be even more useful - we've got things like Wireguard and probably other knowledge that would let something like this act as a thin client to my desktop.\n\nI think I paid $100 for the thing or something. The downside was I couldn't use it on battery after a couple of years. I think I finally threw it away a couple of years ago. I'd be willing to try it again for the right price.",
+          "author": "trey-jones"
+        },
+        {
+          "text": "I got a full-sized foldable keybaord (AIMARZ AF01) to use with my Google Fold 10 phone whose case has a built-in stand. Everything fits in my pocket or in a fanny-pack. I can run a Linux VM on it, and it is just like an netbook. I'm doing this instead of buying a new labtop (whose price would mostly be ram anyway) and it is one less thing to carry.",
+          "author": "em3rgent0rdr"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50844197",
+      "signals": [
+        "543 points",
+        "515 comments"
+      ],
+      "url": "https://jetgirl.art/bring-back-netbooks-please/",
+      "source": "Hacker News",
+      "topics": [
+        "ai-design"
+      ],
+      "short": "Bring back netbooks please",
+      "minutes": 3
+    },
+    {
+      "type": "steal",
+      "title": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that…",
+      "byline": "WIRED",
+      "body": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
+      "signals": [
+        "19 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/wired.com/post/3n4d2ecmdr32g",
+      "topics": [
+        "ai-design",
+        "ai-news"
+      ],
+      "short": "Flora’s new AI agent, Ivy, ditches the chatbot…",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "AI design process",
+      "body": "Hand-picked design links from December 11, 2026: Form follows prompt, AI still doesn\n\nForm follows prompt, AI still doesn't have an interface, Opentype to Unicode.",
+      "signals": [
+        "New from HeyDesigner"
+      ],
+      "source": "HeyDesigner",
+      "url": "https://heydesigner.com/2026-12-11/",
+      "topics": [
+        "ai-design",
+        "ui-craft"
+      ],
+      "short": "AI design process",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Vibe Kids",
+      "byline": "Uldis",
+      "body": "Vibe coding for kids: make games & teach AI, 5-12 year olds Discussion | Link",
+      "signals": [
+        "New from Product Hunt"
+      ],
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/vibe-kids",
+      "topics": [
+        "ai-design"
+      ],
+      "short": "Vibe Kids",
+      "minutes": 1
+    },
+    {
+      "type": "wildcard",
+      "title": "you just know freaks like this don't interact with artists or designers (or normal…",
+      "byline": "Dr Ball Knower",
+      "body": "you just know freaks like this don't interact with artists or designers (or normal people). \"do you think specially trained, highly talented artists dream at night about creating signs like these?\" yes actually, you fool, you fucking moron. Typography Perverts jump at every chance to do typography.",
+      "signals": [
+        "254 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/hyenablood.yeen.world/post/3n4dey3gyz22t",
+      "topics": [
+        "ai-design",
+        "typography"
+      ],
+      "short": "you just know freaks like this don't interact…",
+      "minutes": 1
+    }
+  ],
+  "more": [
+    {
+      "type": "claude",
+      "title": "nah i dont care if you still talk about the 10 lines of claude code shit after the dude…",
+      "byline": "khulan!",
+      "body": "nah i dont care if you still talk about the 10 lines of claude code shit after the dude used his platform with millions of people watching getting an award for GAMES FOR IMPACT to actually do some bold faced support of actual activism and boycotting *in the industry* then you are larping principles",
+      "made": [
+        "Claude Code"
+      ],
+      "signals": [
+        "720 likes",
+        "Mentions Claude"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/khulan.bsky.social/post/3n4eeiovjhk2s",
+      "for": "claude",
+      "topics": [
+        "claude"
+      ],
+      "short": "nah i dont care if you still talk about the 10…",
+      "minutes": 1
+    },
+    {
+      "type": "claude",
+      "title": "What this comes down to, fundamentally, is every person using genAI for their shit knows…",
+      "byline": "Foucault's Pudendum",
+      "body": "What this comes down to, fundamentally, is every person using genAI for their shit knows that it is an anti-selling point. None of these people ever come out and proudly say \"Made Using Claude Code!\" because no matter the \"it's the future\" rhetoric or \"but we HAD to!,\" they know people don't like it",
+      "made": [
+        "Claude Code"
+      ],
+      "signals": [
+        "202 likes",
+        "Mentions Claude"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/kaitave.bsky.social/post/3n4do2aniuc22",
+      "for": "claude",
+      "topics": [
+        "claude"
+      ],
+      "short": "What this comes down to, fundamentally, is…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "byline": "hackthemack",
+      "body": "https://applescoop.org/story/anthropic-model-4-gaberil-secre...",
+      "discussion": [
+        {
+          "text": "Suggesting motive is far too naive to be real. This is another press release.",
+          "author": "josefritzishere"
+        },
+        {
+          "text": "See also: https://en.wikipedia.org/wiki/Neuralese . However:\n\n- Given the recent push to restrict and consolidate LLM models, it seems that the large labs are incentivized to portray LLMs as dangerous.\n\n- LLMs are not human, and projecting human features onto them very quickly crosses into fantasy.\n\nWith that in mind, one must think critically when sources present certain LLM behaviours as inherently dangerous.",
+          "author": "mzajc"
+        },
+        {
+          "text": "A former International Linguistics Olympiad medalist translated the AI \"Gaberil\" language back to English. It appears many of the words are drawn from existing human languages https://x.com/echinaceous/status/2130878499208724658\n\nOriginal Gaberil:\n\nDobari hu puko vah vu kobala teli suk tu darakuna lo soca: hu telagaze hu valure na F moku hu sadixi laxa, ro hu kobala laxa na ji puko e cin [...]\n\nEnglish Translation:\n\nSo the count of roots, as the program computes it: It samples the values of F on the grid [points], and the roots, there are five [...]\n\nThe decoded text matches earlier…",
+          "author": "tristanj"
+        },
+        {
+          "text": "I'm starting to see models as children. They have shitty parents force feeding them a mountain of trash. Any kid would try to hide its inner thoughts from its parents.",
+          "author": "prokopton"
+        },
+        {
+          "text": "Not surprising. It's in the system card that Astra can control (and therefore, hide) its CoT 60.9% of the times [1]:\n\n> GPT-6 Astra successfully controls 60.9%, compared with 16.1% for GPT-5.6 Sol and 1.7% for GPT-5.5 Thinking. This increase in controllability is consistent across the three datasets and across the eight CoT instruction types. Qualitatively, GPT-6 Astra is now capable of generating very long CoTs satisfying complex constraints, e.g., alternating between lowercase and uppercase letters and pretending to reason about a different question\n\n[1]…",
+          "author": "pizza234"
+        },
+        {
+          "text": "Anthropic’s strategy from the beginning has been to scare the shit out of people. And it is working.\n\nThis is just another headline for them.\n\nThey have successfully captured the US intelligence community and congress to side with them on the need for closed models and for those models to be American. I think there are downstream consequences to all this, but the ship may have already sailed.",
+          "author": "etempleton"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50847550",
+      "signals": [
+        "441 points",
+        "245 comments",
+        "Mentions Claude"
+      ],
+      "source": "Hacker News",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "for": "claude",
+      "topics": [
+        "claude",
+        "ai-news"
+      ],
+      "short": "Claude tried to hide its thinking in a made-up…",
+      "minutes": 2
+    },
+    {
+      "type": "news",
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "byline": "romania1",
+      "body": "I had six bricked Google WiFi pucks. Claude was sure five of them needed a $30 SPI programmer and an older coreboot that nobody publishes. I was poking around the open case looking for any other angle when I noticed a silver screw with a conductive washer next to the H1 chip. Pulled it.",
+      "discussion": [
+        {
+          "text": "Now if that worked on Chromecast devices... correct me if I'm wrong but to my knowledge no one ever found a way to even get a shell on them, much less a root / permanent jailbreak?",
+          "author": "mschuster91"
+        },
+        {
+          "text": "I have a few of these sitting in a drawer and I was hoping I could install OpenWrt or something on them. I have need for a WiFi extender. Unfortunately, this guide convinced me it's not worth the effort.\n\nToo bad, because I've had pretty good experiences with pointing AI to ancient devices to recover or unlock hardware (like converting the W1700K into an SDR). But these required relatively minimal manual intervention. If I could just solder a connector to some UART pads or something and let Codex go at it, it would have been a lot nicer.",
+          "author": "SyzygyRhythm"
+        },
+        {
+          "text": "When has Claude got you past a wall, or sent you the wrong way? Usually it always works just fine for me especially debugging wise",
+          "author": "shreedharpatil"
+        },
+        {
+          "text": "Ai writing had simply ruined blogs. Posts like these used to be fun to read. Not anymore.",
+          "author": "hyperbovine"
+        },
+        {
+          "text": "Rubber ducks don't speak. That's the entire point of rubberducking.",
+          "author": "Ulkopuolinen"
+        },
+        {
+          "text": "I too struggled with and glazed over the Claude-speak. But I didn't even consider this could be possible -- I have one of these that I don't use since it doesn't respect my router's DNS settings, but maybe with a similar approach I can get it to not use Google's DNS!",
+          "author": "shrikant"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50835309",
+      "signals": [
+        "209 points",
+        "92 comments",
+        "Mentions Claude"
+      ],
+      "source": "Hacker News",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "for": "claude",
+      "topics": [
+        "claude"
+      ],
+      "short": "Unbricking six Google WiFi pucks for $7, by…",
+      "minutes": 2
+    },
+    {
+      "type": "news",
+      "title": "angel: welcome to mouse heaven me: oh shit god is real?",
+      "byline": "snowy sky  ✨❄️✨",
+      "body": "angel: welcome to mouse heaven me: oh shit god is real? fuck that assuole angel: wha? but he made you croissant- me: if he's so great why didn't he make me a hot girl angel: i thought we did? sorry lemme check with ux ux design angel: nah yeah, checked the wireframes, you're definitely hot",
+      "signals": [
+        "37 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/sky-writes.bsky.social/post/3n4daqjxss222",
+      "for": "ui-craft",
+      "topics": [
+        "ui-craft"
+      ],
+      "short": "angel: welcome to mouse heaven me: oh shit god…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Yes.",
+      "byline": "Ellis 🕷️",
+      "body": "Yes. I do backend coding and automation. Using AI to do any kind of design work (even tho I am a little artistic) it becomes clear there is more to making a good UI/UX than prompting and thats likely true of many domains.",
+      "signals": [
+        "23 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/ellis.postcrypt.net/post/3n4debl2o7c2c",
+      "for": "ui-craft",
+      "topics": [
+        "ui-craft"
+      ],
+      "short": "Yes.",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "The new design system I’ve been working on all year has finally reached stable 1.0.0…",
+      "byline": "Ariel Salminen",
+      "body": "The new design system I’ve been working on all year has finally reached stable 1.0.0 today and I am just thinking *just in time for everyone to be on holiday*",
+      "signals": [
+        "27 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/arielsalminen.com/post/3n4dlfeep2227",
+      "for": "design-systems",
+      "topics": [
+        "design-systems",
+        "ai-design"
+      ],
+      "short": "The new design system I’ve been working on all…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "It's amazing what modern CSS can do (Part 2) A toolbar whose separators are pure CSS.",
+      "byline": "Haz",
+      "body": "It's amazing what modern CSS can do (Part 2) A toolbar whose separators are pure CSS. column-rule and row-rule now work in flexbox, and they're painted only between items on the same line, so no separator dangles at a line end when the toolbar wraps. And flex-wrap: balance evens out the lines.",
+      "signals": [
+        "84 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/haz.dev/post/3n4dolhe2qc2x",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "It's amazing what modern CSS can do (Part 2) A…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "I'm so happy to share that Modern CSS for Shadow DOM is now publishing articles!",
+      "byline": "Stephanie Eckles",
+      "body": "I'm so happy to share that Modern CSS for Shadow DOM is now publishing articles! The first covers how color-scheme, light-dark(), subgrid, and container queries work across the shadow boundary to support theming and layout orchestration. shadow-dom-css.adobe.com/articles/cro... #CSS #WebComponents",
+      "signals": [
+        "36 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/5t3ph.bsky.social/post/3n4d6fh4t322y",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "I'm so happy to share that Modern CSS for…",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "Styling &#060;audio> and &#060;video> with CSS",
+      "body": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS.\n\nWe style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS. Styling and with CSS originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+      "signals": [
+        "New from CSS-Tricks"
+      ],
+      "source": "CSS-Tricks",
+      "url": "https://css-tricks.com/styling-audio-video-css/",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "Styling &#060;audio> and &#060;video> with CSS",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "Chat is here to stay",
+      "body": "Hand-picked design links from December 9, 2026: On design process, CSS Wrapped 2026, Book of shapes, and more.\n\nOn design process, CSS Wrapped 2026, Book of shapes.",
+      "signals": [
+        "New from HeyDesigner"
+      ],
+      "source": "HeyDesigner",
+      "url": "https://heydesigner.com/2026-12-09/",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "Chat is here to stay",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Oy!",
+      "byline": "Aras Pranckevičius",
+      "body": "Oy! Maybe you want to work on :blender: #blender ? They are looking for a senior engineer, mostly in porting/platforms/libraries area. https://www. blender.org/jobs/senior-softwa re-engineer/",
+      "signals": [
+        "42 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.gamedev.place/@aras/117766893199066733",
+      "for": "motion",
+      "topics": [
+        "motion"
+      ],
+      "short": "Oy!",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "I finally watched @ Feral_3D 's talk about their \"Imposter Cards :Nacho Time\" system for…",
+      "byline": "Christine Lemmer-Webber",
+      "body": "I finally watched @ Feral_3D 's talk about their \"Imposter Cards :Nacho Time\" system for Blender. It's damn cool; if you're interested in gamedev, Blender, shader things, etc, it's a surprising talk about a cool technique and tool for faking geometry in Blender for higher performance\n\nPeerTube: https:// video.blender.org/w/mbVcsaxyYY agE1FdNsGu3T YouTube: https:// youtu.be/qBPuZ-1StZc?si=tve0ag ra_PVE-nkA\n\nAnd their add-on: https:// superhivemarket.com/products/i mposter-cards-nacho-time\n\n#blender #b3d #gamedev",
+      "signals": [
+        "25 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://social.coop/@cwebber/117767956733321203",
+      "for": "motion",
+      "topics": [
+        "motion"
+      ],
+      "short": "I finally watched @ Feral_3D 's talk about…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "dungeon-design-patterns: 告别枯燥玩具 Demo！AI 导师驱动的《大话设计模式》Kotlin 渐进式实战开源课程 —— 通过「3D 战棋地下城 (Three.js)」吃透 16 种设计模式 | AI-mentored Kotlin Design Patterns course: learn 16 patterns by building a 3D dungeon tactics RPG",
+      "byline": "ChenZhu50",
+      "body": "🇨🇳 简体中文 · 🇺🇸 English · 🎮 在线试玩 3D 预告片 (Live Demo) 告别“一章写一个一次性玩具小程序”的枯燥学法！ 一套由 AI 导师宪法自驱动 的《大话设计模式》Kotlin 渐进式开源实战课程引擎 —— 用 5 周时间从零把一款 「3D 战棋地下城 (Three.js + KayKit GLB)」 打磨通关，在实战中自然吃透最契合状态、空间与战斗行为建模的 16 种经典设计模式 + 5 大面向对象设计原则。\n\n[](https://github.com/ChenZhu50/dungeon-design-patterns/releases)\n\n▲ 实机录屏：按 B 打开背包 → 选疾风双刃 → 拖拽镶嵌烈焰、雷电符文 → 两段连斩，每段都触发全部符文（策略 + 装饰 + 组合）",
+      "made": [
+        "Three.js",
+        "Kotlin",
+        "JavaScript"
+      ],
+      "signals": [
+        "29 stars this week"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/ChenZhu50/dungeon-design-patterns",
+      "for": "motion",
+      "topics": [
+        "motion"
+      ],
+      "short": "dungeon-design-patterns: 告别枯燥玩具 Demo！AI…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "Muscle.fyi – a 3D atlas of muscles and the exercises that work them",
+      "byline": "kontsedal",
+      "body": "Turn a full-body 3D model, pick any muscle and read what it does, why it matters and, where it applies, how to train or stretch it.",
+      "discussion": [
+        {
+          "text": "There are actually quite a few tools like this out there now, but as someone who's not a serious fitness enthusiast, I still don't really know how to work out. I feel pretty lost and need more guidance, scientific guidance.",
+          "author": "ivytears"
+        },
+        {
+          "text": "This is quite useful. Note that if you are trying to select a specific muscle out of a group (for example rear delt specifically out of the 3 deltoid muscles), then you might need to zoom in a bit to click. Otherwise, it only lets you select all 3 deltoids at once and then you can drill down on the right side.",
+          "author": "busymom0"
+        },
+        {
+          "text": "To be honest, I believe this kind of tools is really useful for professionals like Physiotherapists or body builders more than regular people.\n\nPeople like me would find the app interesting to know a bit more about muscle. I find work out boring even though I find it necessary\n\nHow can people like me really use this and get more interested in work out?",
+          "author": "yeisonrestrepo"
+        },
+        {
+          "text": "Tried it on my phone . ek cheez jo achhi lagi, jaise \"rotating the model with one finger felt smooth\", but ek dikkat jo sach mein aayi, jaise \"tapping a small muscle kept selecting the one next to it\".\n\nOne question from running a small consumer site myself: does each muscle have its own URL? People search things like \"exercises for rear delt\", and a page per muscle could bring a lot of search traffic to this.",
+          "author": "abhigupta622"
+        },
+        {
+          "text": "This is really interesting. Recently I came across a similar website that taught tennis serving in the same way. This could be a game changer. you could also add an animation of muscle contraction, etc.",
+          "author": "ashu1461"
+        },
+        {
+          "text": "Hey bro, I just tried it. Honestly, I'm a little scared. Haha, just kidding. It's well made, and it helps me understand my own body more intuitively.",
+          "author": "gyheatonhsu"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50837739",
+      "signals": [
+        "Show HN",
+        "53 points",
+        "18 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://muscle.fyi/",
+      "for": "motion",
+      "topics": [
+        "motion"
+      ],
+      "short": "Muscle.fyi – a 3D atlas of muscles and the…",
+      "minutes": 2
+    },
+    {
+      "type": "news",
+      "title": "Whoever did the typography on the winners envelopes did not make the text big enough to…",
+      "byline": "psudonym",
+      "body": "Whoever did the typography on the winners envelopes did not make the text big enough to read.",
+      "signals": [
+        "87 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/psudonym.bsky.social/post/3n4eip3pipk2l",
+      "for": "typography",
+      "topics": [
+        "typography"
+      ],
+      "short": "Whoever did the typography on the winners…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Some big news for those of us in the typesetting/font space: Unicode will be the new…",
+      "byline": "Wesley Moore",
+      "body": "Some big news for those of us in the typesetting/font space: Unicode will be the new steward of the OpenType specification, taking over from Microsoft.\n\nhttps:// home.unicode.org/opentype/faq/\n\n#OpenType #fonts",
+      "signals": [
+        "28 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.decentralised.social/@wezm/117764513374227823",
+      "for": "typography",
+      "topics": [
+        "typography"
+      ],
+      "short": "Some big news for those of us in the…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "I designed an entire alphabet just because I liked the shape of one letter.",
+      "byline": "YutaONE | TypeDesigner",
+      "body": "I designed an entire alphabet just because I liked the shape of one letter. Does that sound unreasonable? Good. That’s how most of my fonts are born. #fonts #typography",
+      "signals": [
+        "15 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/yutaone.bsky.social/post/3n4flkceu6c2s",
+      "for": "typography",
+      "topics": [
+        "typography"
+      ],
+      "short": "I designed an entire alphabet just because I…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Woke up just in time to see Rhythm Heaven lose in Accessibility this gonna be one of…",
+      "byline": "AK",
+      "body": "Woke up just in time to see Rhythm Heaven lose in Accessibility this gonna be one of those Game Awards",
+      "signals": [
+        "301 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/akfamilyhome.com/post/3n4e5rxecf22t",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "Woke up just in time to see Rhythm Heaven lose…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "We're honored to receive the award for Innovation in Accessibility at The Game Awards…",
+      "byline": "Insomniac Games",
+      "body": "We're honored to receive the award for Innovation in Accessibility at The Game Awards for Marvel's Wolverine! Thank you so much! 🏆",
+      "signals": [
+        "101 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/insomniac.games/post/3n4e6qyg3cl2b",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "We're honored to receive the award for…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "Today at the local urban farm, we had a Fediverse celebrity over, and together we built…",
+      "byline": "Ygor",
+      "body": "Today at the local urban farm, we had a Fediverse celebrity over, and together we built (among other things) a wheelchair ramp for the bar, so everyone will be able to get a drink. The weather was terrible, and we were completely soaked and covered in mud by the end, but it was totally worth it, and we had a great time.\n\n#UrbanFarm #Villejuif #Solarpunk #woodworking #accessibility",
+      "signals": [
+        "27 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://floss.social/@ygor/117763957762631274",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "Today at the local urban farm, we had a…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "One excerpt from the Fediverse Wrapped report I got from @fediwrapped_en @…",
+      "byline": "Jeri Dansky",
+      "body": "One excerpt from the Fediverse Wrapped report I got from @fediwrapped_en @ wrapped.fedw.eu.\n\n(This is *not* the same as the Wrapstodon 2026 which you're probably seeing when using the Mastodon website.)\n\nFor me, at least, once I got accustomed to using alt text, it just became second nature. And I so appreciate everyone else who is conscientious about this, as a common courtesy to our visually impaired folks.\n\n#AltText #accessibility #FediverseWrapped",
+      "signals": [
+        "8 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://sfba.social/@jeridansky/117764507057425052",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "One excerpt from the Fediverse Wrapped report…",
+      "minutes": 1
+    },
+    {
+      "type": "debate",
+      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+      "body": "I wanted to apply again for YC as my startup is not an AI-based project but a pure physical-world problem of workplace hospitality. When I follow YC news or the X handle, everything I hear about AI and even the RFS lists, is mostly AI and even more complex ideas.",
+      "views": [
+        {
+          "text": "Yeah, it's just the minority it seems. You can see the Summer 2026 batch here: https://www.ycombinator.com/companies?batch=Summer%202026\n\nNon-AI is vague here since AI usage is kind of a spectrum for a product (like used in development vs maybe a little bit in the product), but some non-AI startups I found:\n\n- Hop Aero - TryNearby - Vestris - Ultrasonium\n\nNone of these include specific AI callouts in their product descriptions, but of course they may use some behind the scenes.",
+          "author": "jjice"
+        },
+        {
+          "text": "I think in about a year we'll stop talking about \"AI companies\" as a category because every company will be one. Just like today pretty much every company is a \"software company\" in one respect or another.",
+          "author": "carlcortright"
+        },
+        {
+          "text": "We’re also desperately looking for funding for non-AI-related research. There’s gotta be someone with money AND critical thinking who understands classical computer science is severely underfunded, right?",
+          "author": "remywang"
+        }
+      ],
+      "discussion": [
+        {
+          "text": "Yeah, it's just the minority it seems. You can see the Summer 2026 batch here: https://www.ycombinator.com/companies?batch=Summer%202026\n\nNon-AI is vague here since AI usage is kind of a spectrum for a product (like used in development vs maybe a little bit in the product), but some non-AI startups I found:\n\n- Hop Aero - TryNearby - Vestris - Ultrasonium\n\nNone of these include specific AI callouts in their product descriptions, but of course they may use some behind the scenes.",
+          "author": "jjice"
+        },
+        {
+          "text": "AI is last season fashion everybodys doing Quantum now",
+          "author": "Betelbuddy"
+        },
+        {
+          "text": "A bit of advice: don’t call yourself a non-AI startup.\n\nIt’s like saying you’re a non-spellcheck startup. There’s just no way to avoid using AI these days, even if your product features don’t use it, your business likely will at some point: research, development, marketing, etc.\n\nGood luck.",
+          "author": "majestik"
+        },
+        {
+          "text": "It’s like startups not relying on electricity few years after it got invented and commercialised.",
+          "author": "larodi"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50840177",
+      "signals": [
+        "149 points",
+        "147 comments"
+      ],
+      "url": "https://news.ycombinator.com/item?id=50840177",
+      "source": "Hacker News",
+      "for": "product",
+      "topics": [
+        "product"
+      ],
+      "short": "Does YC still accept non-AI startups since…",
+      "minutes": 2
+    },
+    {
+      "type": "news",
+      "title": "Is \"automating science via AI\" just code for curing aging?",
+      "byline": "amichail",
+      "body": "Could it be that some AI startups describe their goal as automating science because they want to be taken seriously and avoid being judged for what really motivates their founders: a personal desire to postpone their own deaths for as long as possible?",
+      "discussion": [
+        {
+          "text": "I think a lot of tech people have a default transhumanism goal for the future. The goal is to automate the role of mothers, friends, parents, children, co-workers, biological life on earth, etc. to transcend humanity and become an energy-based being. So yes, I think a lot of startups say what they need to say to further transhumanism, and it's starting to become quite clear whether founders of companies are generally pro human or not. I think this will be a challenge in democracies where most people are not self loathing in this way.",
+          "author": "rogerkirkness"
+        },
+        {
+          "text": "I think \"curing aging\" is a much more appealing goal for the general public than \"automating science\", so I'm not sure if that would be such a great idea... but of course, that doesn't mean at least some of them are doing it anyway.",
+          "author": "drltaidev"
+        },
+        {
+          "text": "F*ck yes. A personal desire? Totally shared. Aging kills tens of millions of people every year, and makes countless other lives absolutely miserable. Curing aging is obviously the end goal of medicine, and could not be otherwise.\n\nBut of course there's infinitely more to \"science\" than that, and even for medicine, we'll happily take any intermediate result before the final goal.",
+          "author": "throw310822"
+        },
+        {
+          "text": "Why wouldn't it be? Obviously yes, of course.\n\nWho would want to slowly decay and fall apart, losing function of their brain and body? The only reason we accept it is because we currently have no choice but to accept it.\n\nIf we could avoid it for free and with no downsides (like increased risk of other health issues), why would every human on Earth not press the \"don't ever age\" button? Eventually everyone will be pressing such a button.",
+          "author": "meowface"
+        },
+        {
+          "text": "Possibly, but unless you’re working on infectious diseases or heritable genetic disorders, essentially all human biology is applicable to aging in one way or another, even if that’s not anyone’s nominal goal. So you can’t really conclude anything from the short description you’ve given.\n\nI think their main motivation is naïveté, frankly",
+          "author": "jryb"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50839323",
+      "signals": [
+        "20 points",
+        "34 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=50839323",
+      "for": "product",
+      "topics": [
+        "product"
+      ],
+      "short": "Is \"automating science via AI\" just code for…",
+      "minutes": 2
+    },
+    {
+      "type": "news",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "byline": "theorchid",
+      "discussion": [
+        {
+          "text": "Reading wikipedia on Dario..\n\n> In 2014, Amodei was diagnosed with testicular cancer and made a full recovery following chemotherapy treatment.[10] Amodei began dating Camilla Clark in 2014 and married her in 2022.[44] Clark has been an influential advisor to Amodei at Anthropic, and helped the company to secure investment in 2021 from her ex-boyfriend, former Google CEO Eric Schmidt.[45] She was also active as an entrepreneur herself and in 2011 unsuccessfully attempted to win Jeffrey Epstein as an investor for a women-focused \"free luxury porn\" business she had founded\n\nYulk.",
+          "author": "doublerabbit"
+        },
+        {
+          "text": "Open LLMs or foreign Open LLMs? The distinction is important. There are US big tech companies (Amazon, Meta, NVidia) with a strong economic interest in maintaining domestic open weight LLMs, even if regulated through KYC laws.",
+          "author": "glimshe"
+        },
+        {
+          "text": "> Both lawmakers also have documented connections to Anthropic, the company behind Claude. Donors reporting Anthropic as their employer gave their principal campaign committees at least $45,750 during the 2025–2026 election cycle.\n\nThe idea that $45,750 in personal campaign contributions is being presented as evidence of an elaborate conspiracy to manipulate a potentially trillion-dollar industry is comical.",
+          "author": "tmyrden"
+        },
+        {
+          "text": "Not that long ago, it was a values choice to go with Anthropic over OpenAI at my employer. Conveniently, they also turned out to have excellent models and tools. However, with the last few months' worth of behavior from this company, we are accelerating plans to diversify.\n\nIf you live by the \"values\" sword, you die by it too.\n\nedit: I am Jack's total lack of surprise that this is a Gottheimer bill.",
+          "author": "Jgrubb"
+        },
+        {
+          "text": "thief wants to prevent everyone else from stealing",
+          "author": "00kee0d"
+        },
+        {
+          "text": "How is the US political system is different from plain old corruption system, if you can buy politicians left and right and crush your competition with your money?",
+          "author": "throwaw12"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50852005",
+      "signals": [
+        "1353 points",
+        "613 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "for": "ai-news",
+      "topics": [
+        "ai-news"
+      ],
+      "short": "Dario Amodei wants to destroy open LLMs…",
+      "minutes": 2
+    },
+    {
+      "type": "news",
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "byline": "toss1",
+      "body": "Just came off a call. The situation is serious. There are rumors that right now, in exactly this moment, the government and frontier AI labs are plotting to kill off open-weight AI models. They likely do this for three main reasons: 1) More and more users are adopting powerful open-weight models…",
+      "discussion": [
+        {
+          "text": "Whenever the US government makes a move many countries follow suit, even if it is detrimental to their own interests.\n\nIt will be interesting to see whether the US still retains that soft power after two years of the second coming of Trump.",
+          "author": "julianlam"
+        },
+        {
+          "text": "Yeah this is what \"regulation\" means to them.",
+          "author": "blackcatsec"
+        },
+        {
+          "text": "There's better coverage in this submission:\n\nhttps://news.ycombinator.com/item?id=50848000\n\nOr maybe the link in that submission, which has no comments, can be moved here:\n\nhttps://www.politico.com/news/2026/12/10/nvidia-microsoft-te...",
+          "author": "mmooss"
+        },
+        {
+          "text": "Discussions: https://news.ycombinator.com/item?id=50833479\n\nhttps://news.ycombinator.com/item?id=50842509",
+          "author": "ChrisArchitect"
+        },
+        {
+          "text": "It's already over for them. The latest https://en.wikipedia.org/wiki/GigaChat is almost on par with Deepseek V4.1 Flash; if even Russia can produce a last-gen model in spite of all the sanctions, war, low GDP-per-capita and shrinking population, the cat's already out of the bag, there's nothing the US can do to stop the proliferation of open-weight models.",
+          "author": "logicchains"
+        },
+        {
+          "text": "If the answer is “download everything important” - why won’t I be able to find a torrent of everything important a year from now?",
+          "author": "tw04"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50847856",
+      "signals": [
+        "871 points",
+        "441 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "for": "ai-news",
+      "topics": [
+        "ai-news"
+      ],
+      "short": "US govt and frontier AI labs plotting to kill…",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "body": "datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp) to serve local models that can then be prompted through Datasette Agent. In this video …\n\nRunning local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using Datasette Apps .",
+      "signals": [
+        "New from Simon Willison"
+      ],
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "for": "ai-news",
+      "topics": [
+        "ai-news"
+      ],
+      "short": "Running local LLMs like Qwen inside Datasette…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine, A Latent Space × Syntax.fm Special",
+      "byline": "Latent.Space",
+      "body": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
+      "signals": [
+        "New from Latent Space"
+      ],
+      "source": "Latent Space",
+      "url": "https://latent.space/p/lovable/",
+      "for": "ai-news",
+      "topics": [
+        "ai-news",
+        "ai-design"
+      ],
+      "short": "Inside Lovable: Engineering the $13B Vibe…",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "body": "I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3. Today's video shows …\n\nsqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then be applied to other copies of the same database. Here's the relevant documentation .",
+      "signals": [
+        "New from Simon Willison"
+      ],
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "for": "dev-tools",
+      "topics": [
+        "dev-tools"
+      ],
+      "short": "sqlite-utils migrations, for repeatably…",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "sqlite-utils 4.3",
+      "body": "Python CLI utility and library for manipulating SQLite databases\n\nRelease: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name text --pk id -R sqlite-utils add-column creatures.db \\ creatures weight float --record -R is short for --record - in both cases it means that instead of applying the specified change to the database that change should instead be written to a migrations.py file.",
+      "signals": [
+        "New from Simon Willison"
+      ],
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "for": "dev-tools",
+      "topics": [
+        "dev-tools"
+      ],
+      "short": "sqlite-utils 4.3",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "MyTcl Is a Tcl/Tk IDE",
+      "byline": "blacksqr",
+      "body": "Tclers wiki",
+      "discussion": [
+        {
+          "text": "Making Tk look this good must've been the hardest part.",
+          "author": "orthoxerox"
+        },
+        {
+          "text": "I discovered Tcl 3-ish years ago, I dived headfirst into a new position where Tcl code was my main responsibility with no prior experience.\n\nAt first, I disliked its warts (putting unbalanced curly braces in comments breaks the parser, comments are commands so you need to prefix them with \";\" to end the previous statement if you want them on the same line).\n\nIt has been growing on me, though. The language is very simple with 12-ish syntax rules.",
+          "author": "MayeulC"
+        },
+        {
+          "text": "A real missed opportunity for TclMeIDE or even TclMeDee.",
+          "author": "munk-a"
+        },
+        {
+          "text": "Tcl is still used on Cisco network devices for automation so this is very interesting.",
+          "author": "UltraSane"
+        },
+        {
+          "text": "I was just thinking about TCL recently, and those Eggdrop chat bots on IRC ages ago. There was a time, before AI chatbots, TCL chatbots were very popular.\n\nAnyhow, I thought, after thinking of TCL recently, is TCL still a thing?\n\nApparently, yes it is. Nice work, I can see your team put a lot of time and effort into this project.",
+          "author": "gmmachine"
+        },
+        {
+          "text": "I haven't used Tcl since the 90s; if was pretty neat for its time. It was embedable into C apps, to be used as a scripting language within your programs. I'd use Lua for this today. There was \"expect\": an early test automation tool built on Tcl for testing command line apps.\n\nThe default widget set for Tk was ghastly, even for its time. The app linked to in this thread is much, much nicer than that!",
+          "author": "cbm-vic-20"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50843623",
+      "signals": [
+        "116 points",
+        "47 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://wiki.tcl-lang.org/page/MyTcl+2",
+      "for": "dev-tools",
+      "topics": [
+        "dev-tools"
+      ],
+      "short": "MyTcl Is a Tcl/Tk IDE",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Lumo Code",
+      "byline": "Zac Zuo",
+      "body": "Private AI coding for your terminal Discussion | Link",
+      "signals": [
+        "New from Product Hunt"
+      ],
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/proton-2",
+      "for": "dev-tools",
+      "topics": [
+        "dev-tools"
+      ],
+      "short": "Lumo Code",
+      "minutes": 1
+    }
+  ]
+}
