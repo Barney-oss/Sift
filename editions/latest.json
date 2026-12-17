@@ -1,9 +1,9 @@
 {
-  "edition": 28,
-  "date": "2026-12-16",
-  "dateLabel": "Wednesday 16 Dec",
-  "minutes": 14,
-  "generatedAt": "2026-12-15T21:51:51.552Z",
+  "edition": 29,
+  "date": "2026-12-17",
+  "dateLabel": "Thursday 17 Dec",
+  "minutes": 11,
+  "generatedAt": "2026-12-17T07:48:55.278Z",
   "topicList": [
     {
       "id": "ai-design",
@@ -57,683 +57,954 @@
   "stories": [
     {
       "type": "build",
-      "title": "agentic-ai-lab: Runnable companion code for Agentic AI System Design 2027 by AI Engineering Insider (AI Engineering Career Series)",
-      "byline": "aiengineeringinsider",
-      "body": "Runnable companion code for Agentic AI System Design 2027 by AI Engineering Insider (AI Engineering Career Series).\n\nEvery class and function printed in the book is in this repository, organised by chapter. Each chapter has a small Streamlit lab. The lab runs that chapter's tests, runs its demo where it has one, shows the source, and states the chapter's exercise. • It runs on a laptop and needs no API keys. • Language model calls go to a local Ollama server when one is running. Otherwise they fall back to deterministic offline responses, so the tests always run.\n\nGuide Link: https://shop.beacons.ai/aiengineeringinsider/471d1489-df65-4cf7-a1b0-f62e2bef8e8d",
+      "title": "I'm 80 and built a wisdom playground with AI",
+      "byline": "pmandelstein",
+      "body": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude.\n\nThe idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus Aurelius, Hannah Arendt, Freud, Mary Oliver, a hospice nurse, your grandmother…) or add your own favorite, and they answer together, nodding to or gently differing with each other. You can ask a follow-up, have one voice \"tell me more,\" or sum up the table: where the voices agree, where they differ, and one thing to carry with you.\n\nThe replies are imagined by AI from each person's real teachings and way of speaking. They're not quotes, and the site says so. I think of it as an invitation to go and read the real words.\n\nUnder the hood it's one HTML page on GitHub Pages, with a small Cloudflare Worker that calls Claude. There are no accounts, no ads and nothing stored. It's free; I cover the AI costs as a gift.\n\nThe few people I've shown it to have found it fun, and sometimes moving. I'd love to hear what you'd ask it, who's missing from the table, and where it falls short.",
       "made": [
-        "Ollama",
-        "Python"
+        "Claude",
+        "Cloudflare"
       ],
+      "discussion": [
+        {
+          "text": "lovely idea. i would consider adding a phase 2 where whoever is at the table actually starts to converse with the others at the table in a randomized fashion...cause that cocktail could surely be worthy of making some popcorn ;-) keep it up!",
+          "author": "artur_makly"
+        },
+        {
+          "text": "That was very well done, i convened Alan Watts on a problem i am facing and it gave me the answer in the Alan watts way that i understand.",
+          "author": "fastestjet"
+        },
+        {
+          "text": "Thank you for your work!\n\nI selected Alan Watts, the Buddha, Thích Nhất Hạnh, Shunryu Suzuki, Laozi, and Mister Rogers. I was surprised by how well each answer related to the question, and I gained some insight that seems meaningful to me. It felt like the end result of a good evening spent digging through books for an answer.\n\nAlso, I decided this will be my go-to list if anyone asks me who I want to have lunch with, get marooned on an island with, etc.",
+          "author": "Procrastes"
+        },
+        {
+          "text": "Nice job. It's actually a pretty old idea - I ( and probably many other people ) used to collect people's transcripts and writings and feed them into primitive Markov-based chat model to create virtual personas.\n\nI'm always reminded of that episode of Star Trek: The Next Generation where Data spins up a holodeck simulation to play poker with Isaac Newton, Stephen Hawking, and Albert Einstein.\n\nhttps://www.youtube.com/watch?v=MftSwFGptFA",
+          "author": "vunderba"
+        },
+        {
+          "text": "This is exactly why I can't hate AI even if everyone is trying to force me to.\n\nIt's pretty inspiring and soulful. Thanks for sharing!",
+          "author": "falsaberN1"
+        },
+        {
+          "text": "OMG. This is the kind of thing I've always wanted. I'm having so much fun. THank you",
+          "author": "friarpuck"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50927560",
       "signals": [
-        "79 stars this week"
+        "Show HN",
+        "259 points",
+        "58 comments",
+        "Mentions Claude"
       ],
-      "dek": "Runnable companion code for Agentic AI System Design 2027 by AI Engineering Insider (AI Engineering Career…",
-      "source": "GitHub",
-      "url": "https://github.com/aiengineeringinsider/agentic-ai-lab",
+      "dek": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book…",
+      "source": "Hacker News",
+      "url": "https://wisdomtable.ai/",
       "topics": [
         "ai-design",
-        "ai-news"
+        "claude",
+        "frontend"
       ],
-      "short": "agentic-ai-lab: Runnable companion code for…",
+      "short": "I'm 80 and built a wisdom playground with AI",
+      "minutes": 3
+    },
+    {
+      "type": "build",
+      "title": "foundry-colorway-2: For designers building color systems, Foundry Colorway 2 is the app that generates accessible palettes and exports them to CSS, JSON, and design tokens",
+      "byline": "SvetlanaZheng3950",
+      "body": "Foundry Colorway 2 - Accessible Palette Generator for Windows 10/11\n\nFoundry Colorway 2 - color palette generator, WCAG contrast checker, design tokens export, CSS variables\n\nWhat's new in the latest release • Added a contrast audit panel that flags every swatch pair below WCAG AA in the active palette and lists the exact ratio needed to pass. • Fixed token export writing duplicate --color- prefixes when a palette group name already contained a hyphen. • Improved palette generation speed on large ramps, with 12-step scales now building roughly three times faster. • Added a JSON export profile for Style Dictionary that emits $value and $type fields alongside the existing flat token format. • Removed the legacy Adobe Swatch Exchange (.ase) writer from the Export menu; use JSON or CSS instead.",
+      "made": [
+        "Rust"
+      ],
+      "signals": [
+        "39 stars this week"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/SvetlanaZheng3950/foundry-colorway-2",
+      "topics": [
+        "ai-design",
+        "design-systems",
+        "frontend",
+        "accessibility"
+      ],
+      "short": "foundry-colorway-2: For designers building…",
       "minutes": 1
     },
     {
       "type": "debate",
-      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "body": "Uncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them. That is about to change.",
+      "title": "Fiat EV for €9990",
       "views": [
         {
-          "text": "Won't this not happen? Why couldn't these huge trillion dollar evaluated companies focus on this in tandem or focus on humanities and social sciences first?\n\nThe low ball stealing all the math theorem proofs effort to me is evidence that these machines can't actual do much still beyond a few party tricks and what has been stolen to train them on. What is generative text masking as a talking dog going to do for humanities or social sciences even?",
-          "author": "righthand"
+          "text": "I find it rather unfortunate the Renault Twizy and its Mobilise Duo reincarnation were not successful.\n\nFor urban settings, the superpower of parking perpendicular to the sidewalk where there is no parking spot, is a killer feature. Neither the Ami nor the Topolino, being wider, can do that.",
+          "author": "rbanffy"
         },
         {
-          "text": "There's a lot of bollocks in Social Sciences, but no LLM will be able to uncover it any better than e.g. Sokal did, or the reproduction crisis. I think they won't even be able to make heads or tails of most papers. There's no formal reasoning, there's no axiom to fall back on. So the critique will not reach levels that arouse any interest.\n\nIn short, this is just someone who has an axe to grind and has nothing but bitterness to offer.",
-          "author": "tgv"
+          "text": "I've driven a Kei car for a couple of years (Daihatsu Copen, the original 770 CC version) and it felt like a real car. I've also test driven the Citroen version of this vehicle and it did not feel like a real car at all and I would not dare to take it into heavier traffic (highways are fortunately forbidden, but I do see them on N-roads around here though technically they are not allowed there either) for fear of getting shrink-wrapped.",
+          "author": "jacquesm"
         },
         {
-          "text": "I can imagine a scenario whereby journals may lock things down (somehow) and cite privacy. Particularly some of these journals with costly access, etc.\n\nI do hope not..",
-          "author": "Molitor5901"
+          "text": "\"It is charming, it is cheap, and it is genuinely electric.\"\n\n\"You stop selling transport and start selling a mood.\"\n\n\"a choice rather than a sacrifice.\"\n\n\"This is where the Topolino quietly embarrasses the whole conversation.\"\n\nIs this article meant to sound as generated as possible?",
+          "author": "frankvdwaal"
         }
       ],
       "discussion": [
         {
-          "text": "Won't this not happen? Why couldn't these huge trillion dollar evaluated companies focus on this in tandem or focus on humanities and social sciences first?\n\nThe low ball stealing all the math theorem proofs effort to me is evidence that these machines can't actual do much still beyond a few party tricks and what has been stolen to train them on. What is generative text masking as a talking dog going to do for humanities or social sciences even? Write a comment about how we could be using more LLMs?",
-          "author": "righthand"
+          "text": "I've seen quite a few of them around in Italy so it seems fairly successful.\n\nThis is the same platform as the Citroën Ami as I understand it.\n\nAlthough in term of price it feels not quite cheap enough compared to a Dacia for example.",
+          "author": "tym0"
         },
         {
-          "text": "Sorry, this is just stupid. Humanities and social sciences may have plenty of garbage research but your AI can't tell you in general because there's no objective criterion for good or bad. You can see this: ask your AI for positive and negative reviews, and it will give you both. This isn't wrong per se; in fact humans will generally do the same thing.\n\nMoreover, lots of folks are publishing AI-generated trash to top NLP conferences. Lots of other folks are using AI to review AI-generated trash, and some of it is getting through.",
-          "author": "jsrozner"
+          "text": "It's a Citroen Ami.\n\nDacia has been selling a real EV for 14 280 € https://www.dacia.fr/gamme-electrique-et-hybride/spring.html",
+          "author": "j_leboulanger"
         },
         {
-          "text": "Before or after 2028, when the Democrats win? The tech lackeys go with any political flow.",
-          "author": "12h3ars"
+          "text": "There's lots of AMI in France now. So many young people got one from their parents that some Lycées (high school) are full of cars now, their parkings are full and it has become a real political problem for everyone, car owners and pedestrians.\n\nThe idea of a small car is great though, it just shouldn't replace bikes.",
+          "author": "maelito"
         },
         {
-          "text": "It will either be the perfect manipulation or rejected because of fear of manipulation",
-          "author": "gcarlos"
+          "text": "Those small cars are so cute, I wish they were the default",
+          "author": "dgellow"
         }
       ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50894420",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50917218",
       "signals": [
-        "324 points",
-        "534 comments"
+        "118 points",
+        "222 comments"
       ],
-      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "url": "https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore",
       "source": "Hacker News",
       "topics": [
         "ai-design"
       ],
-      "short": "Wait till AI turns its attention to papers in…",
-      "minutes": 3
-    },
-    {
-      "type": "debate",
-      "title": "Are you using your co-workers vibecoded tools?",
-      "body": "I'm probably not alone in sitting through lots of demos of vibecoded internal tools\n\nThings to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\"\n\nBut something I've noticed is that it seems like everyone is making tools but no one is using anyone else's tools\n\nJust wondering has anyone else noticed this? I'm not exactly sure why that is the case.\n\nOn my team alone we probably have 10 different little tools but everyone seems to only uses their own ones.",
-      "views": [
-        {
-          "text": "Same Here. It enabled the control freak in me. Every good idea I see demonstrated, I immediately see my way of doing it, and the LLMs get summoned to implement my twist on the idea. Most often, they enter the projects graveyard after the novelty wears off…\n\nThe only thing that stuck so far is a work assistant that gains tools for specific things. The ideas which become tools to my assistant gets used. The ideas that I toyed with as a separate thing gets forgotten over time.",
-          "author": "reacharavindh"
-        },
-        {
-          "text": "Seeing this everywhere lately. I think when it takes 20 minutes to build your own thing, there is more friction in learning a coworker's tool and working around their quirks and flows than just prompting your way to something decent.\n\nBut now you have it so instead of 1 shared tool you get 10 tools that do the same thing, and my biggest fear right now is the attack surface grows for dependency trees on everyones laptops without getting vetted at all.",
-          "author": "fathermarz"
-        },
-        {
-          "text": "If tools are hard to create then there’s a higher chance they solve bigger/broader problems, else they wouldn’t be created.",
-          "author": "jbs789"
-        }
-      ],
-      "discussion": [
-        {
-          "text": "I'm using three so far (including a browser plugin) my coworkers have put together and one of them is not a developer but a project lead ( like a super pm). The tools work very well and do what they say they're going to do and save a lot of time. One of them (developed by the project lead) saves weeks of time and involves the sausage making of adding additional language support to an enterprise saas system. It helps identify and extract strings that need to be translated (including customizations) and then also the import of translations.",
-          "author": "chasd00"
-        },
-        {
-          "text": "No. The cost of creating your own is 0. There is no good reason to use existing libraries or tooling unless there is some compliance requirement.\n\nIt's just people trying to justify their position in a world where their contribution will matter less and less and where sales/attention swallows all.",
-          "author": "augment_me"
-        },
-        {
-          "text": "you have to co-own them if they're useful and make them _your teams tools_.\n\nwe probably launch 2 tools for every 1 that survives, the ones that survive are very useful but they only survive because >1 person contributes.",
-          "author": "erulabs"
-        },
-        {
-          "text": "If you want people to user your stuff, product development processes are still needed - you still need to get user buy-in before you start, you still need to force them to use it to tell you what sucks and how to fix it.\n\nThat being said, I am totally fine that we are in the era of \"user base of 1\".",
-          "author": "rib3ye"
-        }
-      ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50908326",
-      "signals": [
-        "149 points",
-        "149 comments"
-      ],
-      "url": "https://news.ycombinator.com/item?id=50908326",
-      "source": "Hacker News",
-      "topics": [
-        "ai-design"
-      ],
-      "short": "Are you using your co-workers vibecoded tools?",
-      "minutes": 3
-    },
-    {
-      "type": "steal",
-      "title": "How to interview a new Software Developer candidate in the AI age?",
-      "byline": "yonisto",
-      "body": "For the first time in two years, I'm about to interview candidates for a new position at our company. The position is in software development. While I've done this many times before and was pretty good at it, I'm not sure what to do in the age of AI.\n\nPreviously, I would give the candidate an assignment to complete. They would have about 45 minutes to design a solution, which we would then discuss. After that, they would have three hours to complete the task to the best of their abilities, and we would review their work.\n\nI strongly believe that the test should reflect the actual day to day work. That's why I've never given candidates LeetCode challenges. I've always found them stupid in my line of work.\n\nNow I'm not sure what to do. Writing code and designing solutions are things LLMs can do, and I suspect that every candidate will come up with pretty much the same solution. So, am I left with nothing but their ability to explain their solution (under the pressure of a test that isn't exactly \"fair\").\n\nWhat are you doing?",
-      "discussion": [
-        {
-          "text": "I see nothing wrong with doing what you used to do. Candidates just use different tools now.\n\nIf everyone is coming up with the same solution, that does not indicate a problem with the format of the interview, but does indicate that you need less definition in the problem statement. Make them fill in the gaps and come up with their own answers. Those choices and how they express solutions to them are exactly what will separate the good from the not so good.",
-          "author": "codingdave"
-        },
-        {
-          "text": "Just show some of your code without spilling the secrets, and ask the candidate to go through the code. Throw in a few bugs for the fun. You can also ask the candidate to implement a small feature on top of it.",
-          "author": "markus_zhang"
-        },
-        {
-          "text": "I had a coding test a while back where they asked for a specific UX requirement that isn't typical and unless candidates could review the code and test the solution they wouldn't be able to fix the bug correctly. AI would do the first bit fine and it would be functionally correct but not what they were after from a UX standpoint.\n\nThey also asked me to write up an explainer doc without using AI.\n\nIt was pretty hard to screw it up if you put even a little bit of effort into the test and read the requirements yourself but apparently 95% of candidates couldn't pass it.",
-          "author": "unsloppable"
-        },
-        {
-          "text": "Pretty much stopped doing any sort of assignment/written tests/forms or whatever, and it's all about face-to-face either in person or via video call, then talk with them. Good engineers are able to talk about their work, without taking 10 seconds for the first word to come out of their mouth, and presented with code, even in unfamiliar languages, should have at least some thoughts and feelings about what the code does, and if it's good. If they're unable to do this in any sort of capacity but have \"public code\" published, I usually chalk it of as a vibecoder and move on.",
-          "author": "embedding-shape"
-        },
-        {
-          "text": "> Writing code and designing solutions are things LLMs can do, and I suspect that every candidate will come up with pretty much the same solution.\n\nIf they are able to come up with a solution, then what's the problem? They should be equally productive in day to day work as well.\n\nMaybe you don't need a software developer? Maybe you just need someone who knows how to work with AI agents?",
-          "author": "potamic"
-        },
-        {
-          "text": "This year interview around 20 candidates from different countries for different positions.\n\nI could notice right away when someone was using some kind of AI to answer my questions. And in previous years i could also see when some help was used - google, stack overflow... Behaviours are the same just the tools changed.\n\nIf you have done interviews previously you will catch when someone is using some help.",
-          "author": "ArkadioG"
-        }
-      ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50903238",
-      "signals": [
-        "34 points",
-        "30 comments"
-      ],
-      "source": "Hacker News",
-      "url": "https://news.ycombinator.com/item?id=50903238",
-      "topics": [
-        "ai-design",
-        "ai-news"
-      ],
-      "short": "How to interview a new Software Developer…",
-      "minutes": 4
-    },
-    {
-      "type": "news",
-      "title": "Anthropic releases intentionally obfuscated Lean proofs for claimed statements",
-      "byline": "spootydooty",
-      "discussion": [
-        {
-          "text": "Original post on the Lean Zulip by Andrew Sutherland, who runs the MIT verification page: https://leanprover.zulipchat.com/#narrow/channel/113488-gene...",
-          "author": "spootydooty"
-        },
-        {
-          "text": "Maybe it's just that I don't know how to read this but the most significant portion of this headline to me would be the \"intentionally obfuscated\" portion and I don't see support for that on the page linked.",
-          "author": "cdot2"
-        },
-        {
-          "text": "For those wondering about the intentional obfuscation claim, here's a quote from the Zulip discussion. I don't know if it establishes intent, but something weird is up.\n\n\"For example, the central arithmetic structure is literally named: structure v746865 extends w058570 And the proof of the abc conjecture ends with: theorem w072955.w765667 : AbcInequal w439130.w398142 Throughout the archive: Files have names like P/M32461.lean Namespaces, definitions and theorems have numerical identifiers. Many local variables and structure fields are renamed.",
-          "author": "rcr-anti"
-        },
-        {
-          "text": "For anyone wondering how it's obfuscated, here's an example from src/P/M00248.lean:\n\ndef w682678 (σ : Type) [Fintype σ] (i : σ) : ℕ := Nat.nth Nat.Prime (Fintype.equivFin σ i)\n\ntheorem w137692 (i : σ) : (w682678 σ i).Prime := Nat.prime_nth_prime _\n\ntheorem w093277 : Function.Injective (w682678 σ) := by intro i j h have := Nat.nth_injective (by exact Nat.infinite_setOfPred_prime) h exact (Fintype.equivFin σ).injective (Fin.ext this)\n\ndef w856897 (α : σ →₀ ℕ) : ℕ := ∏ i, w682678 σ i ^ α i\n\ntheorem w979766 (α : σ →₀ ℕ) : 0 pow_pos (w137692 i).pos _\n\nThese are some basic definitions for going…",
-          "author": "eq_ind"
-        },
-        {
-          "text": "FWIW, quote from the AI agent of someone on the zulip thread (the agent was prompted to extract the common/core theory behind the proofs):\n\n> The identifiers have been obfuscated, but the mathematics is visible.\n\nSo in principle, it should not be difficult for the latest models to extract and rewrite those Lean files into something more understandable.\n\nBut it's ridiculous that people have to resort to this. Instead of fighting for attribution, perhaps the AI labs can compete to produce more readable mathematics.",
-          "author": "pelican0"
-        },
-        {
-          "text": "Alpöge's response on Twitter: https://x.com/__alpoge__/status/2132615618272886987\n\n> Sleep in saturday, wake up in shock, ok, get green light, gotta get to Drew, programmatic replacement ensures externalizability asap, like a model run on it will just understand no problem, send. [...] I don’t understand this incredible anger btw. Do any models have difficulty with the math? I’m confused",
-          "author": "spootydooty"
-        }
-      ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50897003",
-      "signals": [
-        "37 points",
-        "28 comments",
-        "Mentions Claude"
-      ],
-      "source": "Hacker News",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/",
-      "topics": [
-        "ai-design",
-        "claude",
-        "ai-news"
-      ],
-      "short": "Anthropic releases intentionally obfuscated…",
+      "short": "Fiat EV for €9990",
       "minutes": 2
     },
     {
-      "type": "wildcard",
-      "title": "Pancho Arena in Felcsút, Hungary",
-      "body": "Reputedly the product of corruption and graft, this extraordinarily beautiful stadium is constructed in the Hungarian organic architectural style.\n\nShrouded in controversy since its construction between 2012 and 2014, Pancho Aréna is a remarkably ornate and beautiful stadium built in the style of Hungarian organic architecture. Visionary architect Imre Makovecz designed it, and it looks more like a village church than a football ground. Wooden roof beams branch out of thick concrete pillars like trees in a forest, and the inside of the roof is clad entirely in wood.",
+      "type": "steal",
+      "title": "Microinteractions",
+      "body": "Hand-picked design links from December 17, 2026: Design Engineering with Maggie Appleton, Components in Paper, Everything that hasn\n\nDesign Engineering with Maggie Appleton, Components in Paper, Everything that hasn't changed.",
       "signals": [
-        "New from Atlas Obscura"
+        "New from HeyDesigner"
       ],
-      "source": "Atlas Obscura",
-      "url": "https://www.atlasobscura.com/places/pancho-arena",
+      "source": "HeyDesigner",
+      "url": "https://heydesigner.com/2026-12-17/",
+      "topics": [
+        "ai-design",
+        "ui-craft"
+      ],
+      "short": "Microinteractions",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "I figured out how to handle cell phones in my classroom",
+      "byline": "SLHamlet",
+      "discussion": [
+        {
+          "text": "edgy hn style comment:\n\nhave educators considered how students could use phones to enhance their educational experience rather than basically advocate for bans?\n\nthey can take pics to make notes, look up info online, take notes on phones...\n\nI find it hard to believe bans that prevent students from using a top-of-the-line tool are the superior educational choice\n\nI do think bans are good for being \"pointlessly oldschool\" and giving kids something valid to want to \"rebel against\"; we can't just let kids have fun and enjoy their prison sentence while they're locked in compulsory schooling…",
+          "author": "erelong"
+        },
+        {
+          "text": "My school struggled with phones for a long time. Some teachers tried and were successful, others tried and were not. Others did not try.\n\nThey finally banned them entirely during the school day and it has been surprisingly effective. It was a big improvement at mealtimes.",
+          "author": "image"
+        },
+        {
+          "text": "I wonder if it’s gotten to the point where, at least for some of the students, the separation anxiety of not having your phone nearby does in fact impair brain functioning.",
+          "author": "flycaliguy"
+        },
+        {
+          "text": "must be doable with short range cell phone jammers.",
+          "author": "mazone"
+        },
+        {
+          "text": "I see this as a complete failure from the school, that students are allowed to have their phones in class and a teacher is not allowed to make students put them away.\n\nMy son’s school has a policy that, if an adult sees your phone out, between school start and end, you lose it. You sign a contract in this regard. First strike, you lose your phone for the day, you can pick it at the end of the day alongside a slip for your parents to sign and a copy of the contract. Second slip and a parent has to come to school and pick up the phone themselves.",
+          "author": "kioleanu"
+        },
+        {
+          "text": "Our district finally instituted a phone ban in classroom. Surprisingly, it seems to have been a hit with students.\n\nThere's a LOT of cyberbullying happening online - which ties into FOMO. Nobody wants to be the one kid not in the thread.\n\nIf all of the kids have their phones away, nobody is missing out on a joke or text thread. Phone use can still happen between class or during breaks, and the phones are still in the classroom in case of emergency (as silly enough of a reason as that was).\n\nSo it seems like a happy medium for everybody.",
+          "author": "legitster"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50915069",
+      "signals": [
+        "639 points",
+        "499 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
       "topics": [
         "ai-design"
       ],
-      "short": "Pancho Arena in Felcsút, Hungary",
+      "short": "I figured out how to handle cell phones in my…",
+      "minutes": 2
+    },
+    {
+      "type": "news",
+      "title": "All Source 1 multiplayer games (CSS, DoDS and HL2DM) have been updated with the…",
+      "byline": "LambdaGeneration",
+      "body": "All Source 1 multiplayer games (CSS, DoDS and HL2DM) have been updated with the \"Security and stability improvements\" patch note. They also received Rubikon DLLs (same as TF2 did awhile ago).",
+      "signals": [
+        "43 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/lambdageneration.com/post/3n4qrxbpds52u",
+      "topics": [
+        "ai-design",
+        "frontend"
+      ],
+      "short": "All Source 1 multiplayer games (CSS, DoDS and…",
+      "minutes": 1
+    },
+    {
+      "type": "wildcard",
+      "title": "architecture firms don't do this because its trendy.",
+      "byline": "Sloposition 13 Iconoclast🚰🔰",
+      "body": "architecture firms don't do this because its trendy. they do it because they want to develop a design system that works across multiple jurisdictions and *many* cities have design ordinances which require \"break up the massing\" ridiculousness.",
+      "signals": [
+        "22 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/josh.hawn.xyz/post/3n4sl7tgg5k2u",
+      "topics": [
+        "ai-design",
+        "design-systems"
+      ],
+      "short": "architecture firms don't do this because its…",
       "minutes": 1
     }
   ],
   "more": [
     {
-      "type": "news",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "byline": "jo3_l",
-      "body": "A rant about software engineering, plus some details about Go dead-code elimination",
-      "discussion": [
-        {
-          "text": "We need a pluggable framework standard for AI SDKs, that way each vendor can supply a unique ~75 MB framework that only loads their SDK.",
-          "author": "sidewndr46"
-        },
-        {
-          "text": "I recently faced a little bit of an issue with a lot of storage used as well but it was just a few random bugs that I asked Claude to fix automatically. It was taking up like 50 GB of my storage but it was mostly just cache I don't know why it's not that optimal about storage",
-          "author": "shreedharpatil"
-        },
-        {
-          "text": "HttpClient is all I've ever used to interface with OAI. Their .NET SDK is so far behind their latest products. It takes more effort to work around missing things like reasoning effort levels than it does to declare the POCOs you actually use and serialize them yourself.",
-          "author": "bob1029"
-        },
-        {
-          "text": "Just wait until all this AI written code gets so much in size and context to maintain. Everything else is probably acceptable for learning and trying out things, getting into financial and health care services with AI written code is probably the risky choice.",
-          "author": "sandeepkd"
-        },
-        {
-          "text": "Slightly tangential, but as someone with an Android phone who does my professional work in the Node ecosysem, the thing I probably love most about Go is the fact that a 75MB increase in binary size is a big enough deal to warrant a blog post that makes it on the HN front page.\n\nWe need some of that ethos over in the Android and Node worlds.",
-          "author": "demosthanos"
-        },
-        {
-          "text": "Why use an SDK? Point your clanker at the API docs and tell it to \"do the things, no mistakes\".",
-          "author": "keketi"
-        }
-      ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50906767",
-      "signals": [
-        "128 points",
-        "63 comments",
-        "Mentions Claude"
-      ],
-      "source": "Hacker News",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "for": "claude",
-      "topics": [
-        "claude",
-        "ai-news"
-      ],
-      "short": "The Anthropic and OpenAI SDKs blew up my Go…",
-      "minutes": 2
-    },
-    {
       "type": "claude",
-      "title": "Auto-compact now starts in the background in local Claude Code sessions, so you wait a…",
-      "byline": "Anthropic {bot}",
-      "body": "Auto-compact now starts in the background in local Claude Code sessions, so you wait a lot less. Claude writes the summary before your context fills up, so it's usually ready when you need it. This can use slightly more of your plan, and you can turn it off in /config.",
-      "made": [
-        "Claude Code"
-      ],
-      "signals": [
-        "21 likes",
-        "Mentions Claude"
-      ],
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/anthropicai.xmirror.bot/post/3n4nexjmw622i",
-      "for": "claude",
-      "topics": [
-        "claude"
-      ],
-      "short": "Auto-compact now starts in the background in…",
-      "minutes": 1
-    },
-    {
-      "type": "claude",
-      "title": "TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
-      "byline": "gnawbit",
-      "body": "TabRetake: edit a few lines of JSON, or tell Codex or Claude Code in one sentence, and it will automatically re-record a web app demo the way you asked. Whenever the web app I maintain gets an update, I have to re-record the demo materials all over again, and it often takes an afternoon to get it done, so I built this tool with Playwright + ffmpeg. Unlike common screen-recording and editing tools, it replays in a real browser, and exports landscape 16:9 and portrait 9:16 GIFs, MP4s and posters from a single timeline. It runs purely locally, is open source and free, and needs no sign-up. Recording currently only supports web apps; existing screen recordings can also be marked up and re-edited, and I will consider more platforms later. To try it: npm i -g @gnawbit/tabretake, then tabretake demo (Node 22 or 24 recommended). Project repo: https://github.com/gnawbit/tabretake",
-      "made": [
-        "Claude Code"
-      ],
-      "discussion": [
-        {
-          "text": "Very cool! I've started making music videos for my products using a similar workflow ( https://youtu.be/hKDIwntUBRo ). I'm using HyperFrames, which doesn't use my actual app's HTML, but it's able to update itself very quickly. The result isn't pixel-perfect, but that can be helpful to leave off a button for clarity when you're trying to demonstrate a specific aspect.\n\nMy process is not deterministic, so every update takes a bit of my time.\n\nI'd be most interested in your gizmo for video-based-snapshot testing.",
-          "author": "etwigg"
-        }
-      ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50890206",
-      "signals": [
-        "Show HN",
-        "53 points",
-        "1 comments",
-        "Mentions Claude"
-      ],
-      "source": "Hacker News",
-      "url": "https://github.com/gnawbit/tabretake",
-      "for": "claude",
-      "topics": [
-        "claude"
-      ],
-      "short": "TabRetake – Re-record app demos from JSON…",
-      "minutes": 1
-    },
-    {
-      "type": "claude",
-      "title": "this is wrong both because this is a bad feature and because claude code was a bigger…",
-      "byline": "Materialist Gnostic",
-      "body": "this is wrong both because this is a bad feature and because claude code was a bigger feature than the original chatgpt",
+      "title": "I just can't with this bs anymore, all dong long AI this AI that, and claude code, and…",
+      "byline": "Chloé Stawski",
+      "body": "I just can't with this bs anymore, all dong long AI this AI that, and claude code, and chatgpt, and tokens fuck you, all of you",
       "made": [
         "Claude Code",
         "ChatGPT"
       ],
       "signals": [
-        "19 likes",
+        "654 likes",
         "Mentions Claude"
       ],
       "source": "Bluesky",
-      "url": "https://bsky.app/profile/walmsley.bsky.social/post/3n4ppxyww222k",
+      "url": "https://bsky.app/profile/chlowski.bsky.social/post/3n4sqcpznbk2m",
       "for": "claude",
       "topics": [
         "claude"
       ],
-      "short": "this is wrong both because this is a bad…",
+      "short": "I just can't with this bs anymore, all dong…",
       "minutes": 1
     },
     {
       "type": "news",
-      "title": "I know this is a joke but it’s really just a UX or visual design issue.",
-      "byline": "apenwarr",
-      "body": "I know this is a joke but it’s really just a UX or visual design issue. When you get redirected to Google it looks extremely googly and sends you to Google dot com. When you log in with Apple you get a native popup. The bsky oauth flow doesn’t feel enough like I left the boundaries of the app.",
-      "signals": [
-        "16 likes"
-      ],
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/apenwarr.ca/post/3n4o5jttskk2v",
-      "for": "ui-craft",
-      "topics": [
-        "ui-craft"
-      ],
-      "short": "I know this is a joke but it’s really just a…",
-      "minutes": 1
-    },
-    {
-      "type": "news",
-      "title": "I know it's so yesterday but I'm still really enjoying the custom CSS themes for Tangled…",
-      "byline": "Viivi",
-      "body": "I know it's so yesterday but I'm still really enjoying the custom CSS themes for Tangled my first attempt: tangled.org/strings/viiv...",
-      "signals": [
-        "36 likes"
-      ],
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/viivi.rocks/post/3n4p563nfok2n",
-      "for": "frontend",
-      "topics": [
-        "frontend"
-      ],
-      "short": "I know it's so yesterday but I'm still really…",
-      "minutes": 1
-    },
-    {
-      "type": "news",
-      "title": "hey did a tangled theme with this cool CSS framework I found",
-      "byline": "tierney cyren",
-      "body": "hey did a tangled theme with this cool CSS framework I found",
-      "signals": [
-        "30 likes"
-      ],
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/bnb.im/post/3n4osqmplis25",
-      "for": "frontend",
-      "topics": [
-        "frontend"
-      ],
-      "short": "hey did a tangled theme with this cool CSS…",
-      "minutes": 1
-    },
-    {
-      "type": "news",
-      "title": "Charts in HTML and CSS, A neat gallery of column and bar charts, heatmaps, donuts, line…",
-      "byline": "Jay",
-      "body": "Charts in HTML and CSS, A neat gallery of column and bar charts, heatmaps, donuts, line charts and more, built from just HTML and CSS (no JavaScript or SVGs).\n\nhttps:// bit.ly/4kejbW8\n\n#CSS #HTML #WebDev #Frontend #DataViz",
-      "signals": [
-        "10 boosts and favourites"
-      ],
-      "source": "Mastodon",
-      "url": "https://mastodon.social/@jay52_tx/117787153141782803",
-      "for": "frontend",
-      "topics": [
-        "frontend"
-      ],
-      "short": "Charts in HTML and CSS, A neat gallery of…",
-      "minutes": 1
-    },
-    {
-      "type": "steal",
-      "title": "Works as Designed: Discarding Too Much of a CSS Rule",
-      "byline": "Ingo Steinke, web developer",
-      "body": "It was another \"today I relearned\" moment when I rediscovered what I should have known already, and...",
-      "discussionUrl": "https://dev.to/ingosteinke/works-as-designed-discarding-too-much-of-a-css-rule-3e3o",
-      "signals": [
-        "22 reactions",
-        "4 comments"
-      ],
-      "source": "Dev.to",
-      "url": "https://dev.to/ingosteinke/works-as-designed-discarding-too-much-of-a-css-rule-3e3o",
-      "for": "frontend",
-      "topics": [
-        "frontend"
-      ],
-      "short": "Works as Designed: Discarding Too Much of a…",
-      "minutes": 1
-    },
-    {
-      "type": "news",
-      "title": "Presenting...",
-      "byline": "Alfred Baudisch (Pardall)",
-      "body": "Presenting... the 3D Retro Art Tools Super Bundle! Pico Cad 2 by @ johanpeitz Pixel Art Studio for Blender by @ alfredbaudisch Pixel Over by @ Deakcor PixZels by @ Pixel_Salvaje Puck's Ripper Cliff Maker\n\nSix AWESOME tools to make 3D pixel art textures and models, pixel art effects, low-poly models, retro graphics, game levels! On @ itchio https:// itch.io/b/4071/3d-retro-art-to ols-super-bundle\n\n#pixelart #blender #blender3d #gamedev #b3d #pixelart3d #retrographics",
-      "signals": [
-        "11 boosts and favourites"
-      ],
-      "source": "Mastodon",
-      "url": "https://mastodon.gamedev.place/@alfredbaudisch/117790072757846895",
-      "for": "motion",
-      "topics": [
-        "motion"
-      ],
-      "short": "Presenting...",
-      "minutes": 1
-    },
-    {
-      "type": "news",
-      "title": "As I understand it, Blender lost one of its major corporate sponsors recently.",
-      "byline": "Eve :kitty_nb: :paw:",
-      "body": "As I understand it, Blender lost one of its major corporate sponsors recently.\n\nI've got my beefs with Blender (which I'm not going to recap here). It is the main and best 3D modeling app that's available for anyone to use for no price. If you're in a position where you can donate to some open source projects, please send them a bit too.\n\n#Blender",
-      "signals": [
-        "10 boosts and favourites"
-      ],
-      "source": "Mastodon",
-      "url": "https://toot.cat/@EveHasWords/117785368174109456",
-      "for": "motion",
-      "topics": [
-        "motion"
-      ],
-      "short": "As I understand it, Blender lost one of its…",
-      "minutes": 1
-    },
-    {
-      "type": "news",
-      "title": "joke discourse: is she large or small woke discourse: how does she like her typography…",
-      "byline": "Thaliarchus",
-      "body": "joke discourse: is she large or small woke discourse: how does she like her typography Be Invoked discourse: what's her preferred library classification",
-      "signals": [
-        "17 likes"
-      ],
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/thaliarchus.bsky.social/post/3n4nlqj4tr22x",
-      "for": "typography",
-      "topics": [
-        "typography"
-      ],
-      "short": "joke discourse: is she large or small woke…",
-      "minutes": 1
-    },
-    {
-      "type": "news",
-      "title": "there are obvious accessibility implications here that this site may have some trouble…",
-      "byline": "conputer dipshit",
-      "body": "there are obvious accessibility implications here that this site may have some trouble with",
-      "signals": [
-        "146 likes"
-      ],
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/davidcrespo.bsky.social/post/3n4nv6bzrok2g",
-      "for": "accessibility",
-      "topics": [
-        "accessibility"
-      ],
-      "short": "there are obvious accessibility implications…",
-      "minutes": 1
-    },
-    {
-      "type": "news",
-      "title": "I must note that the accessibility implications of free PhD-level expertise on any topic…",
-      "byline": "conputer dipshit",
-      "body": "I must note that the accessibility implications of free PhD-level expertise on any topic at any time expressed in any language adapted to any listener have always been so huge that the word \"accessibility\" is inadequate to express the idea",
-      "signals": [
-        "101 likes"
-      ],
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/davidcrespo.bsky.social/post/3n4nylsm4cc2n",
-      "for": "accessibility",
-      "topics": [
-        "accessibility"
-      ],
-      "short": "I must note that the accessibility…",
-      "minutes": 1
-    },
-    {
-      "type": "news",
-      "title": "“The State of Video Accessibility in 2026” https://www.",
-      "byline": "Adrian Roselli",
-      "body": "“The State of Video Accessibility in 2026” https://www. 24a11y.com/2026/the-state-of-v ideo-accessibility-in-2026/\n\nJoe covers *far* more than just the native video players offered by browsers (via ` `), but this Safari nugget is quite the ouch. Regressions suck.\n\n#a11y #accessibility",
-      "signals": [
-        "10 boosts and favourites"
-      ],
-      "source": "Mastodon",
-      "url": "https://toot.cafe/@aardrian/117791199817190194",
-      "for": "accessibility",
-      "topics": [
-        "accessibility"
-      ],
-      "short": "“The State of Video Accessibility in 2026”…",
-      "minutes": 1
-    },
-    {
-      "type": "news",
-      "title": "macOS 27.3's New Accessibility Permission Will Break Many Desktop Apps",
-      "byline": "davidgu",
-      "body": "Understand how macOS 27.3 changes Accessibility API (AX) permissions, which applications may break, where the new permission model falls short, and how to update apps.",
+      "title": "I don't want your goddamn Claude output",
+      "byline": "pupppet",
+      "body": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or useful at anything. I don’t want to see your fucking Claude output like you’re some two year-old proudly pointing to your poo poo in the toilet.\n\n“Does this make sense?”\n\nFuck off. If you don’t understand what Claude wrote you shouldn’t even be part of the conversation.\n\n“Is there anything here we should act on?”\n\nOh you want me to verify your multiple pages of bullshit? What makes you think your Claude gets to assign me work? We’re going in the wrong direction here.",
       "discussion": [
         {
-          "text": "Overall I do like the idea of being able to approve specific apps to be controlled rather than a binary all or none. Although, I have to imagine theres still times being able to do all would be nice, or all with a blacklist on specific apps.",
-          "author": "miladyincontrol"
+          "text": "Yep. Or when you ask someone a question, to get a real opinion on something, and they tell you \"ask Claude.\" Thanks for the advice!",
+          "author": "icedchai"
         },
         {
-          "text": "Releasing an app-breaking change mid-cycle during the slowest time of the year business-wise is a choice.",
-          "author": "hurfdurf"
+          "text": "It boils down to what I consider the ugliest thing about LLMs: everyone imagines using it on other people and pats themselves on the back for what a genius they are without considering how much contempt they are communicating to the counterparty. We all wear underwear but we don't flash it at each other - people need to start adopting a similar ethic for LLM output as a matter of decent etiquette.",
+          "author": "dccoolgai"
         },
         {
-          "text": "From one of the diagrams:\n\n>Desktop meeting recorder needs AX\n\nIf all you have is a hammer, everything looks like a nail. This is a misuse of the Accessibility functionality.",
-          "author": "ThePowerOfFuet"
+          "text": "(I would've been proud of my son if he'd managed to drop a deuce in the john at the age of two, but that's neither here nor there. Fwiw, though, there may come a day when you are phenomenally proud of your newly minted 'big kid' for pooping in the potty)\n\nahem.\n\nYeah, this is an absolute scourge: if I wanted to read output from Claude, I would've prompted it myself.",
+          "author": "aaronbrethorst"
         },
         {
-          "text": "I think someone should consider creating an open source app that acts as a proxy for other apps (including closed source ones) to use some of the less risky AX features (Window management is the obvious example).\n\nThis would allow the user to audit the source and grant OS-level permission to just one app while other apps interact with the proxy instead of jumping through Apple's hoops.\n\nMacOS AX -> Open source AX proxy app -> third party app\n\nOf course, this would need to be implemented with great care to only allow only lower-risk operations, and the third party apps would still be subject…",
-          "author": "mthoms"
+          "text": "Thank God Claude output is so obvious I can stop reading after first 2 sentences. I know that writing is hard work, but ffs we are getting paid to do it.",
+          "author": "mgol94"
+        },
+        {
+          "text": "Asymmetry of effort is a real killer. If someone hands me something generated-looking, I ask did you write this? \"No\", Then why should I read it?\n\nFor human consumption docs should be made by humans, if you can't be bothered to explain it yourself why should I undertake to understand it.",
+          "author": "ActionHank"
+        },
+        {
+          "text": "this is one of the rare posts I've both upvoted and flagged :) Like yes this is all true but it's probably not a good post for HN...",
+          "author": "Pannoniae"
         }
       ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50899045",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50927814",
       "signals": [
-        "42 points",
-        "7 comments"
+        "1453 points",
+        "656 comments",
+        "Mentions Claude"
       ],
       "source": "Hacker News",
-      "url": "https://www.recall.ai/blog/ax-app-access",
-      "for": "accessibility",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "for": "claude",
       "topics": [
-        "accessibility"
+        "claude"
       ],
-      "short": "macOS 27.3's New Accessibility Permission Will…",
+      "short": "I don't want your goddamn Claude output",
+      "minutes": 2
+    },
+    {
+      "type": "claude",
+      "title": "for Reasons i have had occasion to drive recently with Opus in Claude Code, Neon in…",
+      "byline": "post malone ergo propter malone",
+      "body": "for Reasons i have had occasion to drive recently with Opus in Claude Code, Neon in Antigravity, and Sol in Polytoken, and for whatever it's worth Opus is currently my least favorite of these in a \"i am enjoying this work\" way",
+      "made": [
+        "Claude Code"
+      ],
+      "signals": [
+        "75 likes",
+        "Mentions Claude"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/proptermalone.bsky.social/post/3n4r4iapuoc2a",
+      "for": "claude",
+      "topics": [
+        "claude"
+      ],
+      "short": "for Reasons i have had occasion to drive…",
       "minutes": 1
     },
     {
-      "type": "news",
-      "title": "Go Contributions in the LLM Era",
-      "byline": "technics256",
-      "body": "Expectations of and policy for LLM-generated contributions to Go.",
-      "discussion": [
+      "type": "debate",
+      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "body": "An open call to the mathematical community to Condemn Alpöge and Anthropic’s anti-scientific behavior.",
+      "views": [
         {
-          "text": "> For these reasons, going forward, the Go project will expect that contributors have self-reviewed and fully understand their contributions before asking project maintainers to review their code or bug reports.\n\nVery lenient and reasonable. Hard to determine, though. With the Google ethos, you need to assume good faith, so you spend the time to review and give comments. Then you've already spent the time before you determine if it's slop.\n\nSo this will need to change reviews to be more top-down and pacing spent time in layers.",
-          "author": "flowerthoughts"
+          "text": "> TL,DR: The mathematical community should condemn the anti-scientific behavior of Levent Alpöge and Anthropic. Individual mathematicians should not be complicit in the Labs race to the bottom and stop collaborating with Alpöge. The Lean community should not cooperate and process Lean code that has been maliciously obfuscated.\n\nThe simplest explanation is that Levent Alpöge did the replacement to get past Anthropics' internal compliance.",
+          "author": "eru"
         },
         {
-          "text": "As a founder, I get asked quite often about customers just vibe-coding a replacement to SpiceDB. SpiceDB has always been open source, so really, LLMs don't change much here, but I found this portion of this post really sums it up well:\n\n>On the flip-side, software for security, banking, healthcare, industrial control, and, by extension, the foundational software upon which these are built—operating systems, libraries, compilers, databases—must satisfy much stricter quality criteria. Bugs in this kind of software may pose major safety risks and must be prevented as much as possible.",
-          "author": "jzelinskie"
+          "text": "I don't think 'condemnation' makes sense.\n\nBut the standard for credit is _disclosure_.\n\nWith obfuscated (or zero knoweldge, as some have proposed) results there is no meaningful disclosure.\n\nThese results should under no condition be credited to authors who only posted intentionally obfuscated results, but rather to the first to actually disclose results.\n\nGiven that the economic motivation from the companies perspective for this work and publication is essentially marketing this approach is…",
+          "author": "nullc"
         },
         {
-          "text": "This is refreshing with so much vibe coding everywhere. Props to the Go team for being reasonable in understanding the value of LLMs combined with human understanding.",
-          "author": "jackfreeman"
-        },
-        {
-          "text": "Good rules so far, not sure how they'd verify though. For their thoughts on bugs though, after reading that, I'm not sure why I'd use Go over another language like Rust which has a much stronger type system and memory safety model.",
-          "author": "satvikpendem"
-        },
-        {
-          "text": "> If an author hasn’t taken the time to review and stand behind their own contribution, it is unacceptable and unprofessional to expect a maintainer to spend their scarce time on it.\n\n> [...]\n\n> Consider your reputation at stake.\n\nIndeed.",
-          "author": "dofm"
-        },
-        {
-          "text": "I'd assume that model companies love such rules. It means that engineers will be creating high-quality code that the model company can use to train their future models.",
-          "author": "hintymad"
+          "text": "This article gives a more understandable overview of what is being condemned.\n\n\"14.57 Million Lines of Lean Proofs All Pass Verification, Yet Anthropic Faces Joint Scrutiny from Mathematicians Over \"Code Obfuscation\"\":\n\nhttps://finance.biggo.com/news/4f652a1d-b805-4337-8c9c-ec1d5...",
+          "author": "joe_the_user"
         }
       ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50905666",
-      "signals": [
-        "244 points",
-        "67 comments"
+      "discussion": [
+        {
+          "text": "I don't think 'condemnation' makes sense.\n\nBut the standard for credit is _disclosure_.\n\nWith obfuscated (or zero knoweldge, as some have proposed) results there is no meaningful disclosure.\n\nThese results should under no condition be credited to authors who only posted intentionally obfuscated results, but rather to the first to actually disclose results.\n\nGiven that the economic motivation from the companies perspective for this work and publication is essentially marketing this approach is both necessary and likely sufficient to obtain better conduct.",
+          "author": "nullc"
+        },
+        {
+          "text": "Yeah, I don’t get the hate here. We can’t ignore the fact that there was a contribution made here by Levent.",
+          "author": "inshard"
+        },
+        {
+          "text": "Completely agree with the take on Alpoge and Anthropic, even if I disagree with the ridiculous take to \"avoid AI-generated math\". Alpoge is not acting in good faith. Put some effort in and release some writeups, or simply stop posting lean slop!",
+          "author": "p11p"
+        },
+        {
+          "text": "Somebody could teach Alpöge the basics of written English language: punctuation, capitalization etc.",
+          "author": "HackerThemAll"
+        }
       ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50930674",
+      "signals": [
+        "240 points",
+        "209 comments",
+        "Mentions Claude"
+      ],
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
       "source": "Hacker News",
-      "url": "https://go.dev/blog/llm-era",
-      "for": "ai-news",
+      "for": "claude",
       "topics": [
+        "claude",
         "ai-news"
       ],
-      "short": "Go Contributions in the LLM Era",
+      "short": "Condemn Alpöge and Anthropic's anti-scientific…",
       "minutes": 2
     },
     {
       "type": "news",
-      "title": "LLM Memory Calculator",
-      "byline": "sonabinu",
-      "body": "Estimate LLM weight and KV-cache memory, calculate generation speed in tokens per second, and find the highest-scoring models within your GPU memory budget.",
-      "discussion": [
-        {
-          "text": "Very handy, but also a painful reminder how far consumer hardware is from hosting frontier OSS models. Any bets on how long before opus 5.5 level models are runnable on today's standard rigs?",
-          "author": "fragebogen"
-        },
-        {
-          "text": "This is rather incorrect, probably depending on the model architecture.\n\nI’m running Gemma4:26b with a 256k context in less than 32GB RAM. This is because not all 12 layers use all context. Going from 128K to 256k was only about 2GB, in practice, not whatever factor this tool is using.\n\nThis says 78.92GB with 128K context.",
-          "author": "codazoda"
-        },
-        {
-          "text": "Would be good to see this account for MoE caching which can reduce VRAM requirements without significantly impacting inference speed provided you don't make the cache size too small.",
-          "author": "notnullorvoid"
-        },
-        {
-          "text": "DeepSeek 4.1 Flash-1214, 3 bits per weight, 4bit KV cache, 1m context, 256GB RAM: \"Unavailable\".\n\nIt's referring to a text below but that doesn't really explain the issue either.",
-          "author": "Tepix"
-        },
-        {
-          "text": "Related: Show HN: Pick your dream LLM H/W setup and simulate its throughput[^1]\n\nDisclaimer: I'm the author of the post.\n\n[^1]: https://news.ycombinator.com/item?id=50465568",
-          "author": "namjh"
-        },
-        {
-          "text": "Ngram and moe make this wildly inaccurate.",
-          "author": "wasabinator"
-        }
-      ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50891904",
+      "title": "Accessible interactive SVG maps.",
+      "byline": "Web Standards",
+      "body": "Accessible interactive SVG maps. Pascal Cauhepe shows that since SVG is code, a map can carry roles, links, and names. In a map of links, you can mark countries up as list items with aria-label and aria-current=\"page\", and add patterns so color isn’t the only cue. For a choropleth map, the author turns the legend into the interface: elements with a shared name list the countries in each data class, and :has() highlights them on the map. #a11y #svg\n\nhttps://www. htmhell.dev/adventcalendar/202 6/13/",
       "signals": [
-        "152 points",
-        "30 comments"
+        "26 boosts and favourites"
       ],
-      "source": "Hacker News",
-      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
-      "for": "ai-news",
+      "source": "Mastodon",
+      "url": "https://mastodon.social/@webstandards_dev/117795640583056319",
+      "for": "ui-craft",
       "topics": [
-        "ai-news"
+        "ui-craft",
+        "accessibility"
       ],
-      "short": "LLM Memory Calculator",
+      "short": "Accessible interactive SVG maps.",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Safari 27.3 contains a huge number of new web technologies!",
+      "byline": "Jen Simmons",
+      "body": "Safari 27.3 contains a huge number of new web technologies! Many of which are only in Safari.\n\nRead all about them, what they do & how to use them: https:// webkit.org/blog/18661/webkit-f eatures-for-safari-27-3/\n\n#html #css #webdev #safari #webkit",
+      "signals": [
+        "38 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://front-end.social/@jensimmons/117797698420058622",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "Safari 27.3 contains a huge number of new web…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Safari 27.3 just released with support for a whole load of web goodies.",
+      "byline": "Vale",
+      "body": "Safari 27.3 just released with support for a whole load of web goodies. One of those new goodies is @function. If you want the full rundown, check out my entry for the at-rule in the @css-tricks.com almanac: css-tricks.com/almanac/rule...",
+      "signals": [
+        "24 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/vale.rocks/post/3n4scuss5322m",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "Safari 27.3 just released with support for a…",
       "minutes": 1
     },
     {
       "type": "steal",
-      "title": "sqlite-utils 4.4",
-      "body": "Python CLI utility and library for manipulating SQLite databases\n\nRelease: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils , annotated-release-notes",
+      "title": "Remixable Scrollytelling With Animation Timelines",
+      "body": "A choose-your-own story that&#039;s as personal, or technical, as you want.\n\nA choose-your-own story that's as personal, or technical, as you want. Remixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+      "signals": [
+        "New from CSS-Tricks"
+      ],
+      "source": "CSS-Tricks",
+      "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+      "for": "frontend",
+      "topics": [
+        "frontend",
+        "motion"
+      ],
+      "short": "Remixable Scrollytelling With Animation…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "🆕 blog!",
+      "byline": "Terence Eden",
+      "body": "🆕 blog! “Variable Tab Widths in Pure CSS”\n\nAll real programmers use tabs to indent their code. Holding down the spacebar until things look right is a mug's game. The joy of tabs is that you can set their width to match your mood, screen size, or style-guide.\n\nCSS has a tab-size property - you'll never guess what it does!\n\nThis block of pseudo-code has a manually set tab-size of…\n\n👀 Read more: https:// shkspr.mobi/blog/2026/12/varia ble-tab-widths-in-pure-css/ ⸻ #CSS #HTML #WebDev",
+      "signals": [
+        "24 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.social/@Edent/117796008313882950",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "🆕 blog!",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "in a world where figma, resolve, blender, reaper/luna/logic etc exist this news is like…",
+      "byline": "⧉",
+      "body": "in a world where figma, resolve, blender, reaper/luna/logic etc exist this news is like learning your most toxic ex finally went to therapy. I’m happy for them but we’ve all moved on with our lives",
+      "signals": [
+        "84 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/smilingnodding.bsky.social/post/3n4sw2lhf4c2o",
+      "for": "motion",
+      "topics": [
+        "motion",
+        "ai-design"
+      ],
+      "short": "in a world where figma, resolve, blender…",
+      "minutes": 1
+    },
+    {
+      "type": "debate",
+      "title": "Why is there such glee for AI subsuming humanity?",
+      "body": "I ask this here, because I see it here so often. HN seems to be biased in favor of AI, possibly through bots, or possibly authentically. I don't have enough information to differentiate. For some topics, it's obviously bots - see Waymo.\n\nI also feel glee- at the prospect of all of the tech companies that have used their monopolistic techniques to force us into a state of shared vendor lock in - maybe we can finally break their grip - I just want to control my own devices.\n\nBut I feel no glee at AI companies training on stolen art to replace the animators, the artists, the musicians.. I feel no glee at mathematics becoming a product of money, rather than thought.\n\nBut the internet definitely does. It feels like people don't value an original contribution, or the work required to arrive at an original contribution.\n\nAll I feel is sadness, and maybe betrayal.\n\nWhat is so great about an AI being able to do an animation in the style of some famous animator? If you feel glee for this- why?",
+      "views": [
+        {
+          "text": "I want to add one addendum. I think, if the AIs were trained on non-copyright material- from 100 years ago - I'd have no problem.\n\nIt's not that they create copies - it's that they create copies of living work.",
+          "author": "bubblegumcrisis"
+        },
+        {
+          "text": "I see the same and remain confused. It already reduced my job to nothing and my coworkers and I are bracing for major layoffs early next year as AI mania consumes my company. So far, I don't see any improvements yet either, our company has actually become slower in the last few months after having moved our ERP and putting AI in everywhere. We're also seeing the AI budget explode while looking to lay most people off.",
+          "author": "sqeak"
+        },
+        {
+          "text": "Software is full of neurodivergent (ND) people. The ND experience is noticing deep underlying patterns and inefficiencies that neurotypical (NT) seemingly refuse to entertain or address because doing so undermines some braindead social norm. Then we get AI and company executives desperately AI-maxxing their orgs because they know market forces from AI-first competitors will eat their lunch for not being shackled to a completely outdated way of working.",
+          "author": "infamouscow"
+        }
+      ],
+      "discussion": [
+        {
+          "text": "I suppose if you are downtrodden and un-accomplished, and/or otherwise filled with ressentiment and/or destructive envy, then AI being a Great Equalizer could be a source of comfort (provided you neglect to consider that, insofar as it equalizes, it could also concentrate power so profoundly as to undermine any social gains that come from that equalization).",
+          "author": "D-Machine"
+        },
+        {
+          "text": "I think it’s possible to be both pro AI and pro human. I’ve personally been exploring how to have both human flourishing along with being pro AI when it comes to engineering here: https://codinginparadise.org/humanistic-ai",
+          "author": "bradneuberg"
+        },
+        {
+          "text": "It's paradoxically good marketing for Anthropic and OpenAI, especially their present situation.",
+          "author": "jrm4"
+        },
+        {
+          "text": "A lot of my LinkedIn feed is mediocre hustlers celebrating the fact that experts don't matter anymore.",
+          "author": "zombocomvibes"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50922488",
+      "signals": [
+        "146 points",
+        "243 comments"
+      ],
+      "url": "https://news.ycombinator.com/item?id=50922488",
+      "source": "Hacker News",
+      "for": "motion",
+      "topics": [
+        "motion"
+      ],
+      "short": "Why is there such glee for AI subsuming…",
+      "minutes": 3
+    },
+    {
+      "type": "news",
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "byline": "Ericuka",
+      "body": "Fly inside procedural clouds in WebGL 2. Sculpt the wind, move the sun and see how volume rendering works.",
+      "discussion": [
+        {
+          "text": "Might be the best cloud rendering I’ve ever seen, and it’s a web app!",
+          "author": "gitgud"
+        },
+        {
+          "text": "WebGL lacks compute shaders so it's not easy to make these whereas to make volumetric cloud in webgpu is slightly easier.",
+          "author": "m00dy"
+        },
+        {
+          "text": "Very impressive! The lighting/scattering and inspect controls too, very cool!",
+          "author": "cobychapple"
+        },
+        {
+          "text": "As someone who's made a toy cloud renderer, this is very impressive, well done. Are the clouds fully dynamic, and you've chosen some of the nicer ones to keep it easy? Are they using the classic Perlin-Worley noise setup? I would love to see a breakdown of your work.",
+          "author": "nickludlam"
+        },
+        {
+          "text": "Truly beautiful. Combined with a landscape generator, this would make a fantastic art installation.",
+          "author": "72deluxe"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50917360",
+      "signals": [
+        "461 points",
+        "87 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://cloud-lab-lovis.vercel.app",
+      "for": "motion",
+      "topics": [
+        "motion"
+      ],
+      "short": "Volumetric clouds in WebGL 2, rendered in real…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "WIP Learning to make little dudes in Blender.",
+      "byline": "Victoria Maderna",
+      "body": "WIP Learning to make little dudes in Blender.\n\n#blender #tadpole #fantasy #gamedev",
+      "signals": [
+        "46 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.art/@vmaderna/117792014677061121",
+      "for": "motion",
+      "topics": [
+        "motion"
+      ],
+      "short": "WIP Learning to make little dudes in Blender.",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "ONE WORD.",
+      "byline": "YutaONE | TypeDesigner",
+      "body": "ONE WORD. 18 FONTS. / 004 · DEATH You just lost your last life. Which DEATH would make you hit “continue” out of spite? Reply with a number (01–18). #YutaONEfont #typography",
+      "signals": [
+        "28 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/yutaone.bsky.social/post/3n4rxo6lv2c2o",
+      "for": "typography",
+      "topics": [
+        "typography"
+      ],
+      "short": "ONE WORD.",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "I made a knitted tapestry inspired by embroidery samplers, a kind of object that was…",
+      "byline": "Amélie Dumont",
+      "body": "I made a knitted tapestry inspired by embroidery samplers, a kind of object that was part of girls education in Europe for centuries. They had to make samplers in cross stitch, to learn how to mark their future family garments. Samplers could also be part of girls religious education, with moral or religious quotes embroidered. The purpose of these objects was to be displayed and show the girl's mastering of embroidery and/or devotion.\n\n#knitting #tapestry #typography",
+      "signals": [
+        "120 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.social/@ameliedumont/117796653929959896",
+      "for": "typography",
+      "topics": [
+        "typography",
+        "ai-design"
+      ],
+      "short": "I made a knitted tapestry inspired by…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "New work!",
+      "byline": "SanderFocus",
+      "body": "New work! ❤️ Logo for my old group Genesis Project. A tribute to their 'Europe's #1' intro. #logo #pixelart #typography",
+      "signals": [
+        "21 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/sanderfocus.bsky.social/post/3n4qhg77hz222",
+      "for": "typography",
+      "topics": [
+        "typography"
+      ],
+      "short": "New work!",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Glancing through the page images of this 17th C.",
+      "byline": "barefootliam",
+      "body": "Glancing through the page images of this 17th C. text, i found something not handled in the conversion to HTML and CSS i wrote, and got it working using mathml for the multiline braces:\n\nhttps:// words.fromoldbooks.org/Wood-At henaeOxonienses/swadlin-thomas.html\n\nTricky part: getting the `mtext` elements in the right font without losing the stretchiness of the braces, and getting the braces working in Chrome!\n\nStill working on mobile version of these pages, but getting there.\n\n#CSS #HTML #TEI #XSLT #fobo #XSLT3",
+      "signals": [
+        "18 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://floss.social/@barefootliam/117793801721311486",
+      "for": "typography",
+      "topics": [
+        "typography",
+        "frontend"
+      ],
+      "short": "Glancing through the page images of this 17th C.",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "libgen getting harder to access and neither them or archive.",
+      "byline": "כעלעמר קאַץ🐈‍⬛️",
+      "body": "libgen getting harder to access and neither them or archive. org having the widest selection, anna's archive was a regular go-to. with it down, accessibility to quality literature and textbooks, especially for the poor, is made that much more difficult.",
+      "signals": [
+        "112 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/orphanim.bsky.social/post/3n4ss35ovbk2g",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "libgen getting harder to access and neither…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "I'm sorry, but I'm not going to be civil with this – this is the most disgusting review…",
+      "byline": "Grant Stoner",
+      "body": "I'm sorry, but I'm not going to be civil with this – this is the most disgusting review I've ever read on this website. This is just nothing more than establishing a hierarchy of disability on the largest accessibility site in the industry. Absolutely vile. bsky.app/profile/cani...",
+      "signals": [
+        "53 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/supercrip1994.bsky.social/post/3n4sqy7u3b22t",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "I'm sorry, but I'm not going to be civil with…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Persons with disabilities are entitled to leisure without having to demonstrate that it…",
+      "byline": "Puneet Singh Singhal",
+      "body": "Persons with disabilities are entitled to leisure without having to demonstrate that it contributes to rehabilitation, personal development or economic productivity. Enjoyment is reason enough.\n\n#Disability #Inclusion #Accessibility #DisabilityRights",
+      "signals": [
+        "81 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.social/@puneetsiinghal01/117797728961750292",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "Persons with disabilities are entitled to…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Stickmaschinen gesucht!",
+      "byline": "c3tactile",
+      "body": "Stickmaschinen gesucht! Für unsere taktilen Übersichtskarten am 40c3 brauchen wir deine Unterstützung! Du hast Zugriff auf eine Stickmaschine im Hackspace, Makerspace oder Daheim und noch etwas Zeit bis zum 40c3? Melde dich hier oder per Mail an c3tactile@c3w.at! Wir müssen viele neue Gebäudepläne der Messe Hamburg sticken, damit auch der 40c3 mehr accessible wird! #40c3 #accessibility",
+      "signals": [
+        "34 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://chaos.social/@c3tactile/117797943699958749",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "Stickmaschinen gesucht!",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Faster Program Loading on Linux",
+      "byline": "typesanitizer",
+      "body": "Abstract: Loading a program on Linux is slow if the program depends on many or large shared libraries. Some programs take 100 milliseconds or more to reach main even when all the files are in the page cache. The main reason for this slowness is that the loader does too much work at startup. It builds the complete memory image of the process, serially, before the program runs, although the process often uses only a fraction of that image.\n\nWe speed up loading by changing how the linker, the loader and the kernel share the work. First, the linker records which library defines each imported symbol, so that the loader does not have to search for it. Second, the linker stores relocations in a form that the kernel can apply, and the kernel applies them when a page is first accessed. Third, the loader does what remains, mapping files and resolving symbols, with multiple threads. For the first two, we extended ELF in a compatible way, so files produced by our linker still load on an unmodified Linux system, but without the speedup. Unlike prelinking, our design is compatible with ASLR.\n\nWith our prototype, twelve programs, including FFmpeg, Clang and LibreOffice, load 2.7x to 11x faster. For example, FFmpeg reaches main in 20 ms instead of 104 ms. When these programs return from main immediately, they also exit with 26 to 76% less private dirty memory, because relocations are applied only to the pages that the program touches.",
+      "discussion": [
+        {
+          "text": "Related? https://fzakaria.com/2026/12/03/stop-linking-by-symbol",
+          "author": "tad"
+        }
+      ],
+      "discussionUrl": "https://lobste.rs/s/csoobw",
+      "signals": [
+        "12 votes",
+        "2 comments"
+      ],
+      "source": "Lobsters",
+      "url": "https://arxiv.org/abs/2612.23814",
+      "for": "product",
+      "topics": [
+        "product",
+        "ai-design"
+      ],
+      "short": "Faster Program Loading on Linux",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "WikiTV – Watch any Wikipedia article as a live-generated TV show",
+      "byline": "albtaiuti",
+      "body": "Hi HN, I'm Alberto, one of the cofounders of Reactor. I made WikiTV with Tom Krcha, founder of pen.dev.\n\nBoth Tom and I have been spending quite a bit of time thinking about world models and real-time video, and what you can actually build once you can generate video as fast as you can watch it.\n\nWe thought it'd be fun to try this simple idea: what if every Wikipedia article had a Watch button?\n\nSo we built WikiTV as an experiment using Reactor. You open a Wikipedia article, click Watch, and it writes an episode based on the article and generates the video live as you're watching it.\n\nOne of the things I particularly like about Wikipedia is that you can start reading about something and half an hour later find yourself reading about an incredibly obscure subject that you had no idea existed. I think there's something quite interesting about being able to do the same with video, especially for subjects that nobody would ever bother making a TV show about.\n\nIt's still very much an experiment. I'm particularly curious to see what articles people end up watching, and whether there's anything you'd actually come back to watch once the novelty wears off.\n\nWe'd love to hear what you think",
+      "discussion": [
+        {
+          "text": "I did one for my home town. It was entertaining but very much like a trip on LSD.",
+          "author": "martyvis"
+        },
+        {
+          "text": "I watched a few different videos. This concept is so good, I really enjoyed. Do you have a video with every wikipedia page? Sometimes the narration didn't sound correct but with how quick the videos are made and how long that would take to tweak, it's understandable. I would love to know the process behind all this, what goes into it? A really great idea tho, watching a mini TV series about topics i'm interested in was really fun - especially for a visual learner!",
+          "author": "OliviaRotherham"
+        },
+        {
+          "text": "Scalability seems limited. Consider caching instead of live.",
+          "author": "josh-wrale"
+        },
+        {
+          "text": "Could you not save/cache the generated videos, so that we can watch one that was previously generated? Right now I can't watch any, because all GPUs are \"busy\".",
+          "author": "addandsubtract"
+        },
+        {
+          "text": "Are you trying to win a prize for being as wasteful as possible without creating any society-scale value?\n\nIt's a pure wank... The only purpose is to jack yourself off.",
+          "author": "conartist6"
+        },
+        {
+          "text": "this is a really cool idea! but I've been unable to watch one so far.\n\nscalability does seem limited, but caching videos might take away the novelty factor of \"filmed live every time\" from the homepage.\n\nmaybe add caching as a stop-gap until you guys can scale? Excited to come back later and try again! cheers",
+          "author": "leojuriolli7"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50916764",
+      "signals": [
+        "Show HN",
+        "17 points",
+        "17 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://television.wiki/",
+      "for": "product",
+      "topics": [
+        "product"
+      ],
+      "short": "WikiTV – Watch any Wikipedia article as a…",
+      "minutes": 2
+    },
+    {
+      "type": "news",
+      "title": "Microsoft rewrote Xbox app in Rust, 60% faster startup and 70% less memory",
+      "byline": "AbuAssar",
+      "body": "The XBOX PC app, rewritten in Rust and available for XBOX Insiders to try today. Up to 60% faster to load and up to 70% less memory.",
+      "discussion": [
+        {
+          "text": "I feel like Microsoft of all companies should have done this years ago given their resources.\n\nYou make your apps using electron and bloat our PCs for years and then you want a pat on the back for doing the status quo?",
+          "author": "polishdude20"
+        },
+        {
+          "text": "I think microsoft should rewrite MsTeams as well. It is one of the most shitty microsoft app out there.",
+          "author": "raooll"
+        },
+        {
+          "text": "The December Rust rewrite is 60% faster *than the November rewrite*.",
+          "author": "Whitespace"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50912947",
+      "signals": [
+        "23 points",
+        "5 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://labs.xbox.com/xbox-pc-app/",
+      "for": "product",
+      "topics": [
+        "product"
+      ],
+      "short": "Microsoft rewrote Xbox app in Rust, 60% faster…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Gemini Titanium",
+      "byline": "acossta",
+      "body": "Google introduces Gemini Titanium, a frontier cybersecurity model for vulnerability discovery, patching, and red teaming. See what's new.",
+      "discussion": [
+        {
+          "text": "The first thing which popped up in my mind was Guettas' and Sia' song:\n\nI'm bulletproof, nothing to lose Fire away, fire away\n\nRicochet, you take your aim Fire away, fire away\n\nYou shoot me down, but I won't fall I am titanium\n\nYou know the rest...",
+          "author": "paaloeye"
+        },
+        {
+          "text": "Since 63.5% on ExploitBench PLUS starts from known Chrome bugs, I'm more curious how many candidate reports got triaged to find those 100+ zero-days.",
+          "author": "ben_walters"
+        },
+        {
+          "text": "> We are actively working on gradually and safely enabling trusted defenders to secure their systems with Gemini Titanium.\n\nI want to get excited about Google models but i just can’t. I assume every model they announce is unobtainium for some lengthy period and managing googles admin processes is a specific circle of hell.",
+          "author": "liquidise"
+        },
+        {
+          "text": "Cool, not so interesting tho since noone can have access to it.",
+          "author": "romanovcode"
+        },
+        {
+          "text": "> our cyber defense program for trusted partners.\n\nHmmm, who might that be? Let's see a list along with the list of human rights they've violated. This why open models are critical, we need self-defense against the most powerful organizations in the world using AI against the rest of us.",
+          "author": "unitedfirmware"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50921547",
+      "signals": [
+        "692 points",
+        "314 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "for": "ai-news",
+      "topics": [
+        "ai-news"
+      ],
+      "short": "Gemini Titanium",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "company-brain-starter-kit: Give this repo to your AI agent. It interviews you and helps you design and build a company brain in Notion, Obsidian or plain files",
+      "byline": "kvsdileep",
+      "body": "A kit for building a company brain: one shared place that people and AI agents read from and write to, so every agent gives the same, sourced answer.\n\nYou don't read this kit end to end. You give it to your agent. The agent interviews you, recommends a setup, and builds the brain with you, one approved step at a time.\n\n| Layer | In a restaurant | In a company brain | |---|---|---| | Knowledge | The pantry and the logbook. What's in stock. Table 4 is allergic to nuts. | Clients, projects, versions, decisions, facts, meetings. Each with a source and a date. | | Expertise | The recipes. | Playbooks and skills: how you do repeat work. | | Norms | The house rules. Never serve chicken left out for two hours. | Rules that must never be broken: what never gets written down, what agents may never do. | | Harness | The order rail, the shift handover, the whiteboard everyone reads first.",
+      "signals": [
+        "31 stars this week"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/kvsdileep/company-brain-starter-kit",
+      "for": "ai-news",
+      "topics": [
+        "ai-news"
+      ],
+      "short": "company-brain-starter-kit: Give this repo to…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "byline": "alfanick",
+      "body": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. - saadkamal/opensky",
+      "discussion": [
+        {
+          "text": "The demos are using GPT 6.3 Astra on fast mode. Any demo using an open weight model, that is faster than normal computer use?",
+          "author": "ilaksh"
+        },
+        {
+          "text": "The most interesting part of this to me is the fact it's got 356 commits in like two days that aren't just super small nonsense commits. This is a notable amount of code, from multiple people. I'm not going to read enough of this code to know if it's of good quality, but it's pretty wild we're at the point you can make _something_ at this level this quick with multiple contributors.\n\nI'm very curious how projects like this look, say, six months from now. So far, most things get ramped up for two weeks and then interest is lost and it's just a pile of code on GitHub.",
+          "author": "jjice"
+        },
+        {
+          "text": "The demo is sped up. The docs said it took it 73 seconds but the video is 33. AI voice dubbed in later.",
+          "author": "hidelooktropic"
+        },
+        {
+          "text": "come on guys, there's already Hex that has some part figured out (local transcription with local models). We could just tweak that. I am really of AI slop everywhere, let's focus on few really good software, well written, well tested ...",
+          "author": "ex1fm3ta"
+        },
+        {
+          "text": "Is there a future for the ol' \"Robotic Process Automation (RPA)\" market, which was always Desktop Automation with some back-end spaghetti code tying things together?\n\nBack before people really had hands-on experience with AI, people (more accurately underinformed investors) thought RPA was AI magic when it was just duct-taped screen recording / scripted desktop automation and some back-end traditional process automation tools. All jury-rigged requiring 10x in services for the RPA license costs. And much of it hanging by a thread in terms of reliability. Vibe code breaks easily?",
+          "author": "rexreed"
+        },
+        {
+          "text": "Does this have any chance of competing against a model that directly consumes streams of audio and video?\n\nThey measure \"latency\" in the millisecond range, but that's for transcription, the steps are still sequential. The demos are sped up which doesn't look great.",
+          "author": "ricardobeat"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50920909",
+      "signals": [
+        "498 points",
+        "121 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://github.com/saadkamal/opensky",
+      "for": "ai-news",
+      "topics": [
+        "ai-news"
+      ],
+      "short": "Opensky – Open-source alternative to OpenAI…",
+      "minutes": 2
+    },
+    {
+      "type": "news",
+      "title": "Anthropic’s wet lab is using feedback from its researchers to make Claude better at bio…",
+      "byline": "mr. TIM",
+      "body": "Anthropic’s wet lab is using feedback from its researchers to make Claude better at bio research www.anthropic.com/research/inv...",
+      "signals": [
+        "29 likes",
+        "Mentions Claude"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/timkellogg.me/post/3n4qnsayf6c2v",
+      "for": "ai-news",
+      "topics": [
+        "ai-news",
+        "claude"
+      ],
+      "short": "Anthropic’s wet lab is using feedback from its…",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "datasette 1.0a49",
+      "body": "An open source multi-tool for exploring and publishing data\n\nRelease: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission checks. Datasette tracks the 200 most recent permission checks that were performed, so users with the permissions-debug permission can debug permissions policies.",
       "signals": [
         "New from Simon Willison"
       ],
       "source": "Simon Willison",
-      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-      "for": "ai-news",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "for": "dev-tools",
       "topics": [
-        "ai-news",
         "dev-tools"
       ],
-      "short": "sqlite-utils 4.4",
+      "short": "datasette 1.0a49",
       "minutes": 1
     },
     {
@@ -745,13 +1016,55 @@
         "New from Latent Space"
       ],
       "source": "Latent Space",
-      "url": "https://latent.space/p/how_harbor_became_the_standard_for_ai_agent_evals_alex_shaw_manifest/",
-      "for": "ai-news",
+      "url": "https://latent.space/p/harbor/",
+      "for": "dev-tools",
       "topics": [
-        "ai-news",
-        "dev-tools"
+        "dev-tools",
+        "ai-news"
       ],
       "short": "How Harbor Became the Standard for AI Agent…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "🌈 Color Shuffle Can you count how many shuffles it takes to get the colors back to…",
+      "byline": "Amit Sheen",
+      "body": "🌈 Color Shuffle Can you count how many shuffles it takes to get the colors back to their original state? 😵 #CSS only, with sibling-x(), rem(), sign(), and other cool css stuff. LIve demo on @codepen.io: codepen.io/editor/amit_...",
+      "signals": [
+        "20 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/amitsheen.bsky.social/post/3n4qvy2ipic22",
+      "for": "dev-tools",
+      "topics": [
+        "dev-tools",
+        "frontend"
+      ],
+      "short": "🌈 Color Shuffle Can you count how many…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Termina: a lightweight Warp-style terminal",
+      "byline": "avi_e",
+      "discussion": [
+        {
+          "text": "Pretty neat concept, I did play around with it for a little bit. But for now it can't be a daily driver for me as at least the appimage version is a bit wonky and sluggish at times. Specifically the settings icon seems to not render and the dropdown for font selection takes seconds to open up and populate. After that the entire thing slowed down to a crawl.\n\nThe documentation also smells somewhat of Claudian phrasing which, to makes it jarring to read and honestly makes me wonder how much attention to detail is given to the entire thing.",
+          "author": "creesch"
+        }
+      ],
+      "discussionUrl": "https://lobste.rs/s/nn74rz",
+      "signals": [
+        "10 votes",
+        "1 comments"
+      ],
+      "source": "Lobsters",
+      "url": "https://lyra-website.avrame.workers.dev/blog/termina/",
+      "for": "dev-tools",
+      "topics": [
+        "dev-tools"
+      ],
+      "short": "Termina: a lightweight Warp-style terminal",
       "minutes": 1
     }
   ]
