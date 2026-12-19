@@ -1,9 +1,9 @@
 {
-  "edition": 30,
-  "date": "2026-12-18",
-  "dateLabel": "Friday 18 Dec",
-  "minutes": 14,
-  "generatedAt": "2026-12-18T07:17:58.132Z",
+  "edition": 31,
+  "date": "2026-12-19",
+  "dateLabel": "Saturday 19 Dec",
+  "minutes": 10,
+  "generatedAt": "2026-12-19T07:01:14.182Z",
   "topicList": [
     {
       "id": "ai-design",
@@ -56,927 +56,942 @@
   ],
   "stories": [
     {
-      "type": "claude",
-      "title": "Whiteboard (YC W26) – code review for the 10k-line PR",
-      "byline": "sidharthkmenon",
-      "body": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1].\n\nEach Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it's quite a visual tool, our website has a bunch of examples you can peruse: https://whiteboard.build .\n\nWe built Whiteboard for ourselves. Despite using AI coding and code review tools, like CodeRabbit or Greptile, we still found it difficult to pass Mitchell Hashimoto's \"whiteboard test\": could you sit down, whiteboard out your system, and defend its design decisions [2]?\n\nTo solve this problem, we previously built an open-source desktop app [3] to help developers understand their AI-generated code. We discovered that a lot of folks were using it to understand their coworker's changes instead, including changes from less technical teammates like FDEs and PMs. So we rebuilt Whiteboard as a multiplayer tool in the cloud.\n\nInstead of a vanilla 'git push', your agent uses the whiteboard CLI or MCP to push up agent traces and verification evidence alongside code. Then, you can watch your agent use our APIs to sketch out an interactive walkthrough to describe its work, or you can use our hosted agent to build the walkthrough for you. There are a few rules that govern this process:\n\n1. When agents create diagrams and animations in Whiteboard, they must link it to the code underneath\n\n2. when making claims about requirements or design decisions, agents need to link sources of evidence, like the specific instructions you gave them in a session\n\nDevelopers at companies like Brilliant and Fieldguide are using Whiteboard where traditional code review processes don't scale (in our experience). Here are some examples:\n\n1. connecting user impact to code : you can scrub through a video of a user interacting with your app and follow the corresponding codepaths through your codebase, from frontend to backend [4]\n\n2. process contributions from non-technical teammates : as PMs, FDEs, and sales start shipping code, engineers use Whiteboard to understand what changed and why.\n\n3. stay on top of changes to your codebase as it evolves quickly : some folks use Whiteboards as living documentation. Others periodically generate a Whiteboard “digest” covering everything that's changed in their codebase since they last looked\n\nTry it out! It's a work in progress, so any feedback is appreciated. You can sign in to Whiteboard with Github and it supports all of the usual flows you're used to (commenting, approving, etc.). It supports auth via Github app or via individual token, so you can still use Whiteboard even if your team doesn't yet.\n\nTo get it working on your own repo, start at our website ( https://whiteboard.build ) or quickstart ( https://docs.whiteboard.build/quick-start ).",
-      "made": [
-        "MCP"
-      ],
-      "discussion": [
-        {
-          "text": "Cool, just sent our slack bot to add this UX to our internal code review app!",
-          "author": "tontinton"
-        },
-        {
-          "text": "Looks cool but severely at risk to get bitter-lessoned?",
-          "author": "tmnvdb"
-        },
-        {
-          "text": "This is interesting and useful. I do this all the time to understand my own AI-generated PRs. One challenge is getting the agent to describe the work at the right level of abstraction. For complex changes, an agent might put every detail in the visual walkthrough, while the reader wants to see the big picture first to grasp what’s going on, then dig into the details.",
-          "author": "rzk"
-        },
-        {
-          "text": "This looks really promising. I clicked into the site prior to reading the post, and my first question was, \"How can I trust the AI hasn't hallucinated the design?,\" which mostly addressed by the first #1 and #2, but I am curious if there's still any additional judgement that takes place to mitigate hallucinations; is there something that validates the citations actually match up with what's generated like a decision model or another LLM acting as a judge?",
-          "author": "ericpruitt"
-        },
-        {
-          "text": "What languages/frameworks does it support?",
-          "author": "choxi"
-        },
-        {
-          "text": "Do you have any paying customers? It's a bit concerning at $20 a month, not for us but potentially for you as a corp that's already been diluted. I'd hope you guys at least proved the idea beyond stars and actual paying customers as that's what will keep your project and company alive. Going into 2027 I feel like this is very niche. Me with 20 years experience programming and using nowadays I have zero need, yes I read more, but I always ask questions, being curious is what makes good engineers and programmers.",
-          "author": "alexpadula"
-        }
-      ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50941287",
+      "type": "build",
+      "title": "leaderai-design-toolkit: LeaderAI 设计工具包｜建筑、室内、景观与产品设计 AI Skills，从三维模型到写实效果图与电影感动画。仅限非商业学习与研究，商用须付费授权。",
+      "byline": "AzenYes",
+      "body": "申请商业授权，请添加微信 16722632881。添加好友时请务必备注「申请商业授权」，否则好友申请无法通过。 LeaderAI 立得 AI｜一站式 AI 工具聚合平台 从探索设计风格到预演运镜，图像生成、视频生成和大语言模型（LLM）都能在这里使用。部分模型通过优惠渠道低至官方原价的 1 折。查看模型与优惠 → [](https://www.leaderai.top/) Lead-电影级可视化\n\n| 你手上的材料 | 可以让 Agent 做什么 | | --- | --- | | 模型或视口截图 | 展示候选机位，找出适合当前设计的视觉参考，说明构图和用光的差异 | | 三维模型和贴图 | 保留原设计，试渲并检查材质与光影，逐步完成单张效果图、组图或漫游动画 | | 已有渲染图 | 找出画面显假的具体原因，按影响大小给出修改建议 |\n\n制作成片需要可用的建模、渲染或视频工具。只有截图时可以先分析构图和风格。独立质量审核需要 Agent 支持调用子 Agent。 安装",
       "signals": [
-        "Show HN",
-        "48 points",
-        "19 comments",
+        "53 stars this week"
+      ],
+      "dek": "LeaderAI 设计工具包｜建筑、室内、景观与产品设计 AI Skills，从三维模型到写实效果图与电影感动画。仅限非商业学习与研究，商用须付费授权。",
+      "source": "GitHub",
+      "url": "https://github.com/AzenYes/leaderai-design-toolkit",
+      "topics": [
+        "ai-design",
+        "ai-news"
+      ],
+      "short": "leaderai-design-toolkit: LeaderAI…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "But this is at least a poignant moment.",
+      "byline": "🗽LOLGOP🗽",
+      "body": "But this is at least a poignant moment. You have to see now that the system we built after 1945 to prevent more Hitlers was the only way to go. Abandoning ourselves to savagery out of pride in skin or blood is a curse to our kids, shortsighted by design. See JD Vance. Aspiring to good is good.",
+      "signals": [
+        "44 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/lolgop.bsky.social/post/3n4xqqaisx2ba",
+      "topics": [
+        "ai-design"
+      ],
+      "short": "But this is at least a poignant moment.",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "Gex_Echo: 面向复杂业务系统的 AI 产品设计与决策框架 · An AI-powered product design and decision framework for complex business systems",
+      "byline": "Hui4691",
+      "body": "English · 四关流程 · 五项核心能力 · 本人决定 · 系统设计 · 快速开始 让 AI 在理解业务、设计方案、验证交互、交付规格的过程中，持续继承已确认的产品决策，并从真实错误中改进。\n\n复杂业务系统里，一条规则往往要讲很多遍。产品经理确认谁有权操作、历史数据怎么处理，设计师把规则变成用户看得见的交互，研发和测试再把它落实为程序行为和验收条件。任何一次交接漏掉例外，最终实现就可能偏离最初的决定。\n\nGex Echo 把这些交接放在同一条需求里。工作 Agent 设计方案，独立验收 Agent 寻找能推翻方案的反例，产品负责人决定取舍。 主服务记录每次确认的版本，让后续工作有据可查。图中的虚线通向下一条需求，能沿用什么、需要改进什么，由两套不同的机制管理。",
+      "made": [
+        "Rust"
+      ],
+      "signals": [
+        "55 stars this week"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/Hui4691/Gex_Echo",
+      "topics": [
+        "ai-design"
+      ],
+      "short": "Gex_Echo: 面向复杂业务系统的 AI 产品设计与决策框架 · An…",
+      "minutes": 1
+    },
+    {
+      "type": "claude",
+      "title": "awesome-tested-design-skills: Awesome Tested Design Skills for Claude Code, Cursor & Codex, 807+ open-source UI, frontend, motion, 3D & video AI design Skills tested side-by-side (with vs. without on the same brief), updated daily with live video previews & publicly excluded duds",
+      "byline": "komako-workshop",
+      "body": "Every open-source design Skill below was run on the same brief with vs. without the Skill — preview real outputs & side-by-side videos before installing. Updated automatically every day.\n\n[](https://awesome.re) [](https://stringers.io/en/skills/) [](https://stringers.io/en/skills/) [](#publicly-excluded) [](https://github.com/komako-workshop/awesome-tested-design-skills/actions/workflows/ci.yml) [](LICENSE)\n\nReal captures from the test library. Same brief, same model — the only difference is the Skill.",
+      "made": [
+        "Claude Code"
+      ],
+      "signals": [
+        "27 stars this week",
         "Mentions Claude"
       ],
-      "dek": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive…",
-      "source": "Hacker News",
-      "url": "https://whiteboard.build/",
+      "source": "GitHub",
+      "url": "https://github.com/komako-workshop/awesome-tested-design-skills",
       "topics": [
         "ai-design",
         "claude",
         "frontend",
-        "motion",
-        "product",
-        "ai-news",
-        "dev-tools"
+        "motion"
       ],
-      "short": "Whiteboard (YC W26) – code review for the…",
-      "minutes": 4
-    },
-    {
-      "type": "claude",
-      "title": "pStash: Open-source, local-first plasmid design, molecular cloning & AI-native bioinformatics workbench (SnapGene/Benchling alternative with 50-tool MCP)",
-      "byline": "jameshyojaelee",
-      "body": "Open-source, local-first plasmid design &amp; molecular cloning workbench.\n\nGuided installer: Download Page (auto-detects OS) · Direct installers: macOS (.dmg) · Windows (.exe) · Linux (.deb) · AppImage [!NOTE] macOS First-Launch Note: Open-source desktop builds are currently unsigned. After dragging pStash.app to /Applications, if macOS Gatekeeper says *\"pStash is damaged and can't be opened\"*, remove the quarantine attribute once in Terminal:\n\nLinux Installers (.AppImage / .deb): Download the x64 .AppImage (chmod +x pStash_*.AppImage && ./pStash_*.AppImage) or .deb (sudo apt install ./pStash_*.deb) from GitHub Releases.",
-      "made": [
-        "MCP",
-        "TypeScript"
-      ],
-      "signals": [
-        "42 stars this week",
-        "Mentions Claude"
-      ],
-      "source": "GitHub",
-      "url": "https://github.com/jameshyojaelee/pStash",
-      "topics": [
-        "ai-design",
-        "claude",
-        "dev-tools"
-      ],
-      "short": "pStash: Open-source, local-first plasmid…",
-      "minutes": 1
-    },
-    {
-      "type": "claude",
-      "title": "We built an ML engineer agent that topped OpenAI's MLE-bench",
-      "byline": "ecballer17",
-      "body": "Hi HN,\n\nI'm Eshan, founder & CEO of Impulse AI. We've built an ML agent that does the entire ML lifecycle autonomously. It preps the data, trains multiple models and evaluates them, deploys the best model as an API endpoint, and retrains when data drifts. You can use Impulse by connecting to Claude, Codex, or any agent that can use MCP.\n\nCoding agents are great at writing the training code part. But we found that if you don't have ML experience it's not easy to figure out which models to try, train and evaluate them, make sure the data is cleaned and prepped properly, ensure there's no data leakage, and validation is happening correctly among other things.\n\nWe tested it on MLE-bench, a benchmark by OpenAI with 75 different ML tasks. On High, the 15 hardest tasks, we medaled on 10 of 15 (66.7%), vs 46.7% for the best agent on the leaderboard. On Lite we medaled on 19 of 22 (86.4%), vs 80.3%. For comparison, Claude Code alone got 14 of 22 and Codex 13 of 22 on Lite in our tests on a fresh run.\n\nPlease try it and offer feedback! You can get started for free without having to put a credit card.\n\nGithub link if you want to reproduce: https://github.com/impulse-ai/mlebench-medals\n\nMLE-bench interactive demo: https://mlebench.impulselabs.ai/#open/1\n\n- Disclaimer 1: We topped MLE-bench after OpenAI closed submissions so we're not on the official leaderboard\n\n- Disclaimer 2: Many people will say the improvement in the models between April and October will be the big difference. In our case, the model improvements didn't improve our medal rate. We ran Claude Code with Fable 5.1 and Codex with Sol 6, and they did worse than agents on the leaderboard with Gemini 3, as well as worse than we did with Gemini 3.1 Pro.\n\n- Disclaimer 3: Even though we topped MLE-bench High, which is mostly deep learning, our product doesn't support it yet. Deep learning is coming soon :)",
-      "made": [
-        "Claude Code",
-        "MCP",
-        "Gemini"
-      ],
-      "discussion": [
-        {
-          "text": ">You tell your agent what you want to predict. Impulse prepares your data, trains and tests many models on data they never saw, and deploys the best one.\n\nApologies if this is an ignorant question, but how exactly is Impulse supposed to access your data and understand what it is?",
-          "author": "ratg13"
-        }
-      ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50936869",
-      "signals": [
-        "Show HN",
-        "29 points",
-        "3 comments",
-        "Mentions Claude"
-      ],
-      "source": "Hacker News",
-      "url": "https://www.impulselabs.ai/",
-      "topics": [
-        "ai-design",
-        "claude",
-        "product",
-        "ai-news"
-      ],
-      "short": "We built an ML engineer agent that topped…",
-      "minutes": 2
-    },
-    {
-      "type": "build",
-      "title": "AI-Manga-Girl-Generator: AI manga girl generator: design your own manga or anime heroine and get new pictures of her on request. Not a manga reader or downloader. Runs in the browser, 18+. Try it: https://dchai.in/g/github.com/ss",
-      "byline": "anbianpatrick",
-      "body": "AI manga girl generator: design your own manga or anime heroine and get new pictures of her on request. Not a manga reader or downloader. Runs in the browser, 18+. Try it: https://dchai.in/g/github.com/ss",
-      "made": [
-        "Python"
-      ],
-      "signals": [
-        "495 stars this week"
-      ],
-      "source": "GitHub",
-      "url": "https://github.com/anbianpatrick/AI-Manga-Girl-Generator",
-      "topics": [
-        "ai-design"
-      ],
-      "short": "AI-Manga-Girl-Generator: AI manga girl…",
-      "minutes": 1
-    },
-    {
-      "type": "build",
-      "title": "Uncensored-AI-Image-Video-Generator: Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
-      "byline": "kesnsandi",
-      "body": "8 Best Uncensored AI Image and Video Generators for 2026, Tested and Ranked\n\nIf you're comparing uncensored AI image and video generators in 2026, here are 8 ranked tools, plus privacy tips, a plain-English look at how these tools work, and a simple path to get started.\n\nIf you've ever typed a perfectly reasonable adult prompt into a mainstream image tool and gotten a lecture instead of a picture, you already know why people search for uncensored AI image and video generators. The big-name apps are built for brand safety, not for grown-ups who want creative control.",
-      "signals": [
-        "352 stars this week"
-      ],
-      "source": "GitHub",
-      "url": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator",
-      "topics": [
-        "ai-design"
-      ],
-      "short": "Uncensored-AI-Image-Video-Generator…",
+      "short": "awesome-tested-design-skills: Awesome Tested…",
       "minutes": 1
     },
     {
       "type": "debate",
-      "title": "If AI takes all the jobs, what will people do all day?",
+      "title": "Luigi Mangione sentenced to 35 years in prison",
       "views": [
         {
-          "text": "to be fair, it's so far away yet.\n\nmassage, cooking, entire service industry extremely hard to automate , even presuming robotics breakthrough .\n\nsame with sales\n\nsame with youtube/insta\n\nday care/child care\n\nyou name it. tons of jobs that will be valid for 10+ years.",
-          "author": "maxdo"
+          "text": "Is that the maximum he could have gotten?\n\nSounds like this guy has/had internal issues. Even his behavior after the crime was weird. And no matter what you think of insurance companies, there was no excuse for what he did.\n\nThe system is very bad, agreed. But to pick off some token people randomly seems very wrong. If most powerful people were actually afraid of societal collapse, that might change something.",
+          "author": "prmph"
         },
         {
-          "text": "All these questions presume the idea that there is such a thing as 'all the jobs', as if all the work that people are doing today has exhausted all the economically productive work that can be done. That simply is not the case. From the _very earliest days_ of office work, people have described it as being soul destroying and meaningless and now people are suddenly being so protective of it, as if filing TPS reports and producing new features on web-apps are a core part of what defines our…",
-          "author": "empath75"
+          "text": "I'm going to try to be the guy to shed light on an obviously emotional topic that nobody is asking for an analytical approach to:\n\nI think there are a few implicit values that differentiate the \"sides\" on how I see people are reacting. One \"value\" that I think is a big differentiator is if you think that a death caused by a failing system is equally bad to a willful murder by an individual.",
+          "author": "zug_zug"
         },
         {
-          "text": "If the sky turns red tomorrow what will the consequences be?",
-          "author": "usernametaken29"
+          "text": "I doubt many will be very surprised by that outcome, whatever your feelings may be.\n\nBut this part is absurd to the point of insulting:\n\n> Dominic Gentile, a prosecutor with the Manhattan US Attorney's office, said Mangione's use of murder to try to bring about political change merited severe punishment.",
+          "author": "delecti"
         }
       ],
       "discussion": [
         {
-          "text": "Just look at rich people who dont have a job, or pensioners. Probably live like that.",
-          "author": "FranzFerdiNaN"
+          "text": "A reminder that he was not a UHC customer.",
+          "author": "BeetleB"
         },
         {
-          "text": "I am pessimistic enough I dont think civil services or bureaucracy in government will change the slightest. They will likely invent new things to do.",
-          "author": "ksec"
+          "text": "I doubt many will be very surprised by that outcome, whatever your feelings may be.\n\nBut this part is absurd to the point of insulting:\n\n> Dominic Gentile, a prosecutor with the Manhattan US Attorney's office, said Mangione's use of murder to try to bring about political change merited severe punishment. Gentile said the statements by Thompson's loved ones in court led him to believe Thompson would have listened if Mangione had approached him with his concerns.\n\nThe community standards around here don't let me be honest about how disgusted I am by the premise that the healthcare CEO would…",
+          "author": "delecti"
         },
         {
-          "text": "in-person human to human interactions, the thing that we've evolved to do.",
-          "author": "indy"
+          "text": "Genuine question, has this murder set in motion any changes to the (health insurance) system that were less likely to happen without it?",
+          "author": "queueueue"
         },
         {
-          "text": "All these questions presume the idea that there is such a thing as 'all the jobs', as if all the work that people are doing today has exhausted all the economically productive work that can be done. That simply is not the case. From the _very earliest days_ of office work, people have described it as being soul destroying and meaningless and now people are suddenly being so protective of it, as if filing TPS reports and producing new features on web-apps are a core part of what defines our humanity?",
-          "author": "empath75"
+          "text": "Luigi Mangione should not have killed that man AND executives of for-profit health insurance companies are evil.",
+          "author": "yoyohello13"
         }
       ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50935626",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50957554",
       "signals": [
-        "131 points",
-        "340 comments"
+        "253 points",
+        "540 comments"
       ],
-      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
       "source": "Hacker News",
       "topics": [
         "ai-design"
       ],
-      "short": "If AI takes all the jobs, what will people do…",
+      "short": "Luigi Mangione sentenced to 35 years in prison",
       "minutes": 2
     },
     {
       "type": "steal",
-      "title": "I finally fully finished making my website !!!🥹🥹 It's made in neocities, I learned…",
-      "byline": "Feath🌠",
-      "body": "I finally fully finished making my website !!!🥹🥹 It's made in neocities, I learned html/css from scratch to make this, it took so much time but I'm so happy with the result ✨️",
+      "title": "Quoting Hang Xu",
+      "body": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it …\n\nUnlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'.",
       "signals": [
-        "191 likes"
+        "New from Simon Willison"
       ],
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/paintinfeather.bsky.social/post/3n4ulk2lwt22f",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "topics": [
+        "ai-design"
+      ],
+      "short": "Quoting Hang Xu",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "Of course you can measure design quality",
+      "body": "Hand-picked design links from December 18, 2026: Betting on the humans, Design should live where your product gets made, and more.\n\nBetting on the humans, Design should live where your product gets made, HTML-in-Canvas: The “why” behind the viral",
+      "signals": [
+        "New from HeyDesigner"
+      ],
+      "source": "HeyDesigner",
+      "url": "https://heydesigner.com/2026-12-18/",
       "topics": [
         "ai-design",
         "frontend"
       ],
-      "short": "I finally fully finished making my website…",
+      "short": "Of course you can measure design quality",
       "minutes": 1
     },
     {
       "type": "news",
-      "title": "Tonen",
-      "byline": "Wouter de Bres",
-      "body": "Comments directly on your websites and prototypes Discussion | Link",
+      "title": "Neural Canvas",
+      "byline": "Sergii Alekseev",
+      "body": "AI draws as it talks. You change what happens next. Discussion | Link",
       "signals": [
         "New from Product Hunt"
       ],
       "source": "Product Hunt",
-      "url": "https://www.producthunt.com/products/tonen",
+      "url": "https://www.producthunt.com/products/neural-canvas-3",
       "topics": [
         "ai-design"
       ],
-      "short": "Tonen",
+      "short": "Neural Canvas",
       "minutes": 1
     },
     {
       "type": "wildcard",
-      "title": "Birds Take Flight Over Unifying Rivers in the First Major Euro Banknote Redesign",
-      "body": "The designs are the work of illustrator Gisela Goppel and graphic designer Florian Toperngpong, who work as Atelier Goppel-Toperngpong.\n\nThis week, the European Central Bank unveiled the winning designs. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article Birds Take Flight Over Unifying Rivers in the First Major Euro Banknote Redesign appeared first on Colossal .",
+      "title": "quite easily the best metro trains in the US - fully walkthrough, ample space for…",
+      "byline": "august 🍂",
+      "body": "quite easily the best metro trains in the US - fully walkthrough, ample space for mobility devices, spacious layout, & large information displays showing maps, alerts, & bus connections. the design here really spotlights how antiquated the design of \"new\" subway cars in LA, chicago, miami, etc are",
       "signals": [
-        "New from Colossal"
+        "72 likes"
       ],
-      "source": "Colossal",
-      "url": "https://www.thisiscolossal.com/2026/12/euro-redesign-birds-rivers-nature-atelier-goppel-toperngpong/",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/auguststreet.ca/post/3n4w35bpnyk2u",
       "topics": [
         "ai-design"
       ],
-      "short": "Birds Take Flight Over Unifying Rivers in the…",
+      "short": "quite easily the best metro trains in the US …",
       "minutes": 1
     }
   ],
   "more": [
     {
-      "type": "news",
-      "title": "Can you imagine only being able to code if Claude or ChatGPT is up and running?",
-      "byline": "Coach Finstock",
-      "body": "Can you imagine only being able to code if Claude or ChatGPT is up and running? Only being able to do your 9-5 job if Sam Altman allows you to that day? That's where we're headed. And you fucking idiots are walking into the sea like lemmings.",
+      "type": "claude",
+      "title": "blacksky is not exempt from showing solidarity.",
+      "byline": "Eniko Fox",
+      "body": "blacksky is not exempt from showing solidarity. quote \"Blacksky currently uses large language models and “agentic coding” tools (primarily Claude Code) in developing its software\" blackskyweb.xyz/blacksky-alg... unbelievable amounts of own goal on display here.",
+      "made": [
+        "Claude Code"
+      ],
       "signals": [
-        "916 likes",
+        "181 likes",
         "Mentions Claude"
       ],
       "source": "Bluesky",
-      "url": "https://bsky.app/profile/coachfinstock.bsky.social/post/3n4uvpus4p22i",
-      "for": "claude",
-      "topics": [
-        "claude"
-      ],
-      "short": "Can you imagine only being able to code if…",
-      "minutes": 1
-    },
-    {
-      "type": "news",
-      "title": "Claude Conjectures",
-      "byline": "acossta",
-      "body": "An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them.",
-      "discussion": [
-        {
-          "text": "The grant funding model proposed here is interesting. I wonder how quickly that money will be spent out.",
-          "author": "MoonlitSlug"
-        },
-        {
-          "text": "> “People will look back on this as a moment in time when something important changed. A common point of skepticism about AI is that it can’t generate new ideas. These conjectures challenge that premise; they show that scientists now have a new partner capable of generating ideas worth working on. So many important discoveries trace back to a molecular tool discovered in a genome mining campaign, like this project.",
-          "author": "NitpickLawyer"
-        },
-        {
-          "text": "I guess the era of 'AI using humans as experimental hands' is upon us.",
-          "author": "Catloafdev"
-        },
-        {
-          "text": "> Genetic codes that are read eight letters at a time rather than three, challenging one of biology’s most basic rules;\n\nI'm wondering why/how is that useful??? The most popular encoding uses 3 letters, but the last one is ignored in a lot of cases, so it's like a \"2,5 letters\" encoding. If a longer encoding would be useful, I expect to see a lot of cases where they use the full power of the 3 letters.",
-          "author": "gus_massa"
-        },
-        {
-          "text": "Am I the only one sick of Anthropic being so full of themselves?\n\nAnd this could have been an open collaborative project, instead they chose the walled garden path.",
-          "author": "nfkenvisnfndj"
-        },
-        {
-          "text": "I personally think of this as a game changer. I am also simultaneously skeptical of how long will the frontier labs keep on publishing their findings and conjectures for. It seems like an era is coming where only the frontier labs can reasonably engage in any kind of scientific discovery. A sort of de-democratization of science if you will.",
-          "author": "pkoird"
-        }
-      ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50938868",
-      "signals": [
-        "563 points",
-        "332 comments",
-        "Mentions Claude"
-      ],
-      "source": "Hacker News",
-      "url": "https://www.anthropic.com/conjectures",
-      "for": "claude",
-      "topics": [
-        "claude"
-      ],
-      "short": "Claude Conjectures",
-      "minutes": 2
-    },
-    {
-      "type": "steal",
-      "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
-      "byline": "Sylwia Laskowska",
-      "body": "Will nobody use browsers anymore, with pieces of websites popping up inside our conversations with...",
-      "discussionUrl": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
-      "signals": [
-        "127 reactions",
-        "111 comments",
-        "Mentions Claude"
-      ],
-      "source": "Dev.to",
-      "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+      "url": "https://bsky.app/profile/enikofox.com/post/3n4wrquygxt2r",
       "for": "claude",
       "topics": [
         "claude",
-        "ai-design"
+        "ai-news"
       ],
-      "short": "Will MCP Apps Kill the Web? Let's Find Out…",
+      "short": "blacksky is not exempt from showing solidarity.",
       "minutes": 1
     },
     {
       "type": "news",
-      "title": "if you submit code for review and your answer is \"idk claude did it\" i'm putting you in…",
-      "byline": "〽️ax krieger 🔜 magfest (check pinned!)",
-      "body": "if you submit code for review and your answer is \"idk claude did it\" i'm putting you in a dunce cap and making you wear it all day",
+      "title": "Anthropic's Rattle Language",
+      "byline": "guybedo",
+      "body": "Contribute to anthropics/rattle development by creating an account on GitHub.",
+      "discussion": [
+        {
+          "text": "more info here: https://explainx.ai/blog/anthropic-rattle-verified-rust-like...",
+          "author": "guybedo"
+        },
+        {
+          "text": "This is a very good sign that if you're on Rust, you're on the right path :)",
+          "author": "m00dy"
+        },
+        {
+          "text": "Kinda funny that they chose \"ant\" as the name for their dependent type theory and proof assistant:\n\nhttps://github.com/anthropics/rattle/blob/3237c1496bb7566637...",
+          "author": "hunterbrooks"
+        },
+        {
+          "text": "> Even Lean runs on the model [of an x86 processor running Linux, formalized], where it checks a proof about the model while running on the model.\n\nJesus and/or Xzibit wept.\n\nMore seriously, that's pretty impressive as a virtualization approach. I probably don't want to know how much it costs to run that nested model.",
+          "author": "entrope"
+        },
+        {
+          "text": "How does Anthropic have time for random things like this? What does it imply about their strategy?",
+          "author": "SilverElfin"
+        },
+        {
+          "text": "> Rattle aims for 10x faster debug builds than Rust and fast incremental builds, with less than 100ms from an edit to a binary in incremental mode.\n\nFaster compiles is probably not for a standardized software dev cycle.\n\nSince Feb, my work has been moving into a \"disposable software, durable harness\" world.\n\nSQL is the basic workhorse for this sort of \"it's not really writing new software when I click on a filter in Tableau\", but if you were using Impala back in the day, your click just made some LLVM IR happen somewhere else.\n\nrust compiling to wasm allows me to to write something, run it…",
+          "author": "gopalv"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50953345",
       "signals": [
-        "52 likes",
+        "633 points",
+        "372 comments",
+        "Mentions Claude"
+      ],
+      "source": "Hacker News",
+      "url": "https://github.com/anthropics/rattle",
+      "for": "claude",
+      "topics": [
+        "claude",
+        "ai-news"
+      ],
+      "short": "Anthropic's Rattle Language",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "You don't even have to believe the bit about artistry.",
+      "byline": "Wes Payne - So Much For Subtlety",
+      "body": "You don't even have to believe the bit about artistry. You can just spend all day, every day, reviewing pull requests that are 99% AI slop. The best part is asking the submitter what is going on in their code changes and being told to \"Ask Claude.\"",
+      "signals": [
+        "51 likes",
         "Mentions Claude"
       ],
       "source": "Bluesky",
-      "url": "https://bsky.app/profile/maxkriegervg.bsky.social/post/3n4vhgsbgps2a",
+      "url": "https://bsky.app/profile/sand008man.bsky.social/post/3n4x4huhhtc2b",
       "for": "claude",
       "topics": [
         "claude"
       ],
-      "short": "if you submit code for review and your answer…",
+      "short": "You don't even have to believe the bit about…",
       "minutes": 1
     },
     {
       "type": "news",
-      "title": "as turned out that one of the more important instructional episodes in the modern…",
-      "byline": "post malone ergo propter malone",
-      "body": "as turned out that one of the more important instructional episodes in the modern history of UX design was that Steve Jobs audited a calligraphy class at Reed",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "byline": "modulovalue",
+      "body": "Rattle's parser is formally verified against its grammar. That grammar rejects three kinds of programs it was probably meant to accept.",
+      "discussion": [
+        {
+          "text": "Separate keywords from identifier names people!\n\nGreat article!",
+          "author": "vatsachak"
+        },
+        {
+          "text": "The trend to generate a specification based from the code or prompt itself and then verify against it is not verification . Don't get me wrong it can still be useful. It is a form of validation , and effectively helps with catching bugs by redundancy, and also can reduce drift over time.\n\nBut if your specs are just as stochastically generated as your actual code is nothing guarantees the intent is formalized correctly.",
+          "author": "tgma"
+        },
+        {
+          "text": "As soon as I heard about Rattle, I asked Claude to help me compare it against projects like CakeML. When I asked it whether Rattle is verified end-to-end, Claude told me:\n\n> Almost, but not fully. Even setting aside the CPU and the kernel, Rattle has two notable trusted gaps: one at the top (source code to MIR) and one in the toolchain itself. Everything in between is covered by theorems. This is based on the project's own threat model; I haven't run anything.\n\nSo this shouldn’t really be a surprise. But it probably hasn’t been communicated properly by the authors.",
+          "author": "jakubadamw"
+        },
+        {
+          "text": "The recent Lean proofs have everyone excited about formal verification, but formal verification is much messier for software than for math.\n\nSpecifying correctness for a mathematical theorem is a few lines of Lean and precise (assuming the background is already established).\n\nSpecifying correctness for a program is often thousands of lines, lots of edge cases, and somewhat subjective.",
+          "author": "olaird25"
+        },
+        {
+          "text": "I heard it was an AI language, so I thought it would feel completely different from human language, but it’s almost similar—why is that?",
+          "author": "jdw64"
+        },
+        {
+          "text": "Ah yes didn't do formal verification to their formal verification programming language, wonder why",
+          "author": "chris_money202"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50958822",
       "signals": [
-        "343 likes"
+        "418 points",
+        "97 comments",
+        "Mentions Claude"
       ],
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/proptermalone.bsky.social/post/3n4w3xdhfx22s",
-      "for": "ui-craft",
+      "source": "Hacker News",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "for": "claude",
       "topics": [
-        "ui-craft"
+        "claude",
+        "ai-news"
       ],
-      "short": "as turned out that one of the more important…",
-      "minutes": 1
-    },
-    {
-      "type": "steal",
-      "title": "Modern CSS Fixes for Scrollbars, Dark Mode and Code Contrast",
-      "byline": "Debbie O'Brien",
-      "body": "I ran Chrome's Modern Web Guidance on debbie.codes. Here are the scrollbar, dark mode, theme toggle and code contrast fixes that came out of it.",
-      "discussionUrl": "https://dev.to/debs_obrien/modern-css-fixes-for-scrollbars-dark-mode-and-code-contrast-2g2a",
-      "signals": [
-        "10 reactions",
-        "3 comments"
-      ],
-      "source": "Dev.to",
-      "url": "https://dev.to/debs_obrien/modern-css-fixes-for-scrollbars-dark-mode-and-code-contrast-2g2a",
-      "for": "ui-craft",
-      "topics": [
-        "ui-craft",
-        "frontend"
-      ],
-      "short": "Modern CSS Fixes for Scrollbars, Dark Mode and…",
-      "minutes": 1
-    },
-    {
-      "type": "news",
-      "title": "#CSS turns 30 years old today, assuming you count the first release of CSS1 on 17…",
-      "byline": "Eric Meyer",
-      "body": "#CSS turns 30 years old today, assuming you count the first release of CSS1 on 17 December 1996 as its date of birth. Which I do! Happy birthday, old friend. www.w3.org/TR/REC-CSS1/",
-      "signals": [
-        "93 likes"
-      ],
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/meyerweb.com/post/3n4vcqylkb22z",
-      "for": "frontend",
-      "topics": [
-        "frontend"
-      ],
-      "short": "#CSS turns 30 years old today, assuming you…",
-      "minutes": 1
+      "short": "Three bugs in Anthropic's verified Rattle parser",
+      "minutes": 2
     },
     {
       "type": "news",
-      "title": "CSS turns 30 years old today, assuming you count the first release of CSS1 on 17…",
-      "byline": "Eric A. Meyer",
-      "body": "#CSS turns 30 years old today, assuming you count the first release of CSS1 on 17 December 1996 as its date of birth. Which I do! Happy birthday, old friend. https://www. w3.org/TR/REC-CSS1/",
+      "title": "Seeing as web searching gets me zero results: Do you know of any usability or ux…",
+      "byline": "Alex",
+      "body": "Seeing as web searching gets me zero results: Do you know of any #usability or #ux guidelines for developing terminal applications?\n\nI'm colourblind and have poor eyesight, so I am already avoiding just using colour or unicode icons that look similar.\n\nCan the #screenreader crowd point me to research or literature I should be aware of when making my application as easy to use as possible for everyone?\n\nPlease boost all over the place.",
       "signals": [
-        "473 boosts and favourites"
+        "27 boosts and favourites"
       ],
       "source": "Mastodon",
-      "url": "https://mastodon.social/@Meyerweb/117803522601165531",
-      "for": "frontend",
+      "url": "https://mastodon.art/@holsta/117808707946274170",
+      "for": "ux-research",
       "topics": [
-        "frontend"
+        "ux-research",
+        "dev-tools"
       ],
-      "short": "CSS turns 30 years old today, assuming you…",
+      "short": "Seeing as web searching gets me zero results…",
       "minutes": 1
     },
     {
       "type": "news",
-      "title": "HTML finally broke its top-to-bottom rule, no JavaScript required.",
-      "byline": "Chrome for Developers",
-      "body": "HTML finally broke its top-to-bottom rule, no JavaScript required. Ship your fast UI shell first and stream slower data into place natively with Chrome 150's attribute. @tunetheweb.com breaks it down in CSS Wrapped 2026 → goo.gle/4klOvCo",
+      "title": "🎂 🎉 Happy 30th birthday CSS!!",
+      "byline": "W3C Developer Relations",
+      "body": "🎂 🎉 Happy 30th birthday CSS!! 🎈🎈 On December 17, 1996, @w3.org published the first standard for #CSS, and issued a press release entitled \"CSS1 offers fast, easy way to manage web site look and feel\", with quotes from @timbl.bsky.social, Bert Bos and Håkon Lie. ➡️ www.w3.org/press-releas...",
       "signals": [
-        "45 likes"
+        "55 likes"
       ],
       "source": "Bluesky",
-      "url": "https://bsky.app/profile/developer.chrome.com/post/3n4urgvkpkv2v",
+      "url": "https://bsky.app/profile/w3cdevs.w3.org/post/3n4wyptoa2k2t",
       "for": "frontend",
       "topics": [
         "frontend"
       ],
-      "short": "HTML finally broke its top-to-bottom rule, no…",
+      "short": "🎂 🎉 Happy 30th birthday CSS!!",
       "minutes": 1
     },
     {
       "type": "news",
-      "title": "\"The first CSS specification to become an official W3C Recommendation is CSS level 1,…",
-      "byline": "Stefan Bohacek",
-      "body": "\"The first CSS specification to become an official W3C Recommendation is CSS level 1, published on 17 December 1996.\"\n\n30 years ago!\n\nhttps:// en.wikipedia.org/wiki/CSS\n\n#CSS #WebDev #standards",
-      "signals": [
-        "16 boosts and favourites"
-      ],
-      "source": "Mastodon",
-      "url": "https://stefanbohacek.online/@stefan/117803329064620305",
-      "for": "frontend",
-      "topics": [
-        "frontend"
-      ],
-      "short": "\"The first CSS specification to become an…",
-      "minutes": 1
-    },
-    {
-      "type": "news",
-      "title": "A couple of new Blender illustrations.",
-      "byline": "Rob Turpin",
-      "body": "A couple of new Blender illustrations. Sci-fi structures, rather than spaceships for a change.\n\n#Blender #Illustration #SciFi",
+      "title": "🎂 🎉 Happy 30th birthday CSS!!",
+      "byline": "W3C Developers",
+      "body": "🎂 🎉 Happy 30th birthday CSS!! 🎈🎈\n\nOn December 17, 1996, @ w3c published the first standard for #CSS , and issued a press release entitled \"CSS1 offers fast, easy way to manage web site look and feel\", with quotes from @ timbl @ bert and Håkon Lie.\n\n▶️ https://www. w3.org/press-releases/1996/css 1-rec/",
       "signals": [
         "102 boosts and favourites"
       ],
       "source": "Mastodon",
-      "url": "https://mstdn.social/@thisnorthernboy/117802432401570270",
-      "for": "motion",
+      "url": "https://w3c.social/@w3cdevs/117807298697906262",
+      "for": "frontend",
       "topics": [
-        "motion"
+        "frontend"
       ],
-      "short": "A couple of new Blender illustrations.",
-      "minutes": 1
-    },
-    {
-      "type": "build",
-      "title": "I Built a 60fps Three.js & Canvas Studio for 14 YouTube Shorts—Got 16.9K Views, 16 Subs, and Pulled the Plug",
-      "byline": "Dhruv Jani",
-      "body": "First upload went live on December 4. Less than two weeks later (12 days total), instead of editing...",
-      "made": [
-        "Three.js"
-      ],
-      "discussionUrl": "https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49",
-      "signals": [
-        "70 reactions",
-        "35 comments"
-      ],
-      "source": "Dev.to",
-      "url": "https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49",
-      "for": "motion",
-      "topics": [
-        "motion",
-        "ai-design"
-      ],
-      "short": "I Built a 60fps Three.js & Canvas Studio for…",
+      "short": "🎂 🎉 Happy 30th birthday CSS!!",
       "minutes": 1
     },
     {
       "type": "news",
-      "title": "I accidentally made some optimizations for blender LineArt feature, so here's a short…",
-      "byline": "Aras Pranckevičius",
-      "body": "I accidentally made some optimizations for #blender LineArt feature, so here's a short blog post about it: https:// aras-p.info/blog/2026/12/16/Bl ender-LineArt-optimizations/ :blender:",
+      "title": "Making progress on my pure #CSS physics engine (codename newt 🦎).",
+      "byline": "Agustin Capeletto",
+      "body": "Making progress on my pure #CSS physics engine (codename newt 🦎). It can now support up to 16 bodies with 50% less code. End goal is to compile Box2D scenes to HTML. Try it! codepen.io/editor/alowp...",
       "signals": [
-        "35 boosts and favourites"
+        "25 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/lowpoly.gg/post/3n4xjf7ue6k2f",
+      "for": "frontend",
+      "topics": [
+        "frontend",
+        "dev-tools"
+      ],
+      "short": "Making progress on my pure #CSS physics engine…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "The @ w3c 'CSS Spatial Layout Module Level 1' specification introduces 3D layout to CSS…",
+      "byline": "W3C Developers",
+      "body": "The @ w3c 'CSS Spatial Layout Module Level 1' specification introduces #3D layout to #CSS , extending positioning along the z-axis and enabling spatial contexts, portals and interactive 3D content #FPWD #timetogiveinput\n\n▶️ https://www. w3.org/TR/css-spatial-1/\n\nFeedback welcome: https:// github.com/w3c/csswg-drafts/la bels/css-spatial-1",
+      "signals": [
+        "15 boosts and favourites"
       ],
       "source": "Mastodon",
-      "url": "https://mastodon.gamedev.place/@aras/117803351715153891",
-      "for": "motion",
+      "url": "https://w3c.social/@w3cdevs/117801442221359698",
+      "for": "frontend",
       "topics": [
+        "frontend",
         "motion"
       ],
-      "short": "I accidentally made some optimizations for…",
-      "minutes": 1
-    },
-    {
-      "type": "build",
-      "title": "Some guy made a 3D Engine for the NES...",
-      "byline": "Tuba Zef 🐟fishpersonshooter.com🐟",
-      "body": "Some guy made a 3D Engine for the NES... and it looks quite impressive Only problem is that the guy did nothing, it was all AI that did it. Tbf he's at least very upfront about it.",
-      "signals": [
-        "28 likes"
-      ],
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/tubazef.com/post/3n4uug6rqes2a",
-      "for": "motion",
-      "topics": [
-        "motion"
-      ],
-      "short": "Some guy made a 3D Engine for the NES...",
+      "short": "The @ w3c 'CSS Spatial Layout Module Level 1'…",
       "minutes": 1
     },
     {
       "type": "news",
-      "title": "I like the typography and that they jettisoned the very dated \"dimensional\" look but…",
-      "byline": "collier",
-      "body": "I like the typography and that they jettisoned the very dated \"dimensional\" look but come on, this is so flat. At least include a nod to the twisting motion you make when you take them apart to lick off the filling.",
+      "title": "Hola Blendy peeps & Mastonauts!",
+      "byline": "Feral 3D",
+      "body": "Hola #Blendy peeps & Mastonauts!\n\nBefore my #bcon talk, i was cooking up a brand new form of parallax shader! (At least I think so) Since it's a novel method, I am calling \"Heuristic Angular Mapping\" or H.A.M. for short! Depth, silhouette, and lighting are accurately represented in the imposter despite using only 5 samples!\n\nAnd yes, it will be integrated into the advanced version of my addon \"Imposter Cards: Nacho Time\" for #blender #indiedev #godot #UNITY",
       "signals": [
-        "94 likes"
+        "12 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.social/@Feral_3D/117809705102470121",
+      "for": "motion",
+      "topics": [
+        "motion"
+      ],
+      "short": "Hola Blendy peeps & Mastonauts!",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Caduceus - irrational communications array.",
+      "byline": "Rob Turpin",
+      "body": "Caduceus - irrational communications array.\n\nBlender illustration.\n\n#Blender #Illustration #SciFi",
+      "signals": [
+        "9 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mstdn.social/@thisnorthernboy/117809527960753887",
+      "for": "motion",
+      "topics": [
+        "motion"
+      ],
+      "short": "Caduceus - irrational communications array.",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "20ish years ago, a dumbass rookie graphic designer* was hired to run wild with every…",
+      "byline": "Daniel Solis",
+      "body": "20ish years ago, a dumbass rookie graphic designer* was hired to run wild with every cheap typography and design trick on a very odd RPG book. *me, I was the dumbass rookie",
+      "signals": [
+        "32 likes"
       ],
       "source": "Bluesky",
-      "url": "https://bsky.app/profile/justcollier.bsky.social/post/3n4v4hhe5m223",
+      "url": "https://bsky.app/profile/danielsolis.bsky.social/post/3n4xd5aetw22g",
       "for": "typography",
       "topics": [
         "typography"
       ],
-      "short": "I like the typography and that they jettisoned…",
+      "short": "20ish years ago, a dumbass rookie graphic…",
       "minutes": 1
     },
     {
       "type": "news",
-      "title": "Evolving a Coding Font for Astigmatism",
-      "byline": "evakhoury",
-      "body": "Modeling the blur I see without glasses and optimizing glyphs against it.",
+      "title": "I GOON, you GOON, we all GOON 👊 #kerningmatters (as if Céline doesn’t have enough…",
+      "byline": "Lena📎",
+      "body": "I GOON, you GOON, we all GOON 👊 #kerningmatters (as if Céline doesn’t have enough goon’on, without bad typography)",
+      "signals": [
+        "21 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/eriksdotter.bsky.social/post/3n4y5h3bklc2a",
+      "for": "typography",
+      "topics": [
+        "typography"
+      ],
+      "short": "I GOON, you GOON, we all GOON 👊…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "This is neither Comic Sans nor Papyrus., found in The Stouffer Cookbook, 1973\n\nlettering…",
+      "byline": "Clayton Hove",
+      "body": "This is neither Comic Sans nor Papyrus., found in The Stouffer Cookbook, 1973\n\n#lettering #typography #calligraphy #script #type #cookbooks #recipes #vintage #design #cooking",
+      "signals": [
+        "12 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://universeodon.com/@adtothebone/117809050711774380",
+      "for": "typography",
+      "topics": [
+        "typography"
+      ],
+      "short": "This is neither Comic Sans nor Papyrus., found…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Late last night, I sent out Typographic & Sporadic’s final issue of the year!",
+      "byline": "Elliot Jay Stocks",
+      "body": "Late last night, I sent out Typographic & Sporadic’s final issue of the year!\n\nThis one has loads of new #fonts , tools for discovering, using, and making fonts, type-related events, articles on #typography , and plenty of inspiration to see you through the holidays, feat. @ typetogether , @ typearture , @ fontwerk , @ futurefonts , @ keyavadgama , @ jakegiltsoff , @ amyhoodlum , @ hoodzpah , @ colingorrie , @ freshfonts , @ ShowMeFonts , @ shadeed9 , and many more, and of course Adobe Fonts!\n\nhttps:// elliotjaystocks.com/newsletter /if-not-now-then-when",
+      "signals": [
+        "10 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.social/@elliotjaystocks/117800831905834032",
+      "for": "typography",
+      "topics": [
+        "typography"
+      ],
+      "short": "Late last night, I sent out Typographic &…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "A little win: Engineer on project I’m on said “thank you for the detailed guidance on…",
+      "byline": "Anna E. Cook",
+      "body": "A little win: Engineer on project I’m on said “thank you for the detailed guidance on accessibility and markup changes” in my spec It is nice to know what I do still matters and I’m good at it and and 🥹",
+      "signals": [
+        "114 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/annaecook.com/post/3n4vkokq54c25",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "A little win: Engineer on project I’m on said…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "just saw a video on this and felt it needed to be common knowledge dominoes pizza fought…",
+      "byline": "Fun",
+      "body": "just saw a video on this and felt it needed to be common knowledge dominoes pizza fought a blind man about accessibility for 7 years all the way to the Supreme Court, and at one point refused to admit they even sold pizza. all they needed to do was make their website accessible. 🤡",
+      "signals": [
+        "97 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/funkelly.bsky.social/post/3n4vnpjpn622p",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "just saw a video on this and felt it needed to…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "The expectation that disabled people must remain grateful for inadequate services is a…",
+      "byline": "Puneet Singh Singhal",
+      "body": "The expectation that disabled people must remain grateful for inadequate services is a particularly exhausting form of ableism.\n\n#WeAreBillionStrong #Ableism #DisabilityInclusion #Accessibility #DisabilityRights",
+      "signals": [
+        "58 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.social/@puneetsiinghal01/117807700222830940",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "The expectation that disabled people must…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Persons with disabilities should not have to publicly expose their most painful…",
+      "byline": "Puneet Singh Singhal",
+      "body": "Persons with disabilities should not have to publicly expose their most painful experiences to raise money for services that functioning public institutions ought to provide.\n\n#Disability #Inclusion #Accessibility #DisabilityRights",
+      "signals": [
+        "13 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.social/@puneetsiinghal01/117807520240943168",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "Persons with disabilities should not have to…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "IP address retention by ISPs approved in Germany",
+      "byline": "ratio53",
+      "body": "Schutz des Fernmeldegeheimnisses versus Verfolgung von Verbrechen: Zwischen diesen beiden Polen wird seit mehr als 20 Jahren über die Speicherung sogenannter IP-Adressen diskutiert. Die internet protocol address gilt als „digitale Anschrift“ für Computer in Netzwerken oder im Internet. Am Freitag...",
       "discussion": [
         {
-          "text": "This went hard over my head. I've wanted an astigmatism filter forever, one that cancels out the single-eye double vision on the entire screen (I've never really viewed mine as a smear but as multiple images overlapping). Clearly this isn't it, but cool to see exploration in that direction.\n\nI honestly think your working position as illustrated is contributing to the astigmatism due to gravity. Eyes need varying depth, freedom of motion and peripheral vision. Laying sideways with gravity pulling on your eyes to your left is probably not good for you.",
-          "author": "parasti"
+          "text": "Highly unfortunate outcome that was decided “for” us here.\n\nEspecially concerning given the ever-more-likely reality of an extremist party in power at the federal level. Shudders…",
+          "author": "msdz"
         },
         {
-          "text": "Would it be a crazy idea to convolve a font with a sharpness kernel (that is inverse to your particular blur)?",
-          "author": "bruce343434"
+          "text": "tbh I think IP addresses should be more like phone numbers, a fixed part of the subscription, preferably explicitly stated on the contracts. It would be even nicer if consumer/residential addresses were transferable between ISPs (the same way phone numbers are at least around here) but I understand that with current addressing model that is not really feasible. Dynamic addressing made more sense in dial-up days but these days everyone has their router on 24/7 anyways reserving their IP addresses, so it seems like there is not much savings from dynamic addresses.",
+          "author": "zokier"
         },
         {
-          "text": "might want to just have it rerun the process for a bunch of angles, intensities and give people a font chooser to find the one that best matches their vision. :P",
-          "author": "nullc"
+          "text": "We’ve been doing this for 20 years now. Will be introduced, costs money, then declared unconstitutional by court. Rinse and repeat.",
+          "author": "borlox"
         },
         {
-          "text": "This is super cool and I'm really glad it works for you!\n\n> One of my favorite working positions is by a sofa, on my side, with my laptop rotated, and my knee up on the sofa.\n\nI'm also glad this works for you but that is deranged :)",
-          "author": "jkingsman"
+          "text": "Well, I guess time to have the VPN enabled 24/7...",
+          "author": "shafyy"
         },
         {
-          "text": "> One of my favorite working positions is by a sofa, on my side, with my laptop rotated, and my knee up on the sofa.\n\nI felt a great disturbance in the Force, as if millions of Ergonomic Assessors suddenly cried out in terror.",
-          "author": "jasonpeacock"
+          "text": "This will mainly be used to catch people pirating movies and TV, guaranteed",
+          "author": "kioleanu"
         },
         {
-          "text": "I'm going to give it a go\n\nI have pretty bad astigmatism. wearing glasses can give me a headache, with all the reflections due to office lights. Without my glasses, blurry text also gives me a headache.\n\nIt will be interesting if there is any difference. Right now I don't see much - except the Astigmo seems bolder than regular Consolas/Courier",
-          "author": "fusslo"
+          "text": "Were major ISPs already doing this; does the legislation actually change anything in practice? I'm pretty sure that it is the case at least in my country, I would be more surprised its not common across the world.",
+          "author": "zokier"
         }
       ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50926093",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50950000",
       "signals": [
-        "219 points",
-        "57 comments"
+        "466 points",
+        "365 comments"
       ],
       "source": "Hacker News",
-      "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
-      "for": "typography",
-      "topics": [
-        "typography"
-      ],
-      "short": "Evolving a Coding Font for Astigmatism",
-      "minutes": 2
-    },
-    {
-      "type": "news",
-      "title": "Yeah this is good typography.",
-      "byline": "Djinn & Tonic",
-      "body": "Yeah this is good typography. Reminds me of HWT Artz but like thicker, rounder. Oreo-like, one might say",
-      "signals": [
-        "36 likes"
-      ],
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/djinnandtonic.bsky.social/post/3n4vu4ecfnk26",
-      "for": "typography",
-      "topics": [
-        "typography"
-      ],
-      "short": "Yeah this is good typography.",
-      "minutes": 1
-    },
-    {
-      "type": "steal",
-      "title": "Letters Off an Enamel Sign: Designing the Mittel Grotesk Variable Font with an AI Agent",
-      "body": "How a signage-inspired variable font came together, from hand-drawn key letters and design tokens to a working font file.",
-      "signals": [
-        "New from Codrops"
-      ],
-      "source": "Codrops",
-      "url": "https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/",
-      "for": "typography",
-      "topics": [
-        "typography",
-        "design-systems",
-        "ai-news"
-      ],
-      "short": "Letters Off an Enamel Sign: Designing the…",
-      "minutes": 1
-    },
-    {
-      "type": "news",
-      "title": "U.S.",
-      "byline": "Democratic Activists",
-      "body": "U.S. Sen.-elect Josh Turek led children with disabilities on a tour of the Iowa Capitol, highlighting the building’s accessibility and encouraging them to pursue their ambitions. mrf.lu/GNH-B",
-      "signals": [
-        "161 likes"
-      ],
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/democratswin.bsky.social/post/3n4vuwhhhsc2o",
-      "for": "accessibility",
-      "topics": [
-        "accessibility"
-      ],
-      "short": "U.S.",
-      "minutes": 1
-    },
-    {
-      "type": "news",
-      "title": "⚰️R.I.P.☠ to the Greatest Era🚜💪👨‍🌾 of cannabis accessibility🌿🔥💨 in American…",
-      "byline": "❤︎4lung♪",
-      "body": "⚰️R.I.P.☠ to the Greatest Era🚜💪👨‍🌾 of cannabis accessibility🌿🔥💨 in American history️😔🥀🇺🇸",
-      "signals": [
-        "117 likes"
-      ],
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/4lung.net/post/3n4uu3hlvgk2s",
-      "for": "accessibility",
-      "topics": [
-        "accessibility"
-      ],
-      "short": "⚰️R.I.P.☠ to the Greatest Era🚜💪👨‍🌾 of…",
-      "minutes": 1
-    },
-    {
-      "type": "steal",
-      "title": "The Startup Café Weekly ☕ Edition 1, pull up a chair",
-      "byline": "Hanzla Baig",
-      "body": "🗓️ Week of 7 to 13 December 2026 · Edition №1 · First pour Hey friend, you made it. Sit down, your...",
-      "discussionUrl": "https://dev.to/startupcafe/the-startup-cafe-weekly-edition-1-pull-up-a-chair-400",
-      "signals": [
-        "83 reactions",
-        "10 comments"
-      ],
-      "source": "Dev.to",
-      "url": "https://dev.to/startupcafe/the-startup-cafe-weekly-edition-1-pull-up-a-chair-400",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
       "for": "product",
       "topics": [
         "product"
       ],
-      "short": "The Startup Café Weekly ☕ Edition 1, pull up a…",
+      "short": "IP address retention by ISPs approved in Germany",
       "minutes": 1
     },
     {
       "type": "news",
-      "title": "Google disabled my company's billing mail out of the blue",
-      "byline": "natezwe",
-      "body": "Hey,\n\nLong time lurker here.\n\nI simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool.\n\nI cannot access multiple accounts that I accessed through oauth (foolish, I know, but I never expected a ban), can't cancel some very expensive subscription and can't receive any bills per mail.\n\nThis account was subscribed to Gemini (google one or whatever they call it).\n\nWords can't describe in how difficult of a spot I'm now in. There are multiple accounts I can't reach, with subscriptions that keep charging me, etc.\n\nDoes anyone have any advice? I'm honestly baffled that this is even possible and that this is still happening even after the recent high profile case on X\n\nIs google taking any measures to prevent this from happening to people? Why is it linked to Gemini accounts?\n\nEdit: before you ask me why I used a standart account for business; I was broke when I started this. I have workspace accounts for everything else now, but kept this out of handyness",
+      "title": "Should HN have its own /meet page?",
+      "byline": "sirobg",
+      "body": "meet.hn creator here.\n\nWith meet.hn trending again ( https://news.ycombinator.com/item?id=50947153 ), I'd like to discuss adding /meet to HN itself again.\n\nWhen I reached out to dang back in September 2024, he said that he was \"open to the idea long-term\".\n\nThis was important to me then and it's even more important now imho.\n\nWith the AI boom, ideas matter more than ever and the stimulation that comes from interacting with others is key to finding good ones. Meeting new, interesting people is part of that.\n\nI seriously think the world is missing out just because HN doesn't have /meet.\n\nFor example, here is a comment where Zapier co-founders mention meeting through a website similar to meet.hn: https://news.ycombinator.com/item?id=41544105\n\nI'm not aware of every meetup but I'm sure there are plenty more examples.",
       "discussion": [
         {
-          "text": "Your account is toast. There is no way to recover a Google account - it's not possible. You will either deal with it or go bankrupt - there isn't a third option. Workspace accounts are not immune.",
-          "author": "mitxela"
+          "text": "Yes. Resounding yes.\n\nSome of the most impactful friendships and life opportunities I have had, came from meeting internet strangers.\n\nIt's so hard to find genuine interactions these days. There is Meetup/Lumo, but I've gone to dozens of them and it's difficult to find the gems out of the sea of superficial ones.\n\nI would love to have a place where I can contact other interesting locals, or let people contact me.",
+          "author": "gavinray"
         },
         {
-          "text": "Redirect your mx records to another email provider. Fastmail etc are much better.",
-          "author": "Nomlab"
+          "text": "Can people just stop trying to change HN? It’s perfect.",
+          "author": "EricHolden12"
         },
         {
-          "text": "I saw this happen to my partner. I immediately bought a domain and shifted all important email to go to that domain. If I ever get locked out, I may lose the email (working on backups) but I won't lose the entire address.\n\nIt's a shame most people won't tackle this because it is a bit of a \"techy\" process, because losing email is a big deal. The loss of access to an email account effectively locks out out every other product with which the address is associated.",
-          "author": "hattar"
+          "text": "> With the AI boom, ideas matter more than ever and the stimulation that comes from interacting with others is key to finding good ones. Meeting new, interesting people is part of that.\n\nI'd argue that with AI, people are becoming more and more replaceable than ever and people are much more likely to turn to AI rather than a person to share ideas. I wouldn't call it an AI boom. I'd call it an \"AI disaster\".",
+          "author": "bemtevi"
         },
         {
-          "text": "Can't google employees here solve a one of case like this?",
-          "author": "PunchTornado"
-        },
-        {
-          "text": "ok it looks like you just used a regular gmail.com address?\n\nWhy was your SMS linked to this? were you also using the account's google voice number for 2fa or something?\n\nThat's tough if you lost both the gmail and the phone number you were using for your business.\n\nI think you might actually just have to start blocking the charges and letting those accounts die.",
-          "author": "wombat-man"
-        },
-        {
-          "text": "The takeaway from bans as of late is that if you are one entity using multiple google accounts, you're highly liable to trip something bad.\n\nMany people got bans recently because they signed up for gemini's \"new user\" promo despite not actually being a new user. Instead being a \"new account\".",
-          "author": "WarmWash"
+          "text": "Although it's fun to know there are others from my region here, I'm not here to meet or get into contact with people. I'm here to read news.",
+          "author": "jaapz"
         }
       ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50936177",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50950472",
       "signals": [
-        "687 points",
-        "269 comments"
+        "339 points",
+        "143 comments"
       ],
       "source": "Hacker News",
-      "url": "https://news.ycombinator.com/item?id=50936177",
-      "for": "ai-news",
+      "url": "https://news.ycombinator.com/item?id=50950472",
+      "for": "product",
       "topics": [
-        "ai-news"
+        "product"
       ],
-      "short": "Google disabled my company's billing mail out…",
-      "minutes": 3
+      "short": "Should HN have its own /meet page?",
+      "minutes": 2
     },
     {
-      "type": "news",
-      "title": "Mistral 5 Nano and Flash",
-      "byline": "terramex",
-      "body": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
-      "discussion": [
+      "type": "debate",
+      "title": "Gemini Helium",
+      "body": "Google introduces Gemini Helium to power high-volume workflows and coding tasks with lower latency and costs. See what's new.",
+      "views": [
         {
-          "text": "This is, what, the fourth llm provider naming a model \"flash\"?",
-          "author": "mdemare"
+          "text": "So is Google not going to use numbers anymore for its model names?\n\nedit: hooray for silly model names :D",
+          "author": "kvnrw"
         },
         {
-          "text": "Excited about nano - curious where it’s gonna land on the benchmarks.\n\nAlso love the subtext of just dropping torrent links while the major labs are pushing for a ban on open models.\n\nEDIT: The benchmarks are looking good! Outperforms both inkling 2 small and qwen 4 and qwen 3.8 flash next in most benchmarks...\n\nhttps://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Prev...",
-          "author": "kamranjon"
+          "text": "On the one hand, Google seems to want us not to think of the models as “strictly ordered” but rather specialized for certain kinds of tasks. They can introduce a model that is no “bigger” or “smaller” than another; just “different.”\n\nOk, cool. BUT ATOMIC ELEMENTS HAVE AN ORDER.",
+          "author": "dcrazy"
         },
         {
-          "text": "Would be nice to get something in the range of Deepseek flash, from Mistral.",
-          "author": "Mashimo"
-        },
-        {
-          "text": "Gated DeltaNet attention, DeepSeek Sparse Attention, hyper connections, multi token prediction.\n\nLooks quite interesting, lets hope the benchmarks are good too.\n\nThe smaller one (95B, 7B active) should work reasonably well on consumer hardware, similar to Qwen 3.8 next.",
-          "author": "fotcorn"
-        },
-        {
-          "text": "No benchmarks and no blog post.. just torrent links. Waiting for the first eval!\n\nDefinitely curious about the 1M context claim.",
-          "author": "chrikrah"
-        },
-        {
-          "text": "Mistral 5 HF repo is now live:\n\nhttps://huggingface.co/collections/mistralai/mistral-5",
-          "author": "meetpateltech"
+          "text": "I don't understand the naming for Gemini models and it makes me struggle with mentally comparing google models to other providers.",
+          "author": "charlesabarnes"
         }
       ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50940325",
-      "signals": [
-        "1233 points",
-        "328 comments"
+      "discussion": [
+        {
+          "text": "I honestly feel some type of numbering system works better with my mind. But good to review my Chemistry knowledge as well.",
+          "author": "newyankee"
+        },
+        {
+          "text": "Damn this is so frustrating to anyone who has cursory familiarity with atomic numbers.",
+          "author": "dudeinjapan"
+        },
+        {
+          "text": "Their naming is getting downright ridiculous.\n\nI can't figure out a pattern, unlike Anthropic and OpenAI.",
+          "author": "llacane"
+        },
+        {
+          "text": "Is this the small, medium, or big model in their naming system? I am guessing small based on the comparison to Sonnet. But it's way too hard to figure this out.",
+          "author": "SilverElfin"
+        }
       ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50953587",
+      "signals": [
+        "662 points",
+        "547 comments"
+      ],
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "source": "Hacker News",
-      "url": "https://mistral.ai/news/mistral-5/",
       "for": "ai-news",
       "topics": [
         "ai-news"
       ],
-      "short": "Mistral 5 Nano and Flash",
+      "short": "Gemini Helium",
       "minutes": 1
     },
     {
-      "type": "build",
-      "title": "turtleneck: Makes your AI agent review design like the pickiest senior designer in the room. Every pixel has to earn its place",
-      "byline": "zooperfun",
-      "body": "Use Turtleneck to get feedback on a design before you build it or to find problems in an app you’re about to ship. Share a Figma frame, a screenshot, a source file, or a running preview. • turtleneck — Usability review. Find where users might get stuck and what to fix first. Covers flows, copy and accessibility basics. • turtleneck-ui — Visual polish. Check spacing, alignment, typography and how layouts hold up on phones and desktops. • turtleneck-deslop — Make the design feel specific to your product. Spot generic card grids, template copy and decoration, then decide what to cut or change.\n\nQuick start · Choose a skill · Example review · Changelog You know him. Black turtleneck. Round glasses. Spots a 0.5px misalignment from across the room. Quotes Dieter Rams. Despises Inter. He looks at your screen, points at a divider and asks what it's for. Quick start 1.",
-      "made": [
-        "Figma",
-        "JavaScript"
+      "type": "news",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "byline": "bigwhite",
+      "body": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux, real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP. - web-casa/divemakeup",
+      "discussion": [
+        {
+          "text": "OpenSky might be a bit better at this\n\nhttps://github.com/saadkamal/opensky",
+          "author": "jetbalsa"
+        },
+        {
+          "text": "Unless I'm off base, and the speed here is great, I think the differentiator between skydive and other 'computer use' agent tools is ridiculous speed. Not a particularly accurate description as written.",
+          "author": "f1ay"
+        },
+        {
+          "text": "We had a reasonable revolt with Windows Rewind. Why does anyone want to automate their entire computer with AI (and expose that to your inference provider)? That seems a bit ridicious.",
+          "author": "monksy"
+        },
+        {
+          "text": "Skydive seems to use up my allowance much faster. On the same plan, I used to feel I could work a lot without running out.\n\nI don't know what replacing it with API calls would cost, but if this can be optimized, it looks like something I could use.",
+          "author": "dsdungeon"
+        },
+        {
+          "text": "MyGo, out there quietly doing what people said Go would never be good for!",
+          "author": "dofm"
+        },
+        {
+          "text": "I'd never ever stream my screen to google. Who is using this privacy nightmare?",
+          "author": "fpauser"
+        }
       ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50947359",
       "signals": [
-        "65 stars this week"
+        "283 points",
+        "122 comments"
       ],
-      "source": "GitHub",
-      "url": "https://github.com/zooperfun/turtleneck",
+      "source": "Hacker News",
+      "url": "https://github.com/web-casa/divemakeup",
       "for": "ai-news",
       "topics": [
         "ai-news",
         "ai-design",
-        "ux-research",
-        "typography",
-        "accessibility"
+        "claude"
       ],
-      "short": "turtleneck: Makes your AI agent review design…",
-      "minutes": 1
-    },
-    {
-      "type": "build",
-      "title": "own_everything: Design the things you want to own with an AI agent: the CAD, the checks and stress tests, the parts list, drawings and an assembly guide. Runs on your own computer",
-      "byline": "makermate",
-      "body": "Design the things you want to own with an AI agent, and get everything you need to make them: the 3D model (CAD), the checks and stress tests, the parts list with shops and prices, drawings for the shops, and an assembly guide. It runs on your own computer. What you write to the agent (your messages, a saved brief and its pictures) goes to the model's provider at once, as it does in Claude Code or Codex; anything an agent wants to send anywhere else (a quote upload, a form on a shop's website) waits for your OK. See it work\n\nThe example project, the Universal Commuter (a folding electric board), from a request in the chat to an assembly guide (a replay of how it was made; the screens change from release to release):\n\nDesign. From a request in the chat, the agent draws the board's side profile, then builds the 3D model section by section and folds it.",
-      "made": [
-        "Claude Code",
-        "HTML"
-      ],
-      "signals": [
-        "43 stars this week"
-      ],
-      "source": "GitHub",
-      "url": "https://github.com/makermate/own_everything",
-      "for": "ai-news",
-      "topics": [
-        "ai-news",
-        "claude",
-        "motion"
-      ],
-      "short": "own_everything: Design the things you want to…",
+      "short": "Open-source ~30 MB Go alternative to OpenAI…",
       "minutes": 1
     },
     {
       "type": "steal",
-      "title": "Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers",
-      "byline": "xbill",
-      "body": "Gemini Decision 2 replaces Decision 1 on the Gemini Decisions API at the same price. Six benchmark runs per model on 48 labelled support tickets, a 1 to 100 question latency test, new confidence cutoffs, and an ADK agent switched over and tested in the terminal and the web UI.",
-      "discussionUrl": "https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j",
+      "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
+      "byline": "Shubhra Pokhariya",
+      "body": "By 6 AM, Pip had finished every job on the list. No queue. No pending orders. No complaints. No...",
+      "discussionUrl": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
       "signals": [
-        "30 reactions",
-        "4 comments"
+        "59 reactions",
+        "26 comments"
       ],
       "source": "Dev.to",
-      "url": "https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j",
-      "for": "dev-tools",
+      "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
+      "for": "ai-news",
       "topics": [
-        "dev-tools",
         "ai-news"
       ],
-      "short": "Gemini Decision 2 vs Gemini Decision 1: Same…",
-      "minutes": 1
-    },
-    {
-      "type": "build",
-      "title": "Debugging the On-Call Agent: How Sentry Agent Tracing Caught a 99% Token Explosion and Silent Retry Loop",
-      "byline": "Robina Mirbahar",
-      "body": "This is a submission for the Sentry Agent Tracing Challenge What I Built IncidentLens...",
-      "discussionUrl": "https://dev.to/robinamirbahar/debugging-the-on-call-agent-how-sentry-agent-tracing-caught-a-99-token-explosion-and-silent-retry-1ig7",
-      "signals": [
-        "15 reactions",
-        "38 comments"
-      ],
-      "source": "Dev.to",
-      "url": "https://dev.to/robinamirbahar/debugging-the-on-call-agent-how-sentry-agent-tracing-caught-a-99-token-explosion-and-silent-retry-1ig7",
-      "for": "dev-tools",
-      "topics": [
-        "dev-tools"
-      ],
-      "short": "Debugging the On-Call Agent: How Sentry Agent…",
-      "minutes": 1
-    },
-    {
-      "type": "claude",
-      "title": "Arden, open-source, local-first personal agent for Mac",
-      "byline": "pos1mortem",
-      "body": "hey hn,\n\ni wanted a personal agent, but i didn't want to spend a whole day setting one up. i also don't think an agent harness alone is something i should be paying a subscription for.\n\nso i built my own and open-sourced the entire stack: desktop app, agent harness, iOS app, relay between devices, memory system, etc you can think of it as free (no subscription for the app itself), opensource alternative to grok bot / dots / claude duet / muse apple silicon only for now, unfortunately\n\narchitecture is pretty simple: it's an electron app, with bundled agent loop. i also decided to write a couple of libs to work with job queue, pubsub, git-like storage for memory all the data stored locally, in sqlite db and in markdown memory files i also was thinking about safety a lot, so every secret stored in vault, and model can't use it blindly; tool execution rules are strict as well.\n\ntested on meta's gaia2-mini vs stock OpenClaw and Hermes: 82.0% untimed (65.6% overall) at ~$0.046/task – on par with both (78.9%/64.4% and 79.7%/63.8%). check benchmarks/ is in the repo.\n\nyou may connect any model, or use chatgpt sub (in case of any cloud model, your request would be sent to the provider, ofc)\n\nwould be glad to answer any questions!",
-      "made": [
-        "Claude",
-        "ChatGPT",
-        "SQLite"
-      ],
-      "discussion": [
-        {
-          "text": "This looks well-built, but I think it will be hard for it to compete with t3code. Anything in particular you think sets you apart from t3code?",
-          "author": "etwigg"
-        }
-      ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50927116",
-      "signals": [
-        "Show HN",
-        "14 points",
-        "2 comments",
-        "Mentions Claude"
-      ],
-      "source": "Hacker News",
-      "url": "https://github.com/arden-hq/arden",
-      "for": "dev-tools",
-      "topics": [
-        "dev-tools",
-        "claude"
-      ],
-      "short": "Arden, open-source, local-first personal agent…",
+      "short": "AI Agent Guardrails: The Café's New Barista…",
       "minutes": 1
     },
     {
       "type": "news",
-      "title": "What happened to Anthropic's C compiler?",
-      "byline": "matrixhead",
-      "body": "I was wondering what happened to Anthropic's C compiler? Are there any other AI-driven projects that are working on building better compilers?",
-      "discussion": [
-        {
-          "text": "A few people have forked the Rust compiler to set agents on hill-climbing compilation times or disk usage (there was a soul-searching article about it the other day). None have really caught on yet for the reasons you would expect. Anthropic's compiler was really just an experiment, I believe, not an attempt at making a better C compiler (no easy feat!).",
-          "author": "becquerel"
-        },
-        {
-          "text": "They finished it. https://github.com/anthropics/claudes-c-compiler\n\nAs I understood, it works but it produces slow binaries and the AI agents reached a plateau.",
-          "author": "speedgoose"
-        },
-        {
-          "text": "It served it's purpose. Purpose was not to compile program but to demonstrate that their model is smart enough to tackle long horizon tasks.",
-          "author": "segmondy"
-        }
-      ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50924910",
+      "title": "Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "byline": "swyx .ai",
+      "body": "December 18, 2026, OpenAI, Google and Thinking Machines released three live interaction models in three days.",
       "signals": [
-        "11 points",
-        "3 comments",
-        "Mentions Claude"
+        "New from Latent Space"
       ],
-      "source": "Hacker News",
-      "url": "https://news.ycombinator.com/item?id=50924910",
-      "for": "dev-tools",
+      "source": "Latent Space",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "for": "ai-news",
       "topics": [
-        "dev-tools",
-        "claude",
         "ai-news"
       ],
-      "short": "What happened to Anthropic's C compiler?",
+      "short": "Live Duplex AI from OpenAI, Google, and…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information",
+      "byline": "gioele",
+      "discussion": [
+        {
+          "text": "On terminals that predate VT220 emulation, these signals are rendered directly to the display. My ADDS Viewpoint/3A+ doesn’t even have VT100 emulation; it’s a different command set. Up until systemd, that wouldn’t have mattered a bit, because terminfo is flexible enough to represent that.\n\nHuh, I don't think so... Terminfo doesn't have a capability declaring global support, or lack thereof, for OSC sequences.",
+          "author": "luke8086"
+        },
+        {
+          "text": "# This file is \"activated\" through systemd-tmpfiles which links it into # /etc/profile.d/. To disable this, remove the # /etc/profile.d/80-systemd-osc-context.sh symlink and mask the # 20-systemd-osc-context.conf snippet (as root): # # test -h /etc/profile.d/80-systemd-osc-context.sh && \\ # rm -v /etc/profile.d/80-systemd-osc-context.sh && \\ # ln -s /dev/null /etc/tmpfiles.d/20-systemd-osc-context.conf\n\nI did that, but after the next systemd upgrade, it came back, so that’s clearly not the whole answer.",
+          "author": "chriswarbo"
+        },
+        {
+          "text": "2 things: Firstly, creating an empty file after removing the files (and finding another hack to keep apt/systemd from adding the files again) would probably cause apt to not place the symlinks again.\n\nSecondly, the whole layering from terminal via shell to program is so bad for the modern area. The OSC logic is maybe the \"best\" way to allow fancy stuff with what we have.",
+          "author": "Melkor333"
+        },
+        {
+          "text": "I've checked 3 Linux distros at my disposal (Ubuntu and DietPi, based on Debian) and there's no entry under /etc/profile.d/ for the file 80-systemd-osc-context.sh . This seems to be a Debian sid specific issue.",
+          "author": "gerikson"
+        },
+        {
+          "text": "Interesting article and I love those old terminals, I have an old Tandy DT-100 which is still VT-100 compatible though along with a couple of DEC terms. There really is something that’s still nice about using them to log into a system.\n\nOne thought when you mention the complexity of getting rid of it - not specific to the prompt but if you want to avoid OSC system-wide you should be able to use screen or tmux to work around this, or a quick Python program to open /dev/ttyS0 and strip the characters on the way through.",
+          "author": "cognitivegears"
+        },
+        {
+          "text": "One minor correction to the article: Some DEC terminals do use OSC!\n\nThe VT520 and VT525 implement two:\n\nDECSIN - Set Icon Name (eg, \\x1b 2 L ; Foo \\x1b \\ ) DECSWT - Set Window Title (eg, \\x1b 2 1 ; Foo \\x1b \\ )\n\nAnd its possible the DECSWT OSC predates xterm - it originally appeared (alongside a whole bunch of other OSCs) on the VT200 terminal included with the VMS Workstation Software (also later available on Ultrix).",
+          "author": "davidg"
+        }
+      ],
+      "discussionUrl": "https://lobste.rs/s/xqvw36",
+      "signals": [
+        "41 votes",
+        "20 comments"
+      ],
+      "source": "Lobsters",
+      "url": "https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information",
+      "for": "dev-tools",
+      "topics": [
+        "dev-tools"
+      ],
+      "short": "Using a Terminal Built in 1983 Showed Me…",
+      "minutes": 2
+    },
+    {
+      "type": "news",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "byline": "rendx",
+      "body": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.\n\nWhen you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-access PDF via OpenAlex.\"",
+      "discussion": [
+        {
+          "text": "How do you rank results when the same book is in several collections? The README says that the collections overlap, so a search for a popular title can return the same book once for each collection. Do you merge those copies by ISBN, or do you keep them apart so that people can pick a copy that has seeders?",
+          "author": "sondelali"
+        },
+        {
+          "text": "I can only hope that this all pans out into becoming a clear candidate for renaming the Streisand effect",
+          "author": "luxuryballs"
+        },
+        {
+          "text": "Very cool, thanks for open sourcing! Obv bad timing, but presumably parts of it still work, and definitely the underlying structures are still valid and extensible.\n\nIt’s strange to see this near the top of HN, a lesson to publish my shit more prominently ASAP, I suppose. I (well, let’s be real: agents) implemented this exact thing into a nice, fancily-indexed PSQL database a while back as a temporary means to the ends of my actual project, which eventually involved obtaining ~500GB of index files rather than the ~50GB I had initially.",
+          "author": "bbor"
+        },
+        {
+          "text": "Is there an online, legal search of libgen/anna's metadata? I know the the dump can be found on, e.g. archive.org, so I assume it is legal to host (if you don't host the actual books)?",
+          "author": "ks2048"
+        },
+        {
+          "text": "This is all great, but I think we also need a long-term solution here, accessible via web-interfaces. In the last some years, many people are increasingly becoming poor. Access to knowledge is being shrouded behind money. Now - one could in theory reason that for current books, this makes sense; you pay for the creativity, knowledge, and ideally get some hardcopy paper books (I don't fully understand why pdf files or kindle files are almost as expensive, but here my argument is more about the age). But why would we, as mankind, be unable to access old information?",
+          "author": "shevy-java"
+        },
+        {
+          "text": "Streisand effect strikes again. Thanks for making this.",
+          "author": "oa335"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=50954980",
+      "signals": [
+        "268 points",
+        "18 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://github.com/emberian/swarmholler",
+      "for": "dev-tools",
+      "topics": [
+        "dev-tools"
+      ],
+      "short": "Swarmholler: Search Anna's Archive and other…",
+      "minutes": 2
+    },
+    {
+      "type": "news",
+      "title": "Git prepares for its 3.0 release",
+      "byline": "calvin",
+      "body": "Junio C. Hamano announced the second release candidate for Git v2.98.0 on December 15. The new [...]",
+      "discussion": [
+        {
+          "text": "The project jumped directly from the 2.56 series to 2.98.0 as a way to signal that the 2.x series is nearing its end.\n\nI've always found it funny how magnitudes in semver shouldn't carry meaning, but we can't help ourselves.",
+          "author": "Drewise"
+        },
+        {
+          "text": "For what it's worth, I don't think that the dual format repos are worth it. It's easy enough to convert it, and be done. And it's a lot of complexity to carry forward forever.",
+          "author": "orib"
+        },
+        {
+          "text": "This is the first I've heard about the git history subcommand. It seems really useful when working with multiple dev branches for \"stacked PRs\". git history squash , in particular, will be very nice when I've finished responding to comments on the first PR in the stack and want to collapse all my noisy fixup commits into the original.",
+          "author": "robot_rover"
+        },
+        {
+          "text": "rewritten tutorial for new users by Julia Evans\n\nWow, that should be great!",
+          "author": "majaha"
+        }
+      ],
+      "discussionUrl": "https://lobste.rs/s/irw4qu",
+      "signals": [
+        "24 votes",
+        "14 comments"
+      ],
+      "source": "Lobsters",
+      "url": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/",
+      "for": "dev-tools",
+      "topics": [
+        "dev-tools"
+      ],
+      "short": "Git prepares for its 3.0 release",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Termexo Server",
+      "byline": "guomengyue",
+      "body": "Phone terminal for agents on servers that can't reach npm Discussion | Link",
+      "signals": [
+        "New from Product Hunt"
+      ],
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/termexo",
+      "for": "dev-tools",
+      "topics": [
+        "dev-tools"
+      ],
+      "short": "Termexo Server",
       "minutes": 1
     }
   ]
