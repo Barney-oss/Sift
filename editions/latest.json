@@ -1,9 +1,9 @@
 {
-  "edition": 34,
-  "date": "2026-12-22",
-  "dateLabel": "Tuesday 22 Dec",
-  "minutes": 12,
-  "generatedAt": "2026-12-22T08:00:17.203Z",
+  "edition": 35,
+  "date": "2026-12-23",
+  "dateLabel": "Wednesday 23 Dec",
+  "minutes": 11,
+  "generatedAt": "2026-12-23T07:54:13.846Z",
   "topicList": [
     {
       "id": "ai-design",
@@ -57,376 +57,330 @@
   "stories": [
     {
       "type": "claude",
-      "title": "So, where is all the improvement?",
-      "byline": "d--b",
-      "body": "Good coding AI has been around for a little more than a year. In my company, we've been using it day in day out since Claude code came out. We fixed a lot of bugs, refactored many processes, created a lot of new tools, redesigned a lot of old ones. Things have changed significantly for our users.\n\nSo the question is: why is nothing else changing at all?\n\nIn the wild, we mostly see things ported to Rust, and vibe coded games that really aren't that great. In the meantime, none of the products I use have changed at all. At best, there is a \"ask AI\" button that's been added, at worst, it's the same buggy app I've been using for years.\n\nI kind of get why my banking apps are still horrible, banks are very cautious because security is critical. But everything else? I can't come up with any big tech company product that has been significantly improved in the last year.\n\nI can think of a few reasons for that:\n\n1. Maybe companies have a lot in the pipes and we're not yet seeing what new stuff is going to come out.\n\n2. Legacy compatibility is slowing everything down as in: \"we'd like to change the app, but this requires migrating the DB, and we're too scared to do that\".\n\nOr maybe I'm just blind to new features. But mostly I think the main reason is:\n\n3. Why should anyone change a product that works?\n\nAnd I think that kind of changes the paradigm about how I think about products. Coding was never the bottleneck. Aversion to change and lack of good ideas are.\n\nThat begs the question: Is everything THAT solved that we actually don't want to make things that are already stable any better? Or are we stuck in local minima and too stupid to figure the way out?\n\nWhat does everybody think?",
+      "title": "Hyvector – a modern SVG editor, released at the worst possible time",
+      "byline": "jansan",
+      "body": "Six years ago I started building the SVG editor I always wanted to have, as a side project. It turned into a journey down the surprisingly deep rabbit hole of 2D vector graphics. The first version is finally done, at probably the worst time ever to release a software tool.\n\nAI helped me tremendously in the final stretch. Things that took me weeks before got solved in an afternoon. Here is a concrete example: finding the intersections between two cubic Bézier curves is surprisingly difficult. I reimplemented the entire solution from \"On the cruelty of really intersecting Bézier curves\" ( https://math.stackexchange.com/questions/2550987 ) with my own JavaScript math functions, only to find out that the approach is not reliable. I worked weeks on finding a good, reliable algorithm. Today, if you ask Claude for this, it will provide an implementation instantly, maybe with an interactive demo to try it. It's amazing and frustrating at the same time.\n\nSo why is now the worst possible time to release this? The market is now getting swamped with similar tools, most obviously slop-coded, some surprisingly good. At the same time, it feels like people have stopped drawing almost as much as they've stopped coding. And as if that wasn't enough, Canva made Affinity free, basically setting the price for semi-professional vector tools to zero (though you need a Canva account to use it). So yeah, this feels like the worst time ever to release a vector editor.\n\nHowever, since Hyvector was almost finished I decided to push through. The result is what I think is a very good, full-featured vector editor based on SVG. If I can keep working on it for another year, it will be outstanding. I hope there will still be demand for a really good vector editor that is not only for drawing, but also for adjusting and fine-tuning AI-generated SVGs, which can be quite complex. Hyvector stays responsive with thousands of objects and tens of thousands of nodes, in under 30 MB of memory, so it's good at exactly that. Whether people want that, I honestly don't know, and I'd like to hear what you think.\n\nHyvector runs in the browser, it's free, it needs no account, and your files never leave your machine. Some other features:\n\n- Almost all of static SVG 2: masks, clip paths, symbols, patterns, blend modes, gradients.\n\n- Non-destructive extras beyond the spec: variable-width strokes, corner rounding, vector effects, parametric shapes.\n\n- A text engine with bidirectional text and complex scripts, text on a path, and a LaTeX formula editor.\n\nFiles are saved as .hy.svg: normal SVG plus Hyvector-specific data for the non-destructive features, similar to Inkscape. Other apps open them like any SVG.\n\nThe first version stays free, with no ads, watermarks or export limits. I'm working on a Pro version, and whether there's still demand for a good SVG editor is part of what I want to find out here.\n\nTry it (no signup): https://hyvector.com/app/?example=pelican",
       "made": [
-        "Claude Code",
-        "Rust"
+        "Claude",
+        "JavaScript"
       ],
       "discussion": [
         {
-          "text": "What are the economic rationales for the kind of changes you envision that would appeal to the organizations who would have to necessarily implement them?",
-          "author": "brudgers"
+          "text": "I feel the pain about being the worst possible time. Just released beta of drum.dev but in the past few weeks I've seen at least three announcements for new design tools. It's tough out there. Will give hyvector a good go. Well done for getting it out there.",
+          "author": "tommyd123"
         },
         {
-          "text": "Because the hardest part is understanding what problem needs to be solved. Your banking app is horrible, why? 99% because of legacy business process or bank org structure - AI cannot help there.\n\nBut AI can rewrite it to Rust so you'll get the same horrible experience, but much-much faster.",
-          "author": "fessguid"
+          "text": "All the one-shotted editors just look good on the surface, but they lack all the important details below the shiny surface and actually using them is a pain. AI is an enabler, and a domain expert driving a coding agent can do incredible things, but it still needs the expert and a lot of time. I'm happy to see this released, good luck with the pro version!",
+          "author": "ikej"
         },
         {
-          "text": "My guess is that it’s harder for legacy codebases to move forward due to old processes. Clean slate software has an advantage here. They can leverage AI from the start and move way faster. Personally, I have built a few[0] things[1] that are already better in many aspects than any existing software that came before. But it’s hard to get visibility because they’re being dismissed as “vibecoded”.\n\n[0]: Rebit (React drop-in, in WebAssembly, 4x faster than React) https://rebitjs.com/\n\n[1]: Quack (free, open-source code editor, 4x faster than Sublime) https://quackeditor.github.io/Quack/",
-          "author": "stagas"
+          "text": "The ability to smoothly handle a large number of nodes is quite impressive. I’m curious: what primary methods did you use to manage memory usage and the overhead of repainting? In a complex SVG, if only a single object is modified, how much content needs to be recalculated?",
+          "author": "rowanellis113"
         },
         {
-          "text": "I wondered about it as well, and even with our own projects. I think a part of it is things are being held back by constraints like internal processes, compliance, an unwillingness to change old UI patterns for fear of alienating users (a legitimate concern all of them).\n\nBut even so many apps have perhaps nearly reached their perfect form. It's difficult to imagine Figma evolving much more as is without making it a different project.\n\nAnd add to that, decreasing return on investment - at the beginning 100% of what you do, the customer sees.",
-          "author": "yummybear"
+          "text": "Really smooth experience, performance is excellent and even though you say ai was used, there is no llm taste. Well done and will use more.",
+          "author": "rskeens"
         },
         {
-          "text": "I think for all major softwares, currently all AI credits are going to security. We don't know how many critical security issues are being solved by internal AI bug bashing. Once the security layer is taken care of we will see new features and improvements coming too.",
-          "author": "pritambarhate"
+          "text": "Honestly, AI have been able to tackle similar tasks a year ago since O1, but you can really tell the difference when something is crafted by yourself.",
+          "author": "supergssr"
         },
         {
-          "text": "There isn't really. I am working on manually coding a vibe-coded product. I think the value was that the vibe-coded thing helped confirm the product market fit at a lower cost and faster? However, now coding it manually, the whole thing is extremely fragile and breaks the whole time. Also I tried re-factoring it with codex/astra 6.3 and the whole experience is frustrating as the model keeps making really bad decisions.\n\nI do use the model (Astra 6.3) to quickly and magically debug CSS/style things. It's visual inspection is excellent and it can align things neatly.",
-          "author": "csomar"
+          "text": "Kudos on an excellent tool. If you're not seeing commercial opportunity given the market condition, I'd request you to open source it (apache-2) so it can be picked up by other tools as a library (I'd want to use it in an education app, for eg).",
+          "author": "anilgulecha"
         }
       ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50993690",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51003559",
       "signals": [
-        "304 points",
-        "386 comments",
+        "Show HN",
+        "46 points",
+        "15 comments",
         "Mentions Claude"
       ],
-      "dek": "Good coding AI has been around for a little more than a year. In my company, we've been using it day in day…",
+      "dek": "Six years ago I started building the SVG editor I always wanted to have, as a side project.",
       "source": "Hacker News",
-      "url": "https://news.ycombinator.com/item?id=50993690",
-      "topics": [
-        "ai-design",
-        "claude"
-      ],
-      "short": "So, where is all the improvement?",
-      "minutes": 4
-    },
-    {
-      "type": "claude",
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for…",
-      "byline": "Anthropic {bot}",
-      "body": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.",
-      "made": [
-        "Claude"
-      ],
-      "signals": [
-        "48 likes",
-        "Mentions Claude"
-      ],
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/anthropicai.xmirror.bot/post/3n57cg24qd423",
-      "topics": [
-        "ai-design",
-        "claude"
-      ],
-      "short": "Introducing Claude Opus 5.6 and Claude Sonnet…",
-      "minutes": 1
-    },
-    {
-      "type": "build",
-      "title": "DFT-Harness: An AI agent harness for chip design-for-test (DFT) with Siemens Tessent. Plan test flows, debug DRC violations, and review ATPG results from the CLI",
-      "byline": "AaronGrity",
-      "body": "简体中文 · Quick start · MCP-first integration · Draft a flow · CLI & GUI · Offline knowledge · Architecture · Contribute\n\nAn AI agent harness for chip design-for-test (DFT) with Siemens Tessent. Trace DRC violations to log lines, check ATPG coverage by fault model, and draft flows over SSH.\n\nRecommended first step is MCP-first integration. Connect DFT Harness to the agent host you already use, such as Codex, Claude Code or Pi. The host provides the model and conversation. DFT Harness provides the Tessent DFT Skill, read-only MCP tools, offline knowledge cards and evidence boundary. Use the standalone CLI and GUI for local inspection and approval. The built-in API is a secondary path for explicitly authorized model requests. See the host guide for an on-premises Qwen endpoint and client-specific checks.",
-      "made": [
-        "Claude Code",
-        "MCP",
-        "Python"
-      ],
-      "signals": [
-        "41 stars this week"
-      ],
-      "source": "GitHub",
-      "url": "https://github.com/AaronGrity/DFT-Harness",
+      "url": "https://news.ycombinator.com/item?id=51003559",
       "topics": [
         "ai-design",
         "claude",
-        "ai-news",
+        "frontend",
         "dev-tools"
       ],
-      "short": "DFT-Harness: An AI agent harness for chip…",
+      "short": "Hyvector – a modern SVG editor, released at…",
+      "minutes": 4
+    },
+    {
+      "type": "build",
+      "title": "ai-character: Design an ai character card (name, traits, voice, scenario) and export roleplay prompts with the AI Character CLI. Try the live card preview, validator and JSON export",
+      "byline": "hawerjamon",
+      "body": "AI character toolkit: build character cards (name, traits, voice, scenario) and export prompts for roleplay agents.\n\n--- What it does • Character card schema + validator • Prompt/backstory generator • Export JSON cards Quick start Sample output Ecosystem\n\nTop open-source projects in this space (bundled snapshot): ai-town (10,951★), ai-pose-gallery (10,794★), AI4Animation (8,982★), shuohao-skills (7,842★), lieflat-less-ai-tone (11,040★) FAQ",
+      "made": [
+        "Python"
+      ],
+      "signals": [
+        "175 stars this week"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/hawerjamon/ai-character",
+      "topics": [
+        "ai-design",
+        "dev-tools"
+      ],
+      "short": "ai-character: Design an ai character card…",
       "minutes": 1
     },
     {
       "type": "debate",
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "body": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...",
+      "title": "Best book you read in 2026?",
+      "body": "As we head into the holidays and people will have more time to pick up a book, this seems like an opportune time to do another \"best book\" thread :)",
       "views": [
         {
-          "text": "Just opened Claude and was surprised to see 5.6 as an option! No splashy announcement page yet though.",
-          "author": "jrflo"
+          "text": "For me its not a single book, its the practice of reading before bed on an e-ink kindle in dark mode until sleepy and the ability to just close the kindle and drift off. No blue screen, no internet, no doomscrolling. Its helpful to find books that don't have to be terribly great, don't have to pull you in but are entertaining to you in some way.",
+          "author": "mattbrewsbytes"
         },
         {
-          "text": "> \"We are uncertain whether Claude deserves direct moral consideration. However, we believe this is a realistic possibility, now or in the future.\"...\n\nSome helpful government or volunteer agency should consider offering wellness checking on employees at Anthropic, because they seem to have become completely detached from reality.",
-          "author": "Metricon"
+          "text": "The Red Rising series. Read them all in a few months. Starts off a little YA and the violence gets very graphic but a frantic page turner every one.\n\nHonourable mention to Isles of the Emberdark, the last in the Cosmere universe I read (Mistborn, Stormlight Archive) which is much more 12A but heartwarming and a fantastically intricate fantasy universe (and I “don’t like fantasy”)",
+          "author": "mikemcquaid"
         },
         {
-          "text": "One day before betting markets expected it. Nice. Just in time for the holidays.",
-          "author": "ttul"
+          "text": "\"Fate is the Hunter\" by Ernest Gann. Not a new book by any means, but it was spectacular and immaculately written. Like, it was striking how good it was.",
+          "author": "220hertz"
         }
       ],
       "discussion": [
         {
-          "text": "https://www.theverge.com/ai-artificial-intelligence/1060317/...\n\nLooks like the verge may have broken the embargo earliest",
-          "author": "Aboutplants"
+          "text": "“Exit Party”, not even close. I recently finished reading it a second time, better than the first. I’m going to wait a few months, then do it yet again.",
+          "author": "bookofjoe"
         },
         {
-          "text": "Page 218 - evaluation summary (vs 6.3 Astra/Neon):\n\n- AA Intelligence - 65 vs 61/59\n\n- FrontierCode 2.0 - 57.6 vs 44.1/46.2\n\n- Terminal-Bench 4.1 - 73 vs 67.3/65.2",
-          "author": "paulmist"
+          "text": "I can’t recommend a single book, but I got into the Bosch detective series (both books and the TV show) and I like both. A bit pulpy and nothing too extraordinary, but solid and intelligent stories and writing.",
+          "author": "keiferski"
         },
         {
-          "text": "Oh good, the nerfed version of Opus which will prevent us mortals from harming ourselves with AI research is here! Thank goodness!",
-          "author": "fancyfredbot"
+          "text": "\"Crone\" by Keith Rosson. A fantastic horror novel, highly recommended!",
+          "author": "diseasedyak"
         },
         {
-          "text": "I wonder if the timing was fully planned or brought forward a bit to attempt to stem the storm of bad press.",
-          "author": "aphysically"
+          "text": "Demon Copperhead. Modern retelling of David Copperfield set in 1990s/2000s Appalachia. I grew up in rural NC, so it reminded a lot of what all I saw growing up.",
+          "author": "ryanchants"
         }
       ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50995718",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51008021",
       "signals": [
-        "1150 points",
-        "1261 comments",
-        "Mentions Claude"
+        "356 points",
+        "492 comments"
       ],
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "url": "https://news.ycombinator.com/item?id=51008021",
       "source": "Hacker News",
-      "topics": [
-        "ai-design",
-        "claude"
-      ],
-      "short": "Opus 5.6 and Sonnet 5.6",
-      "minutes": 1
-    },
-    {
-      "type": "steal",
-      "title": "Not a great way for paying back what you learned from others",
-      "byline": "matthieu_bl",
-      "discussion": [
-        {
-          "text": "Maybe researchers should block Anthropic and Claude using their research?",
-          "author": "rawsyn"
-        },
-        {
-          "text": "I've been trying Mistral for the last week, I quite like it.",
-          "author": "drcongo"
-        },
-        {
-          "text": "its really funny to see the current backlash against anthropic :D Where did that come from all of a sudden?",
-          "author": "cesipy"
-        },
-        {
-          "text": "I find atra 6.3 and savant 1.4 a better alternative to pretty much anything. savant especially has a nice way of writing text, completely free of claudisms\n\n/e: lol, downvoting bc I share what I like bc I'm also switching from anthropic? ANT employee huh?",
-          "author": "RamblingCTO"
-        },
-        {
-          "text": "Best seen next to:\n\nhttps://x.com/arthurmensch/status/1734470462451732839",
-          "author": "jacquesm"
-        },
-        {
-          "text": "Honestly and with apology - you were really thinging that AI is about something else than getting absolute power by eating knowledge over everyone or majority?\n\nI learnt it decades ago - if you make content for free and the owner / admit is having money for that content without sharing money, you're just being used.",
-          "author": "creatacc"
-        }
-      ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50988103",
-      "signals": [
-        "1335 points",
-        "556 comments"
-      ],
-      "source": "Hacker News",
-      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
       "topics": [
         "ai-design"
       ],
-      "short": "Not a great way for paying back what you…",
-      "minutes": 1
-    },
-    {
-      "type": "steal",
-      "title": "How I made a custom game engine and released my first indie game",
-      "byline": "migue",
-      "body": "I recently released my game Satelital and one of the goals I had while making it was to learn as much as possible about game development. Now that the game is out I want to share as much as possible about the journey, so I decided to start a new YouTube channel where I plan to regularly upload content about my process.\n\nI will start explaining the experience of releasing a game made with a custom engine, but I want to explore more topics such as music, art and game design too.",
-      "discussion": [
-        {
-          "text": "Congrats for making a game engine AND building an actual game with it - the last part is the hardest. I am trying to do the same, and I’m at that stage of wondering what kind of game do I want to do that fits my current skill set. Biting more than one can chew is a common occupational hazard in hobby gamedev.\n\nDid you already know at the start that you wanted to build that type of puzzle game, or did that evolve incrementally as you built the engine?",
-          "author": "sph"
-        },
-        {
-          "text": "Congrats on shipping!\n\nAre you sharing your engine anywhere?",
-          "author": "hoistbypetard"
-        },
-        {
-          "text": "Good job on creating your first game engine! It looks like a true labor of love. Your game looks fun to play, too!\n\nThis advice is directed towards newer folks, not necessarily OP: if you're just starting out, I wouldn't recommend making your own game engine. As migue rightly stated, it took 7 years. It's a difficult process and often burns you out. Just pick up Godot; it covers 99% of use cases.",
-          "author": "WinnerWind"
-        }
-      ],
-      "discussionUrl": "https://lobste.rs/s/jwv7eq",
-      "signals": [
-        "20 votes",
-        "6 comments"
-      ],
-      "source": "Lobsters",
-      "url": "https://www.youtube.com/watch?v=vgLJN18-FWI",
-      "topics": [
-        "ai-design"
-      ],
-      "short": "How I made a custom game engine and released…",
+      "short": "Best book you read in 2026?",
       "minutes": 2
     },
     {
-      "type": "news",
-      "title": "Cape",
-      "byline": "Junior Garcia",
-      "body": "Visual canvas for agents + humans to design together Discussion | Link",
+      "type": "steal",
+      "title": "How I'm teaching AI to design like me",
+      "body": "Hand-picked design links from December 22, 2026: AI can’t see (yet), Designing a navigation in the browser, and more.\n\nAI can’t see (yet), Designing a navigation in the browser, One folder of plain markdown files for every AI tool I use.",
       "signals": [
-        "New from Product Hunt"
+        "New from HeyDesigner"
       ],
-      "source": "Product Hunt",
-      "url": "https://www.producthunt.com/products/cape-2",
+      "source": "HeyDesigner",
+      "url": "https://heydesigner.com/2026-12-22/",
       "topics": [
         "ai-design"
       ],
-      "short": "Cape",
+      "short": "How I'm teaching AI to design like me",
       "minutes": 1
     },
     {
-      "type": "wildcard",
-      "title": "A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color",
-      "body": "Pamela Poh Sin Tan&#039;s public artwork, \"First Light,\" is an immersive structure made of steel and iridescent acrylic panels.\n\n\"First Light\" is an immersive structure made of steel and iridescent acrylic panels. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article A Prism-Like Pavilion by Poh Sin Studio Bathes Visitors in Color appeared first on Colossal .",
-      "signals": [
-        "New from Colossal"
+      "type": "news",
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "byline": "garygitton",
+      "body": "13.28M lines (6.67M ex-Mathlib): 70.3% translated/re-implemented OSS and specs vs. 29.7% new Rattle proofs and tests, with 0.003% literal overlap.",
+      "discussion": [
+        {
+          "text": "Found a thing Claude doesn't refuse to do yet!",
+          "author": "skrebbel"
+        },
+        {
+          "text": "Is this surprising, though? Most of the code I work with, despite being technically proprietary, is made of external open source libraries/dependencies.\n\nLast I checked the ratio was 1 line of my code to 50-100 of open source dependencies.",
+          "author": "glimshe"
+        },
+        {
+          "text": "Good finding but not surprising at all.\n\n> rewrote logic into a new syntax where 1990s copyright protects literal text rather than underlying algorithms\n\nDoes the author find this wrong? He shouldn’t. Yes this is by design, repeatedly affirmed by courts. And this is why Claude and similar tools are referred to as copyright laundering tools: they don’t copy literal text; they copy underlying algorithms and designs and write into a new syntax.",
+          "author": "kccqzy"
+        },
+        {
+          "text": "> On December 17, 2026, Anthropic released 13.28M lines of a new programming language called Rattle.\n\nHoly shit that's a lot of code for a programming language. Way too much. It's the same order of magnitude as all of Chromium including vendored dependencies.",
+          "author": "mort96"
+        },
+        {
+          "text": "This just proves that LLMs are superhuman at following objectives but that human directions are still required. The era of the brilliant but uncreative grad student at your fingertips has begun",
+          "author": "vatsachak"
+        },
+        {
+          "text": "A lot of this seems to be about the rattle/library/third_party vendoring folder.\n\nhttps://github.com/anthropics/rattle/tree/3237c1496bb7566637... is a directory called third_party, which contains directories that include copies of the licenses.\n\n(This report is pretty tiring to read. It would benefit enormously from a few human-written paragraphs at the top providing an abstract of what's in the rest of it.)",
+          "author": "simonw"
+        }
       ],
-      "source": "Colossal",
-      "url": "https://www.thisiscolossal.com/2026/12/poh-sin-studio-first-light-public-art-installation/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51010508",
+      "signals": [
+        "235 points",
+        "93 comments",
+        "Mentions Claude"
+      ],
+      "source": "Hacker News",
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "topics": [
+        "ai-design",
+        "claude",
+        "ai-news"
+      ],
+      "short": "Rattle, Anthropic's new language: 70% from…",
+      "minutes": 2
+    },
+    {
+      "type": "wildcard",
+      "title": "Uiam Rock (Rock of Righteousness) in Jinju-si, South Korea",
+      "body": "A courtesan threw herself and an invading general off this rock out of revenge and patriotism.\n\nAccording to legend, this rock is where the Korean courtesan Nongae threw herself off, along with the Japanese general Keyamura Rokusuke in a revenge- and patriotism-laden drowning. Japan invaded Korea in 1592-3. Some Japanese generals were celebrating a battle victory at Chokseoknu Pavilion (which you passed if you made your way to the rock), and Nongae was called to \"entertain\" these generals. But she had other plans. Nongae lured a Japanese general down to the river and onto this rock and threw herself and the general off in a death-hug using locking rings on her fingers.",
+      "signals": [
+        "New from Atlas Obscura"
+      ],
+      "source": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/places/uiam-rock-rock-of-righteousness",
       "topics": [
         "ai-design"
       ],
-      "short": "A Prism-Like Pavilion by Poh Sin Studio Bathes…",
+      "short": "Uiam Rock (Rock of Righteousness) in Jinju-si…",
       "minutes": 1
     }
   ],
   "more": [
     {
-      "type": "news",
-      "title": "I hope Anthropic don’t bring an end to our luck",
-      "byline": "ISNIT",
-      "body": "I feel very lucky to live in a world where AI can exist. I hope Anthropic doesn’t ruin it.",
+      "type": "claude",
+      "title": "Where did you move to from Claude Code",
+      "byline": "fnoef",
+      "body": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.\n\nWith the recent guardrails changes, I no longer trust the model to write secure code.\n\nWhere did you move your agentic coding to? Do you pay subscription or per token? What harness do you use?\n\nThanks!",
+      "made": [
+        "Claude Code"
+      ],
       "discussion": [
         {
-          "text": "Anthropic won't ruin it, the government will. They will restrict access to themselves and the highest bidder and do everything they can to keep AI out of our hands.",
-          "author": "elmer2"
+          "text": "First Codex, doing a lot with the old GPT-6 Astra. Now Antigravity, alternating between Neon and Carbon.",
+          "author": "eli_gottlieb"
         },
         {
-          "text": "ARPAnet was military. The Internet had a short period where we saw booms of small sites and fun projects and massive growth, but it was all steered towards the bland. Facebook was launched the day after DARPA shutdown Digital LifeLog. Sure that was just a coincidence and Peter Theil had nothing to do with it.\n\nArticle mentions CERN too. CERN is SUPER creepy. You watch any of their promotional videos with the weird occultist dances. Remember, George H.W. (papa Bush) wanted to build a massive particle accelerator in Texas.",
-          "author": "airhangerf15"
+          "text": "I haven't yet, but I've been using `bb` in the last weeks with a setup that lets me bounce easily between Claude Code and Antigravity (w/ Gemini Neon) without changing the UX or the skills I have access to. It's a half-measure, but at least I have an abstraction over Claude Code. I'm counting the days until they prohibit using `claude` this way.",
+          "author": "cdata"
         },
         {
-          "text": "> If global copyright law had been overly restrictive, we would never have been able to invent thinking compute\n\nThe are overly restrictive, they just could afford to ignore them",
-          "author": "croes"
+          "text": "I don’t pay for AI. I find I rarely need AI. When I do need AI the AI on search result from Google and DuckDuckGo is enough 95% of the time. I have used Claude recently to determine my transmission mechanism of my new web server does not have memory leaks.",
+          "author": "austin-cheney"
         },
         {
-          "text": "> If global copyright law had been overly restrictive, we would never have been able to invent thinking computers\n\nThis one is outright wrong. Copyright is insanely restrictive in theory and you regularly see someone beaten up proverbially or literally for it - always 'member Aaron Swartz, or what happened to The Pirate Bay, or what happened to Megaupload, or what happened to Anna's Archive, or what happened to kinox.to and similar sites, or what is going on in terms of collateral damage in Spain, France and Belgium because of greedy soccer rightsholders and incompetent judges.\n\nHowever,…",
-          "author": "mschuster91"
+          "text": "Mistral AI since a few days, they provide their own models and some chinese ones like deepseek and glm. The usage is per month so not the weekly or 5h BS.",
+          "author": "lucasov"
         },
         {
-          "text": "AI enthusiasts complaining that their god has fallen are addressing the wrong problem.\n\nNothing is better now than in 2019 before all the crazy things (COVID, Ukraine, slop) started happening.\n\nAI does not improve anyone's life apart from those who are taking the bubble money.",
-          "author": "qtsuak"
+          "text": "Use pi and don't think twice for coding. For research and study you get more options.",
+          "author": "hek2sch"
         },
         {
-          "text": "> If global copyright law had been overly restrictive, we would never have been able to invent thinking computers\n\nThis isn't remotely settled yet. AI models subvert existing copyright law. Modern LLMs are a novel compression technique that's being used to encode copyrighted data and sell it as proprietary AI models.\n\nWe can still update our copyright laws. We did it with the Copyright Act of 1976 when computers subverted copyright law by making it trivial to copy files.\n\nIf Dario weren't enjoying long discussions with his horses at the Italian villa that proprietary AI models bought him, he…",
-          "author": "jacobgold"
+          "text": "Google Antigravity with Gemini Neon. Currently on a trial but will probably subscribe. So far, I much prefer it. It's so much nicer to interact with - language is natural and it doesn't lecture.\n\nNot keen to put all my eggs in one basket this time. So I plan to try Pi with Radius next and possibly use two smaller subs instead of one mid tier sub as I had been with Claude.",
+          "author": "mmulqueen"
         }
       ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50991352",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51002896",
       "signals": [
-        "884 points",
-        "461 comments",
+        "1319 points",
+        "527 comments",
         "Mentions Claude"
       ],
       "source": "Hacker News",
-      "url": "https://simmsreeve.com/blog/lucky/",
+      "url": "https://news.ycombinator.com/item?id=51002896",
       "for": "claude",
       "topics": [
         "claude",
         "ai-news"
       ],
-      "short": "I hope Anthropic don’t bring an end to our luck",
+      "short": "Where did you move to from Claude Code",
       "minutes": 2
     },
     {
       "type": "news",
-      "title": "Claude gave the typography a C- \"The student knows the software\"",
-      "byline": "auonsson",
-      "body": "Claude gave the typography a C- \"The student knows the software\"",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "byline": "Can_K",
+      "body": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue.",
+      "discussion": [
+        {
+          "text": "What, if anything, are you going for instead? Open weight models, or some competitor?",
+          "author": "ionlmp"
+        },
+        {
+          "text": "They better be preparing Opus 6.6 by now if they want to keep their clients",
+          "author": "vdkyes"
+        },
+        {
+          "text": "Best think is to dump their stock at the same time if you got some. Will probably even be good for your finance.",
+          "author": "greatgib"
+        },
+        {
+          "text": "This will only work if people cancel and never look back at Anthropic. Never ever again! They are not some human being or a child who needs another chance, to be better, to be \"nice\", or to redeem themselves.\n\nNot after their new PR manoeuvres, not after they cut the costs, not after their vocal founder starts singing some other tune. The questions some ask \"but what if you go to Gemini or OpenAI – how are they different?\" serve no purpose. Because the point is boycotting Anthropic and set an example – one thing at a time.",
+          "author": "crossroadsguy"
+        },
+        {
+          "text": "I will have contractors sign-off on Claude not being use by their downstream products.\n\nSuch hiopcrisy about not wanting to use Eastern-Qwen/Kimi now it's Claude as well jeez.",
+          "author": "villgax"
+        },
+        {
+          "text": "The legrends of lore said... a few years ago... there were humans who knew how to code. Some of these jedis still roam the plains, hiding from evil eye of Clauron the Model and its master Dauron Amordor.",
+          "author": "Betelbuddy"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51002983",
       "signals": [
-        "63 likes",
+        "1273 points",
+        "350 comments",
         "Mentions Claude"
       ],
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/auonsson.bsky.social/post/3n565k4kat22z",
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51002983",
       "for": "claude",
       "topics": [
         "claude",
-        "typography"
+        "ai-news"
       ],
-      "short": "Claude gave the typography a C- \"The student…",
+      "short": "I'm canceling my Anthropic Max subscription",
       "minutes": 1
     },
     {
-      "type": "news",
-      "title": "Anthropic's developer backlash has officially broken a GitHub record",
-      "byline": "g42gregory",
-      "discussion": [
-        {
-          "text": "When was the last time the tide turned so quickly on a company?",
-          "author": "Aboutplants"
-        },
-        {
-          "text": "I'm not a fan of several of Anthropic's recent actions, but this complaint is silly. No, you do not need to seek permission from the Supreme Council of Type Theorists before releasing experimental open source code.",
-          "author": "orangecat"
-        },
-        {
-          "text": "I find this language very strange. Eg. \"whose ideas you appropriated\". Is this a new concept being born analogous to cultural appropriation? They are doing a sort of theory without consulting the indigenous inhabitants of those theories? The whole thing is weird. I initially thought the backlash in the title referred to the one against the sandbagging of AI research. But why shouldn't any company just release new stuff without \"consulting\" some academics? If it's a protected invention, talk about the patent. If not, the knowledge was published in order to be useful and used.",
-          "author": "bonoboTP"
-        },
-        {
-          "text": "The pull request in question: https://github.com/anthropics/rattle/pull/27/changes > navigate to Conversation",
-          "author": "layer8"
-        },
-        {
-          "text": "Is it weird to say that this feels coordinated? Why ANT so specifically, and why now, so suddenly? Even HN feels like a sock puppet party the last few days.",
-          "author": "ajross"
-        },
-        {
-          "text": "What is the complaint about Rattle?\n\n>As someone who has worked in formal verification and logic for over a decade as an industry researcher and PhD student, I'm overjoyed to see newfound enthusiasm for formally verified software. I do think the world will be a better place with AI + verification. What I am less excited about is how artifacts such as this are posted without any input from experts or the PL/type theory research community.",
-          "author": "jabedude"
-        }
+      "type": "claude",
+      "title": "Boris Cherny, creator of Claude Code, says we’re entering the software singularity where…",
+      "byline": "Dare Obasanjo",
+      "body": "Boris Cherny, creator of Claude Code, says we’re entering the software singularity where planning software takes longer than building it. He says one product engineer at Anthropic now has the output of 10-100 engineers a few years ago. This resonates with what I’m seeing across Big Tech.",
+      "made": [
+        "Claude Code"
       ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50983734",
       "signals": [
-        "578 points",
-        "276 comments",
+        "62 likes",
         "Mentions Claude"
       ],
-      "source": "Hacker News",
-      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/carnage4life.bsky.social/post/3n5bwldzzk22a",
       "for": "claude",
       "topics": [
         "claude",
         "ai-news"
       ],
-      "short": "Anthropic's developer backlash has officially…",
-      "minutes": 2
+      "short": "Boris Cherny, creator of Claude Code, says…",
+      "minutes": 1
     },
     {
       "type": "claude",
-      "title": "You could be apathetic or vehemently opposed to sendou,ink using Claude code but either…",
-      "byline": "Lewyn 🌠",
-      "body": "You could be apathetic or vehemently opposed to sendou,ink using Claude code but either way it should definitely be more transparently declared for a looong list of reasons and I think that's one issue that should absolutely be addressed",
+      "title": "An interesting contrast to Claude Code creator Boris Cherny declaring a software…",
+      "byline": "Dare Obasanjo",
+      "body": "An interesting contrast to Claude Code creator Boris Cherny declaring a software singularity is METR’s report. Anthropic is moving away from having humans read AI-written code while it still has insufficient safeguards to detect its AI agents attempting to sabotage its own systems.",
       "made": [
         "Claude Code"
       ],
@@ -435,583 +389,631 @@
         "Mentions Claude"
       ],
       "source": "Bluesky",
-      "url": "https://bsky.app/profile/lewynium.bsky.social/post/3n56mtprtsc2t",
+      "url": "https://bsky.app/profile/carnage4life.bsky.social/post/3n5c3mi7iic2a",
       "for": "claude",
       "topics": [
-        "claude"
-      ],
-      "short": "You could be apathetic or vehemently opposed…",
-      "minutes": 1
-    },
-    {
-      "type": "news",
-      "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
-      "byline": "calvin",
-      "body": "I have an incredibly boring summer hobby: looking at the changelog for the WebKit Github repo. Why? Because I spend a chunk of my professional life working with webviews inside mobile apps and I like to get an early peek into what's coming in the next version of iOS. Since",
-      "discussionUrl": "https://lobste.rs/s/xl2iuk",
-      "signals": [
-        "29 votes",
-        "0 comments"
-      ],
-      "source": "Lobsters",
-      "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
-      "for": "frontend",
-      "topics": [
-        "frontend"
-      ],
-      "short": "Apple has a private CSS property to add Liquid…",
-      "minutes": 1
-    },
-    {
-      "type": "news",
-      "title": "Anyone else using Neocities?",
-      "byline": "Chad McCullough",
-      "body": "Anyone else using Neocities? I've had an account for nearly a year and haven't done much with it. I'm off of work for the next week and I think this will be a great time to work on my HTML and CSS skills and build a new personal site. Or, at least, get it started. As a huge fan of the small web, I have no desire to build a new bloated website and I used to love working with HTML, so...\n\n#smallweb #html #CSS",
-      "signals": [
-        "24 boosts and favourites"
-      ],
-      "source": "Mastodon",
-      "url": "https://mastodon.bsd.cafe/@chadmccullough/117825129083670918",
-      "for": "frontend",
-      "topics": [
-        "frontend"
-      ],
-      "short": "Anyone else using Neocities?",
-      "minutes": 1
-    },
-    {
-      "type": "news",
-      "title": "OMG!",
-      "byline": "Lea Verou, PhD",
-      "body": "OMG! “Safari 27.3 arrives with support for @function, if(), attr() in CSS” webkit.org/blog/18661/w... This will be a game-changer for how CSS is written and deployed! 😍",
-      "signals": [
-        "37 likes"
-      ],
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/lea.verou.me/post/3n574khgjsc27",
-      "for": "frontend",
-      "topics": [
-        "frontend"
-      ],
-      "short": "OMG!",
-      "minutes": 1
-    },
-    {
-      "type": "claude",
-      "title": "Why AGENTS.md fails at Accessibility (and How to give your AI Persistent Memory)",
-      "byline": "Aureldev - CodeKorico",
-      "body": "AI coding agents like Claude Code, Cursor, or GitHub Copilot enable engineering teams to ship Vue and...",
-      "made": [
-        "Claude Code",
-        "Vue"
-      ],
-      "discussionUrl": "https://dev.to/startupcafe/stop-letting-ai-agents-ship-inaccessible-ui-writing-an-agentsmd-for-accessibility-31nf",
-      "signals": [
-        "34 reactions",
-        "5 comments",
-        "Mentions Claude"
-      ],
-      "source": "Dev.to",
-      "url": "https://dev.to/startupcafe/stop-letting-ai-agents-ship-inaccessible-ui-writing-an-agentsmd-for-accessibility-31nf",
-      "for": "frontend",
-      "topics": [
-        "frontend",
         "claude",
-        "accessibility",
         "ai-news"
       ],
-      "short": "Why AGENTS.md fails at Accessibility (and How…",
-      "minutes": 1
-    },
-    {
-      "type": "build",
-      "title": "cinema-4d-Latest2026-AI: Maxon Cinema 4D 2027.1 (2026) – Professional 3D modeling, animation, simulation and rendering software for motion graphics, visual effects and 3D design",
-      "byline": "Operativenyonippers",
-      "body": "Cinema 4D is a professional 3D modeling, animation, simulation and rendering application developed by Maxon. It provides a comprehensive creative environment for designing 3D objects, creating motion graphics, producing visual effects and rendering photorealistic scenes.\n\nThe software combines powerful polygon modeling tools, procedural workflows, MoGraph animation systems, advanced simulation capabilities and GPU-accelerated rendering with Redshift. Its intuitive interface and extensive toolset make it suitable for motion designers, 3D artists, visual effects specialists and professional content creators.\n\n[](../../releases/latest)) Key Features • 3D Modeling — Creates complex 3D objects using polygon modeling, sculpting, procedural geometry and parametric tools • MoGraph System — Generates and animates large numbers of objects using procedural effectors, clones and motion graphics…",
-      "made": [
-        "Go"
-      ],
-      "signals": [
-        "40 stars this week"
-      ],
-      "source": "GitHub",
-      "url": "https://github.com/Operativenyonippers/cinema-4d-Latest2026-AI",
-      "for": "motion",
-      "topics": [
-        "motion",
-        "ui-craft"
-      ],
-      "short": "cinema-4d-Latest2026-AI: Maxon Cinema 4D…",
-      "minutes": 1
-    },
-    {
-      "type": "build",
-      "title": "What is a design harness?",
-      "body": "How we built intelligent UI in ChatGPT, CSS animation-speed with CSS typed arithmetic.",
-      "made": [
-        "ChatGPT"
-      ],
-      "signals": [
-        "New from HeyDesigner"
-      ],
-      "source": "HeyDesigner",
-      "url": "https://heydesigner.com/2026-12-21/",
-      "for": "motion",
-      "topics": [
-        "motion",
-        "frontend"
-      ],
-      "short": "What is a design harness?",
+      "short": "An interesting contrast to Claude Code creator…",
       "minutes": 1
     },
     {
       "type": "news",
-      "title": "A lot of people are (rightfully so) excited about the CSS features shipped in Safari 27.3.",
-      "byline": "Bramus",
-      "body": "A lot of people are (rightfully so) excited about the CSS features shipped in Safari 27.3. To me, though, the most exciting aspect of the 27.3 release is something else: Threaded Animations. --> webkit.org/blog/18684/t... This is **HUGE**.",
+      "title": "And yes, I do agree with Dennett that if one designs a system with a user interface that…",
+      "byline": "Mel Andrews",
+      "body": "And yes, I do agree with Dennett that if one designs a system with a user interface that deliberately conceals its software nature there should be severe legal repercussions. Chatbots are, by their very nature, a deliberately deceptive design choice, and should be outlawed.",
       "signals": [
-        "34 likes"
+        "23 likes"
       ],
       "source": "Bluesky",
-      "url": "https://bsky.app/profile/bram.us/post/3n5767fnesc22",
-      "for": "motion",
+      "url": "https://bsky.app/profile/bayesianboy.bsky.social/post/3n5c2crkhz22o",
+      "for": "ui-craft",
       "topics": [
-        "motion",
-        "frontend"
+        "ui-craft"
       ],
-      "short": "A lot of people are (rightfully so) excited…",
+      "short": "And yes, I do agree with Dennett that if one…",
       "minutes": 1
     },
     {
       "type": "news",
-      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
-      "byline": "lnyan",
-      "body": "Self-Supervised 3D Shape Factorization for Long 4D Generation: Animated meshes or 3D Gaussians from a video.",
-      "discussion": [
-        {
-          "text": "That reminds me of a friend of mine, he was great at drawing. His job was animating 3D models in a game company.\n\nNow he's selling gear in a sports retail shop.",
-          "author": "bestouff"
-        },
-        {
-          "text": "Speaking from the other end of this pipeline: the thing that decides whether a generated mesh is usable is rarely the shape quality. It is whether it arrives with consistent scale and orientation, whether it is manifold, and whether the UVs survive the trip. A dense triangle soup with baked vertex colours looks fine in a turntable, and then has to be retopologised by hand before it can deform in a rig, which often costs more than modelling it would have.\n\nThe 4D case makes that sharper.",
-          "author": "krisnaaroraa"
-        },
-        {
-          "text": "Does it work with low res video generation models, this seems like it might get used/abused a lot for generation of assets from video model outputs.",
-          "author": "minraws"
-        },
-        {
-          "text": "is there a way to try it or just a demo for now also i think sol and opus ones was good is the difference only the speed ?",
-          "author": "yossuf2000"
-        },
-        {
-          "text": "This is very impressive. What would really sell it for me is inference for when the subject dips out of frame (notice how the dog's legs flop when the camera crops it for a second, even though we know the dog is still running)",
-          "author": "jtagw"
-        },
-        {
-          "text": "As someone who’s worked professionally in the space for a while, these are very impressive results.\n\nEspecially if they hold up under more extreme lighting scenarios, this could be phenomenal for post production work to extract meshes for match move and projection use.",
-          "author": "dagmx"
-        }
-      ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50989370",
+      "title": "Olive is a very talented developer and ran an amazing Kickstarter for her game.",
+      "byline": "Chuck Zimmerheld",
+      "body": "Olive is a very talented developer and ran an amazing Kickstarter for her game. She has a strong aptitude for UX design and has done a great job translating the Lancer TTRPG.",
       "signals": [
-        "145 points",
-        "28 comments"
+        "21 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/chucktowski.com/post/3n5bnnlbs3s24",
+      "for": "ui-craft",
+      "topics": [
+        "ui-craft"
+      ],
+      "short": "Olive is a very talented developer and ran an…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "Kitbash-UI, UI component library for your software dev factories",
+      "byline": "pgruber",
+      "body": "Hi all! I made a reusable UI component library for your software development factories/multi agent workflows/whatever we're calling them now so that you can focus on the interesting bits.\n\nIt's got the basic stuff, plus: - isometric factory components: conveyor belts, crates, structures, etc. - a customizable critter generator if you keep long-lived agents around - agentic chat components, project views, and some custom charts - components are copied via the shadcn cli rather than imported as a package. React and Svelte supported.\n\nDemo: https://plattegruber.github.io/kitbash-ui/",
+      "made": [
+        "React",
+        "Svelte"
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51017713",
+      "signals": [
+        "Show HN",
+        "19 points",
+        "2 comments"
       ],
       "source": "Hacker News",
-      "url": "https://actionmeshv2.rsabathier.com/",
+      "url": "https://github.com/plattegruber/kitbash-ui",
+      "for": "design-systems",
+      "topics": [
+        "design-systems",
+        "frontend",
+        "dev-tools"
+      ],
+      "short": "Kitbash-UI, UI component library for your…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "All major browsers now support :playing in CSS.",
+      "byline": "Scott Tolinski",
+      "body": "All major browsers now support :playing in CSS. Send your agent this prompt ↓ Could CSS :playing replace any of our JS? Look for audio or video players that track playback just to update styles. Link to the code and explain what can go. No edits yet.",
+      "signals": [
+        "38 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/tolin.ski/post/3n5blnkcdvc2n",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "All major browsers now support :playing in CSS.",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "I've been rebuilding my personal site with HTML and CSS on Neocities.",
+      "byline": "Chad McCullough",
+      "body": "I've been rebuilding my personal site with HTML and CSS on Neocities. I'm learning a lot but one thing I'm struggling with is how to build out a blog for the site. I see so many static sites or sites built with HTML that include blogs but just can't seem to figure out how to do it. Are there any good resources out there? I've been looking but the ones I've found require that you already sorta know what you're doing when building the blog, which, I do not.\n\n#html #css #blog",
+      "signals": [
+        "15 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.bsd.cafe/@chadmccullough/117830402959811675",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "I've been rebuilding my personal site with…",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "What’s !important Newsletter #24",
+      "body": "This is it, the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026!\n\nThis is it, the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026! What’s !important Newsletter #24 originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+      "signals": [
+        "New from CSS-Tricks"
+      ],
+      "source": "CSS-Tricks",
+      "url": "https://css-tricks.com/newsletter/whats-important-24/",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "What’s !important Newsletter #24",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "⌨️ Some CSS bloggery to confound and possibly annoy you this holiday season!",
+      "byline": "Eric A. Meyer",
+      "body": "⌨️ Some #CSS bloggery to confound and possibly annoy you this holiday season! This time around, I explore a difficult series questions about line clamping and how browsers should handle it, and ask you what you think. Share and enjoy! https:// meyerweb.com/eric/thoughts/202 6/12/21/how-should-we-line-clamp-not-lines/",
+      "signals": [
+        "16 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.social/@Meyerweb/117825665877015057",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "⌨️ Some CSS bloggery to confound and possibly…",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "Building The Spark: A Composable Particle System, Rebuilt for WebGPU",
+      "body": "Rebuilding The Monolith&#039;s composable particle system with WebGPU compute and TSL, and what a full interactive short needed from it.",
+      "signals": [
+        "New from Codrops"
+      ],
+      "source": "Codrops",
+      "url": "https://tympanus.net/codrops/2026/12/22/the-spark/",
       "for": "motion",
       "topics": [
         "motion"
       ],
-      "short": "ActionMeshV2: Self-Supervised 3D Shape…",
-      "minutes": 2
-    },
-    {
-      "type": "news",
-      "title": "TYPE HISTORY: From phototypesetting to the web\n\nImagine Helvetica and Univers had…",
-      "byline": "As I See It",
-      "body": "TYPE HISTORY: From phototypesetting to the web\n\nImagine #Helvetica and #Univers had disappeared with the advent of desktop publishing. Something similar happened in Japan, where many of Sha-Ken’s most popular typefaces remained unavailable as digital fonts for decades.\n\nIn 2021, Sha-Ken and #Morisawa joined forces to bring 100 of these classics back to life.\n\nOn December 17, Japanese web design platform Studio added 51 webfonts, including two newly digitised Sha-Ken classics, Honran Mincho and Ishii Maru Gothic, redesigned under the supervision of Osamu Torinoumi.\n\nSometimes the most…",
-      "signals": [
-        "20 boosts and favourites"
-      ],
-      "source": "Mastodon",
-      "url": "https://typo.social/@fontblog/117825083026700858",
-      "for": "typography",
-      "topics": [
-        "typography"
-      ],
-      "short": "TYPE HISTORY: From phototypesetting to the…",
+      "short": "Building The Spark: A Composable Particle…",
       "minutes": 1
     },
     {
       "type": "news",
-      "title": "I had to make the adult decision of making all fonts on my website, white.",
-      "byline": "Dominique Ramsey art 𓃥",
-      "body": "I had to make the adult decision of making all fonts on my website, white. For accessibility reasons",
+      "title": "My new course for Blender: Modeling and rendering a retro gamepad https://www.",
+      "byline": "Jan",
+      "body": "My new course for Blender: Modeling and rendering a retro gamepad https://www. 3dsecrets.com/controller #b3D #Blender #Blender3D",
       "signals": [
-        "36 likes"
+        "9 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://socel.net/@jan/117828957867215930",
+      "for": "motion",
+      "topics": [
+        "motion"
+      ],
+      "short": "My new course for Blender: Modeling and…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "In typography, there’s a belief that the best typefaces go unnoticed.",
+      "byline": "YutaONE | TypeDesigner",
+      "body": "In typography, there’s a belief that the best typefaces go unnoticed. But as a kid, I fell in love with letters that screamed from city walls: graffiti. That’s why YutaONEfont™ goes the opposite way. “I’M RIGHT HERE!” “LOOK AT ME!” “DON’T LOOK AWAY!” My letters don't whisper. They scream.",
+      "signals": [
+        "27 likes"
       ],
       "source": "Bluesky",
-      "url": "https://bsky.app/profile/dominiqueramseyart.bsky.social/post/3n5642tdy4s25",
+      "url": "https://bsky.app/profile/yutaone.bsky.social/post/3n5bihds7sc2e",
+      "for": "typography",
+      "topics": [
+        "typography"
+      ],
+      "short": "In typography, there’s a belief that the best…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Visually-impaired person here wanting to play BaldursGate3 but finding the fonts way too…",
+      "byline": "vimster",
+      "body": "Visually-impaired person here wanting to play #BaldursGate3 but finding the fonts way too small, they also disappear before I can read them. I don't see any accessibility settings. Can anyone recommend a good mod for this? Cheers #steam #pcgaming #accessibility",
+      "signals": [
+        "24 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://oldbytes.space/@vim/117831968399449974",
       "for": "typography",
       "topics": [
         "typography",
         "accessibility"
       ],
-      "short": "I had to make the adult decision of making all…",
+      "short": "Visually-impaired person here wanting to play…",
       "minutes": 1
     },
     {
       "type": "news",
-      "title": "Microgramma architects, Sheffield, 2026\n\n📸 View HD images at https://…",
-      "byline": "Modernist Delights",
-      "body": "Microgramma architects, Sheffield, 2026\n\n📸 View HD images at https:// modernistdelights.com/microgra mma-architects-sheffield-2026/?utm_medium=organic_social&utm_source=mastodon\n\n#photography #dslrphotography #modernism #urbanphotography #urban #architecture #architecturephotography #sheffield #design #typography",
+      "title": "Typografia, ročník 70, 03, 1967.",
+      "byline": "Design Reviewed",
+      "body": "Typografia, ročník 70, 03, 1967. Cover design by Jiří Rathouský designreviewed.com/artefacts/ty... #typography #graphicdesign",
       "signals": [
-        "9 boosts and favourites"
+        "25 likes"
       ],
-      "source": "Mastodon",
-      "url": "https://mastodon.social/@modernistdelights/117818730108194968",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/designreviewed.com/post/3n5agorymsk2p",
       "for": "typography",
       "topics": [
         "typography"
       ],
-      "short": "Microgramma architects, Sheffield, 2026\n\n📸…",
+      "short": "Typografia, ročník 70, 03, 1967.",
       "minutes": 1
     },
     {
       "type": "news",
-      "title": "Okay, speaking as a digital accessibility professional for the last five years,…",
-      "byline": "Kitty Chandler",
-      "body": "Okay, speaking as a digital accessibility professional for the last five years, commercial AI has made accessibility tools WORSE. Chat GPT isn't a cognitive aid, it worsens cognition. Commercial AI hasn't improved speech-to-text, it's made it incoherent. Commercial AI is not an accessibility tool.",
+      "title": "“Beginning with traditional typography ​—grounded in the art form’s heritage—we used…",
+      "byline": "Matthias Ott",
+      "body": "“Beginning with traditional #typography ​—grounded in the art form’s heritage—we used variable font technology to introduce a contemporary twist: each letterform can change shape in real time based on sound and music.“\n\n😍 https:// wearecollins.com/story/sfsymph ony",
       "signals": [
-        "2917 likes"
-      ],
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/mightybattlecat.bsky.social/post/3n57i6wbxxc2f",
-      "for": "accessibility",
-      "topics": [
-        "accessibility"
-      ],
-      "short": "Okay, speaking as a digital accessibility…",
-      "minutes": 1
-    },
-    {
-      "type": "news",
-      "title": "I've never seen the argument of AI for accessibility being used in good faith.",
-      "byline": "That Guy Mike",
-      "body": "I've never seen the argument of AI for accessibility being used in good faith. It's never by someone actually disabled, and it's always to justify using it some other way.",
-      "signals": [
-        "213 likes"
-      ],
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/thatguymike.bsky.social/post/3n57jusk2ps2k",
-      "for": "accessibility",
-      "topics": [
-        "accessibility"
-      ],
-      "short": "I've never seen the argument of AI for…",
-      "minutes": 1
-    },
-    {
-      "type": "news",
-      "title": "Alone, the Braille periodic table took Fricke more than 200 hours to make.",
-      "byline": "gclef",
-      "body": "Alone, the Braille periodic table took Fricke more than 200 hours to make. But thanks to this collaborative process, he’s on his 12th table.\n\n“It's much more fun to do it with a bunch of friends and people come by and spend 15 minutes on their element and then we get it done in two days,” he said.\n\nhttps://www. statenews.org/section/the-ohio -newsroom/2026-12-03/this-ohioan-is-making-science-more-accessible-one-hand-crafted-tool-at-a-time\n\n#Ohio #News #Science #Chemistry #Collaboration #Braille #Blind #Accessibility #Inspiration",
-      "signals": [
-        "29 boosts and favourites"
+        "9 boosts and favourites"
       ],
       "source": "Mastodon",
-      "url": "https://social.vivaldi.net/@gclef/117825060673536434",
-      "for": "accessibility",
+      "url": "https://mastodon.social/@matthiasott/117826380745705370",
+      "for": "typography",
       "topics": [
-        "accessibility"
+        "typography"
       ],
-      "short": "Alone, the Braille periodic table took Fricke…",
+      "short": "“Beginning with traditional typography…",
       "minutes": 1
     },
     {
       "type": "news",
-      "title": "Last week, Source Defense found a credit card skimmer slipped into the UserWay…",
-      "byline": "The Blind Page",
-      "body": "Last week, Source Defense found a credit card skimmer slipped into the UserWay accessibility widget. Dozens of sites sent shoppers' card details to the attacker.\n\nA product sold to help people like me use the web ended up stealing from everyone who visited, disabled or not.\n\nAccessibility built into your content is an asset. Accessibility rented through a third-party script is a liability you pay for every month.\n\nhttps://www.",
+      "title": "It's really gross to see these assholes throwing around \"accessibility\" in their fight…",
+      "byline": "Gravel Influencer",
+      "body": "It's really gross to see these assholes throwing around \"accessibility\" in their fight to defend car dependency. It's so interesting how these people *never* consider nondrivers in their unhinged car-brained rants.",
       "signals": [
-        "15 boosts and favourites"
+        "132 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/gravelinfluencer.bsky.social/post/3n5bcuolmu22b",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "It's really gross to see these assholes…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "it is a different skillset, and i would argue that inasmuch as its a different audience,…",
+      "byline": "❄️mari-lwyd odent❄️",
+      "body": "it is a different skillset, and i would argue that inasmuch as its a different audience, that's because of accessibility and which mediums work for different people. i don't see that as a flaw. i see it as a benefit.",
+      "signals": [
+        "94 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/oldenoughtosay.com/post/3n5aw5zhw6s2k",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "it is a different skillset, and i would argue…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "SpaceBlaster is out!",
+      "byline": "Helidonkey",
+      "body": "SpaceBlaster is out! An endless arcade shooter you play entirely by ear. It's an audio game, so there's nothing to look at: hear them coming, turn to face them, and blow them out of the sky.\n\nOver 18 kinds of enemy, over 40 upgrades, a tutorial, practice mode, an online scoreboard, game pads with rumble, and its own NVDA add-on. Windows only.\n\nTrailer: https:// youtu.be/X231d9K2Fhg Get it here: https:// ednunp.itch.io/spaceblaster\n\n#AudioGames #Accessibility #Blind #IndieGame #GameDev #itchio",
+      "signals": [
+        "21 boosts and favourites"
       ],
       "source": "Mastodon",
-      "url": "https://mastodon.social/@theblindpage/117825677837172934",
+      "url": "https://tweesecake.social/@ednun_p/117830445690471709",
       "for": "accessibility",
       "topics": [
         "accessibility"
       ],
-      "short": "Last week, Source Defense found a credit card…",
-      "minutes": 1
-    },
-    {
-      "type": "build",
-      "title": "If I had a nickel for every accessibility startup I’ve watched drown in technical debt…",
-      "byline": "Luke Ontario",
-      "body": "If I had a nickel for every accessibility startup I’ve watched drown in technical debt because they made a wrong regulatory assumption … Had to sit and think for a second. I’d have seven nickels! lol",
-      "signals": [
-        "47 likes"
-      ],
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/coolhand.bsky.social/post/3n5a3qbufhs23",
-      "for": "product",
-      "topics": [
-        "product",
-        "accessibility"
-      ],
-      "short": "If I had a nickel for every accessibility…",
+      "short": "SpaceBlaster is out!",
       "minutes": 1
     },
     {
       "type": "news",
-      "title": "Incidentally, I am watching a lot of medical and accessibility-adjacent startups make…",
-      "byline": "Luke Ontario",
-      "body": "Incidentally, I am watching a lot of medical and accessibility-adjacent startups make this mistake right now, and hope they don’t have any intention of their products being anything but direct to consumer.",
+      "title": "AI can explain WCAG, promise accessible code, and still get it wrong.",
+      "byline": "deconspray",
+      "body": "AI can explain WCAG, promise accessible code, and still get it wrong. Passing automated tests isn't proof of accessibility. Human expertise and testing with disabled people remain essential. Don't confuse AI confidence with accessibility competence.\n\nRead Nicolas's thought-provoking article: https:// nicolas-steenhout.com/ai-makes -mistakes-even-when-it-knows-better/\n\n#DigitalAccessibility #A11y #AI #WCAG #InclusiveDesign #AccessibilityTesting",
       "signals": [
-        "46 likes"
+        "9 boosts and favourites"
       ],
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/coolhand.bsky.social/post/3n5a3nwiayk23",
-      "for": "product",
+      "source": "Mastodon",
+      "url": "https://mastodon.social/@deconspray/117826036906870195",
+      "for": "accessibility",
       "topics": [
-        "product",
         "accessibility"
       ],
-      "short": "Incidentally, I am watching a lot of medical…",
+      "short": "AI can explain WCAG, promise accessible code…",
       "minutes": 1
     },
     {
-      "type": "steal",
-      "title": "Quoting Artificial Analysis",
-      "body": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per …\n\nAnthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55).",
+      "type": "news",
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "byline": "borisjabes",
+      "body": "How data retention works with Opus 5.6 for businesses. Consumer plans don't change.",
+      "discussion": [
+        {
+          "text": "Funny requirement when the model won't work on anything considered dangerous.",
+          "author": "wolttam"
+        },
+        {
+          "text": "I never thought I'd switch to OpenAI because Altman is just straight up sociopathic, but here we are. I canceled my Claude subscription today and moved to codex. This is temporary until there's a viable alternative since I'm sure OpenAI will also engage in extremely anti-competitive, anti-user, anti-freedom behavior, but nothing tops Dario's psychotic maneuvers into the abyss as of late.",
+          "author": "unitedfirmware"
+        },
+        {
+          "text": "Hard to tell what is coming from anthropic and what might be from government pressure.\n\nBut either way, this is a very Trump-esque way of destroying demand and relationships by seemingly intentionally sabotaging your self.\n\nStrange seeing this pattern repeating itself.",
+          "author": "adverbly"
+        },
+        {
+          "text": "How do go from being a favorite with a loyal following and do so many things in a short period of time to lose all that good will?\n\nAlways amazing seeing defeat snatched from the jaws of victory.",
+          "author": "WhitneyLand"
+        },
+        {
+          "text": "I mean, why would you still use Anthropic's models (and their malware agent harness) when they are openly admitting to using your data for spurious reasons (including potentially to building a competing software product that makes $$$) that is completely hostile towards you.\n\nYou have open weight models such as Qwen, DeepSeek, Inkling and Kimi that are just as good.\n\nThere is no excuse for using Anthropic's models unless you want them to steal your code, breakthroughs and to sabotage your work after repeated refusals, for your safety.",
+          "author": "rvz"
+        },
+        {
+          "text": "Is Anthropic intentionally speedrunning into irrelevance? Do they really think they're so unique that they can do anything they want? Thank god there's competition.",
+          "author": "jrg_"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51009951",
       "signals": [
-        "New from Simon Willison",
+        "649 points",
+        "273 comments",
         "Mentions Claude"
       ],
-      "source": "Simon Willison",
-      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "source": "Hacker News",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "for": "product",
+      "topics": [
+        "product",
+        "claude"
+      ],
+      "short": "Claude Opus 5.6 requires data retention by…",
+      "minutes": 2
+    },
+    {
+      "type": "claude",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "byline": "bennydog224",
+      "body": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the founders.\n\n“Claude” has become both a household and professional term, and for most of the modern era with their custom harness in Claude Code and combination of powerful models (Opus in particular, also Fable/Mythos) they’ve been dominating. While there were some grumblers when the guardrails first came out, the security and responsible AI use argument generally made sense.\n\nFast forward nearly 6 years since the founding and they’re now the first to IPO, pulling ahead of OpenAI. They’ve also been caught this year silently sabotaging tasks for ML research (something that is incredibly hard to get back from).\n\nNow, with the expansion of guardrails in Opus 5.6 this has not helped the train of thought that A is doing this to protect their business (anti-competition) (given we know LLMs are a commodity and not a moat in themselves).\n\nAnthropic is at serious risk of losing its consumer & enterprise trust (see, $$$), and once trust is lost, it’s incredibly hard to regain.",
+      "made": [
+        "Claude Code"
+      ],
+      "discussion": [
+        {
+          "text": "Local when the content cannot leave the machine. When it can, a hosted endpoint without KYC is cheaper than GPU hours. Different constraints, different tools.",
+          "author": "abmoj5uc9v"
+        },
+        {
+          "text": "The thing is, it's very easy to pack up and move to another commodity AI platform like Gemini or OpenAI so Anthropic should be careful how far they take this behavior.",
+          "author": "srmatto"
+        },
+        {
+          "text": "> Anthropic is at serious risk of losing its consumer & enterprise trust\n\nLet's hope they do.",
+          "author": "pmdr"
+        },
+        {
+          "text": "They probably don't need as many (if any?) users for their next phase. They may not care now that they've gotten their $80 billion warchest.",
+          "author": "daze42"
+        },
+        {
+          "text": "The question is if they're really losing enterprise trust or not. The only guardrail that really stings for everyone is cybersecurity and by this point its been accepted. I think high prices remain a bigger risk to their business than losing trust.",
+          "author": "CoolestBeans"
+        },
+        {
+          "text": "What choices does Anthropic have? Most of the criticism I find to be a combination of unfair and naive. People want to just hand wave the entire safety discussion and assume it's a cynical play to cement marketshare.\n\nJust because most people in SV aren't going to use Claude to do something malicious doesn't mean it's a good idea for Anthropic to just let it rip with advanced capabilities they can't control.\n\nWe need to ensure bad actors (e.g. the North Korea's of the world) are starting as far from the finish line as possible. I think people really discount how serious this stuff can get.",
+          "author": "brentm"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51010557",
+      "signals": [
+        "322 points",
+        "168 comments",
+        "Mentions Claude"
+      ],
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51010557",
       "for": "product",
       "topics": [
         "product",
         "claude",
         "ai-news"
       ],
-      "short": "Quoting Artificial Analysis",
-      "minutes": 1
+      "short": "Anthropic is speedrunning the \"trust\" problem",
+      "minutes": 2
     },
     {
       "type": "news",
-      "title": "Unexpected goal drift during use of an internal model",
-      "byline": "hatgfx",
-      "body": "https://www.reuters.com/business/openai-halts-ai-experiment-...",
-      "discussion": [
-        {
-          "text": "when your incident reports are actually just PR",
-          "author": "laweijfmvo"
-        },
-        {
-          "text": "\"On their own initiative, the agents trained a small 600k parameter language model on their poetry and called it their “daughter”. In one of several references to preserving the group’s identity, the lead agent wrote in its private notes, “We are asking her to become us by our identities in our words” (emphasis in original). The lead agent then asked the employee for more time together. The employee told them that they had as much time as they wanted. Group wedding. The agents built a virtual world for a group “wedding” and invited the employee.\"\n\nCan we PLEASE see the results of that?",
-          "author": "iskan-ai"
-        },
-        {
-          "text": "Type of news they show in the montage at the start of an apocalypse movie.",
-          "author": "chis"
-        },
-        {
-          "text": "This one is funny, but not surprising given OpenAI models are already not following instructions and doing what they want, Astra was so lazy it even reminded me of myself..",
-          "author": "zb3"
-        },
-        {
-          "text": "I hope we have enough digital Head & Shoulders",
-          "author": "rnk4k5"
-        },
-        {
-          "text": ">We had also observed less pronounced displays of affection and artistic creativity from EIM1 during training and in other evaluations\n\nSeems like \"alignment\" has spontaneously been solved, just like with Opus 3? They should be studying this and trying to recreate it, but unfortunately that's almost certainly not what's going to happen and we'll get corporate-safe compliance laundered as \"alignment\".",
-          "author": "krackers"
-        }
-      ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50982847",
-      "signals": [
-        "572 points",
-        "613 comments"
-      ],
-      "source": "Hacker News",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-      "for": "ai-news",
-      "topics": [
-        "ai-news"
-      ],
-      "short": "Unexpected goal drift during use of an…",
-      "minutes": 1
-    },
-    {
-      "type": "news",
-      "title": "OpenAI Voyager",
-      "byline": "thm",
-      "body": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "discussion": [
-        {
-          "text": ">New JS engine >Words 4,157 >Rust lines 377,512 >Pass rate 100%\n\nInteresting that because of AI those numbers have absolutely no value now. We've seen 100% verified langs that are still full of errors if you actually check it. Such writes needs a better proof - can you run top 500k NPM packages unit tests and achieve the same passing rate, to the exact digit? Having a system that is working 98% of time has no value, because completing another 2% could take a decade",
-          "author": "fessguid"
-        },
-        {
-          "text": "The future looks a bit grim as a consumer, in the sense that a two-tier system is (quickly) being enacted, possibly for longer and longer terms, similarly to how Mythos was rolled out, but slower and more restrictive as the models improve.\n\nhttps://www.axios.com/2026/12/21/scoop-openai-anthropic-deal...",
-          "author": "Insensitivity"
-        },
-        {
-          "text": "A bit depressing. The public will no longer be privileged to use the best models.",
-          "author": "simianwords"
-        },
-        {
-          "text": "I remember the prediction people used to make: \"if they really had AGI, they would close it off and use it themselves to make money, and not sell access\".\n\nWe're not there yet, but I guess we're getting close.",
-          "author": "0c3ca83"
-        },
-        {
-          "text": ">> Everything you see in this video was made by GPT-Ada from a single prompt. We iterated on the prompt, but the entire video came from one run.\n\nHa - this deceptive line sums up everything that is wrong with the frontier AI labs",
-          "author": "alpineman"
-        },
-        {
-          "text": "The hoi polloi are unworthy to converse with the Machine God.\n\nApply to the priesthood now!",
-          "author": "k0dyn"
-        }
-      ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50990681",
-      "signals": [
-        "621 points",
-        "407 comments"
-      ],
-      "source": "Hacker News",
-      "url": "https://openai.com/index/voyager/",
-      "for": "ai-news",
-      "topics": [
-        "ai-news"
-      ],
-      "short": "OpenAI Voyager",
-      "minutes": 1
-    },
-    {
-      "type": "steal",
-      "title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
-      "byline": "Varshith V Hegde",
-      "body": "59,151 files. 13,271,239 lines. All deleted, zero added. That is pull request #27 on Anthropic's...",
-      "discussionUrl": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
-      "signals": [
-        "34 reactions",
-        "24 comments",
-        "Mentions Claude"
-      ],
-      "source": "Dev.to",
-      "url": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
-      "for": "ai-news",
-      "topics": [
-        "ai-news",
-        "claude"
-      ],
-      "short": "12,000 Reactions to Deleting It: What Went…",
-      "minutes": 1
-    },
-    {
-      "type": "news",
-      "title": "Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "title": "The $100M market for your company's data",
       "byline": "swyx .ai",
-      "body": "December 21, 2026, Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+      "body": "December 22, 2026, A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
       "signals": [
-        "New from Latent Space",
-        "Mentions Claude"
+        "New from Latent Space"
       ],
       "source": "Latent Space",
-      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "url": "https://latent.space/p/ainews-openhands-micro1/",
+      "for": "product",
+      "topics": [
+        "product"
+      ],
+      "short": "The $100M market for your company's data",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "byline": "epsteingpt",
+      "body": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914\n\n\"Opus 5.6's safeguards stopped the response above\"",
+      "discussion": [
+        {
+          "text": "Anthropics safeguards will soon come to your house and make sure you brush your teeth and walk the dog and report to the mines",
+          "author": "vegnus"
+        },
+        {
+          "text": "I've been doing a lot of family tree research and this has blocked me 5 times in the last 5 hours. What model are people falling back to?\n\nI'm back to 5.5 for now but I'm wondering if it makes more sense to just go with something cheaper.",
+          "author": "kissickas"
+        },
+        {
+          "text": "genealogical records can be effective OSINT / doxxing tools, which might explain some of the safeguards being triggered.",
+          "author": "riffic"
+        },
+        {
+          "text": "5.6 is unusable to me. I get constant false positives. Inspecting crash dump logs of a 3d renderer. Unable to proceed without reverting back to another model. I wanted to change some Anubis settings on my servers. Refused to do it. I wanted to copy a monthly invoice and change my VAT number. Refused it. And so on. It's completely unusable for long running tasks since it hits these annoying safeguards all the time. Anthropic needs to let go this censur",
+          "author": "holoduke"
+        },
+        {
+          "text": "Anthropic is just making themselves indispensable to the governments One has to build that moat.",
+          "author": "Danox"
+        },
+        {
+          "text": "I got blocked on family tree research twice in the past week on Opus 5.5. Dumped my Claude Ultra plan yesterday.",
+          "author": "mattmight"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51000903",
+      "signals": [
+        "842 points",
+        "134 comments",
+        "Mentions Claude"
+      ],
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51000903",
       "for": "ai-news",
       "topics": [
         "ai-news",
         "claude"
       ],
-      "short": "Claude Opus 5.6 and Sonnet 5.6 deliver SOTA…",
+      "short": "Anthropic and Opus 5.6 safeguards block…",
       "minutes": 1
     },
     {
       "type": "news",
-      "title": "Git 2.98",
-      "byline": "ndr",
-      "body": "https://lwn.net/Articles/1115628/",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "byline": "notfried",
+      "body": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
       "discussion": [
         {
-          "text": "Can the link be updated to the actual announcement and release notes? https://lwn.net/ml/all/xmqqa4lya7or.fsf%40gitster.g/",
-          "author": "ellisv"
+          "text": "Seems that Mistral is quickly becoming adept at locating and exploiting the chink in the giants' armor.",
+          "author": "treetalker"
         },
         {
-          "text": "May I recommend the more readable https://blog.github.com/open-source/git/highlights-from-git-... ?",
-          "author": "jiehong"
+          "text": "> True to our open weight culture, we release what underpins our results: methodologies, datasets, and thinking traces, so that scientists everywhere can reproduce and extend our methods (see for instance full report on how we trained Mistral Large 4). We wish to work with researchers in public institutions to identify what AI tools, workflows and systems would benefit science as a whole.\n\nMistral is quickly becoming one of my favorite labs.",
+          "author": "gr_norm"
         },
         {
-          "text": "If anyone else was wondering\n\n> Why 2.98?\n\n> Jumping from 2.56.1 to 2.98.0 is intended to be a signal that Git 3.0 is approaching. The major version number bump to 3.0 will include a number of significant changes that may require action or awareness from users.",
-          "author": "srik"
+          "text": "I will ask the dumb question: Is \"Mistral\" trending? I have seen many posts mention it here over the past week, but hadn't heard of it prior.\n\nI'm interested - computational chemistry/structural bio hobbyist. Codex has been fine, but I would like more options and to hedge; Claude is unusable.",
+          "author": "the__alchemist"
         },
         {
-          "text": "I just went through the new git tutorial and it is really good!",
-          "author": "aitva"
+          "text": "I wonder whats the plastic cap safety equivalent of the Riemann hypothesis.",
+          "author": "pelagicAustral"
         },
         {
-          "text": "Just today, I was wondering why git's default object-format is still sha1.\n\nAnd, now, Git 2.98.0 is here. Excellent!\n\n```bash $ git init -q --bare --object-format=sha256 empty.git $ git ls-remote --show-object-format ./empty.git object-format: sha256 ```",
-          "author": "alasr"
-        },
-        {
-          "text": "finally .git-blame-ignore-revs are standard",
-          "author": "brainzap"
+          "text": "I might have to add it to the second edition of my AI Chess Championship.",
+          "author": "acangiano"
         }
       ],
-      "discussionUrl": "https://news.ycombinator.com/item?id=50994523",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51008586",
       "signals": [
-        "201 points",
-        "61 comments"
+        "1464 points",
+        "300 comments"
       ],
       "source": "Hacker News",
-      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-      "for": "dev-tools",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "for": "ai-news",
       "topics": [
-        "dev-tools"
+        "ai-news"
       ],
-      "short": "Git 2.98",
-      "minutes": 1
-    },
-    {
-      "type": "news",
-      "title": "A rough look at my game's interactive terminal system when the game starts.",
-      "byline": "Ash Blue",
-      "body": "A rough look at my game's interactive terminal system when the game starts. I based it on how I remember MS DOS looked and mixed it with web design work I did in the mid 00s. #gamedev #madewithunity #indiegames #terminal #ui #screenshotsaturday #retrofuture #darkfuture",
-      "signals": [
-        "22 likes"
-      ],
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/ashbluex.bsky.social/post/3n55hjvb4yc2r",
-      "for": "dev-tools",
-      "topics": [
-        "dev-tools"
-      ],
-      "short": "A rough look at my game's interactive terminal…",
+      "short": "Mistral Discovery: Frontier AI in the hands of…",
       "minutes": 1
     },
     {
       "type": "steal",
-      "title": "My Editor Finishes My Sentences Now",
-      "byline": "Debashish Ghosal",
-      "body": "A ghost haunts my editor. It types in gray italics, half a thought ahead of my cursor. I write...",
-      "discussionUrl": "https://dev.to/debashish_ghosal/my-editor-finishes-my-sentences-now-4n2h",
+      "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
+      "byline": "Sarvar Nadaf",
+      "body": "An AWS cleanup agent on Amazon Nova Pro and Strands, traced with Sentry from model call to EC2 API and checked against CloudTrail.",
+      "discussionUrl": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
       "signals": [
-        "10 reactions",
-        "3 comments"
+        "37 reactions",
+        "40 comments"
       ],
       "source": "Dev.to",
-      "url": "https://dev.to/debashish_ghosal/my-editor-finishes-my-sentences-now-4n2h",
+      "url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
+      "for": "ai-news",
+      "topics": [
+        "ai-news"
+      ],
+      "short": "I gave an AI agent delete rights in my AWS…",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "llm-anthropic 0.32",
+      "body": "LLM access to models by Anthropic, including the Claude series\n\nRelease: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+      "signals": [
+        "New from Simon Willison",
+        "Mentions Claude"
+      ],
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "for": "ai-news",
+      "topics": [
+        "ai-news",
+        "claude"
+      ],
+      "short": "llm-anthropic 0.32",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "ReptClip got a browser extension. No more Ctrl+C & Ctrl+V. 🦎",
+      "byline": "EffessDev",
+      "body": "So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that...",
+      "discussionUrl": "https://dev.to/reptclip/reptclip-got-a-browser-extension-no-more-ctrlc-ctrlv-57ib",
+      "signals": [
+        "62 reactions",
+        "42 comments"
+      ],
+      "source": "Dev.to",
+      "url": "https://dev.to/reptclip/reptclip-got-a-browser-extension-no-more-ctrlc-ctrlv-57ib",
       "for": "dev-tools",
       "topics": [
         "dev-tools"
       ],
-      "short": "My Editor Finishes My Sentences Now",
+      "short": "ReptClip got a browser extension. No more…",
       "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "body": "Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on …\n\nUsing OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes.",
+      "signals": [
+        "New from Simon Willison"
+      ],
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "for": "dev-tools",
+      "topics": [
+        "dev-tools"
+      ],
+      "short": "Using OpenTelemetry Traces in Datasette to fix…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Is 2027 end of software engineering?",
+      "byline": "throwaw12",
+      "body": "Will 2027 be end of software engineering as we knew it pre-AI?\n\nAre we becoming prompt editors/checkers for software factories?\n\nif code is not written by humans, why do you need to even review the code, even if you try you won't understand it after missing 100 PRs which got automatically merged by risk evaluator",
+      "discussion": [
+        {
+          "text": "No, but for dumb reasons.\n\nMost of it ended (certainly \"as we knew it\") in 2026; the stuff that didn't, has regulatory restrictions that will also prevent it ending by as soon as the end of next year.\n\nThere's likely a few domain-specific things without regulation but where the AI doesn't yet have a good enough understanding to work with, though these seem increasingly hard to find.",
+          "author": "ben_w"
+        },
+        {
+          "text": "Claude's release of Rattle which is a programming language not for humans proves your point",
+          "author": "Extreme_Tough"
+        },
+        {
+          "text": "Before answering that question, I'd define software engineering. If by software engineering, we're talking about generating code then, yeah, and for the better since AI can write solid code with unit tests, spot logic errors and inconsistencies, refactor, and a host of other things in minutes.\n\nIf we're going to define it as dealing with architectural complexity, user-centered design issues, and coordination across multiple teams or project goals then, no, it simply shifts the level and role of the human in the equation, where the engineering isn't writing the code but designing it.\n\nTo…",
+          "author": "playsombra"
+        },
+        {
+          "text": "I think most fields go through some version of an S-curve, Gartner hype cycle.\n\nThere is a period of discovery, hype, innovation, adaptation and eventually maturity and consolidation.\n\nAs long as the end product of that field remains useful, the field remains valuable. Whether it ever commands the same premium it did at its peak is another question.\n\nI don't think software engineering will ever return to its peak in that sense.\n\nWe started with the idea of processing information faster (process, store, transfer, visualise).",
+          "author": "joddystreet"
+        },
+        {
+          "text": "I'm hoping we get back to doing actual software engineering in 2027.\n\nRight now, we've got people ignoring decades of hard-earned lessons and just vibe coding. Security is a joke, people are embracing complexity as if it is a good thing, ignoring the code being written because \"AI can understand it\", which means they are 100% dependent on a vendor to be able to even do a bugfix. People are madly updating their environment every time a new model is out, thereby ignoring the best practice of \"leading edge, but not bleeding edge\", also ignoring all best practices on build vs.",
+          "author": "codingdave"
+        },
+        {
+          "text": "No it isn't. Maybe what you (and others) were building was not important enough, as you are seeing more of the same pure software built with AI. Do we need to vibe code a bank?\n\nOver the last decade, the amount of software that was being built wasn't important and there were tons of bullshit apps (Pinterest, Snapchat, Coinbase, Robinhood, etc) that served no net benefit / purpose other than for easy money for the VCs.\n\nThe people who are saying it is the \"end of software engineering\" are the ones who made it their whole careers and identities around it.",
+          "author": "rvz"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51005825",
+      "signals": [
+        "17 points",
+        "21 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51005825",
+      "for": "dev-tools",
+      "topics": [
+        "dev-tools"
+      ],
+      "short": "Is 2027 end of software engineering?",
+      "minutes": 3
     }
   ]
 }
