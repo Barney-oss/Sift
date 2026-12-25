@@ -1,0 +1,867 @@
+{
+  "edition": 37,
+  "date": "2026-12-25",
+  "dateLabel": "Friday 25 Dec",
+  "minutes": 13,
+  "generatedAt": "2026-12-25T08:09:59.386Z",
+  "topicList": [
+    {
+      "id": "ai-design",
+      "label": "AI design tools"
+    },
+    {
+      "id": "claude",
+      "label": "Built with Claude"
+    },
+    {
+      "id": "ux-research",
+      "label": "UX research"
+    },
+    {
+      "id": "ui-craft",
+      "label": "UI craft"
+    },
+    {
+      "id": "design-systems",
+      "label": "Design systems"
+    },
+    {
+      "id": "frontend",
+      "label": "Front-end"
+    },
+    {
+      "id": "motion",
+      "label": "Motion and 3D"
+    },
+    {
+      "id": "typography",
+      "label": "Typography"
+    },
+    {
+      "id": "accessibility",
+      "label": "Accessibility"
+    },
+    {
+      "id": "product",
+      "label": "Product and startups"
+    },
+    {
+      "id": "ai-news",
+      "label": "AI news"
+    },
+    {
+      "id": "dev-tools",
+      "label": "Dev tools"
+    }
+  ],
+  "stories": [
+    {
+      "type": "claude",
+      "title": "亜希たん、Claude Code 2.1.353、もう入れた？ MCPサーバーから届くスキルが正式版に。 あと、Bashツールで find に -prune と -delete…",
+      "byline": "akiᶫᵒᵛᵉ◡̈♡ﾞ",
+      "body": "亜希たん、Claude Code 2.1.353、もう入れた？ MCPサーバーから届くスキルが正式版に。 あと、Bashツールで find に -prune と -delete を両方つけると、除外したはずのフォルダのファイルまで消えるバグが直った。そういうコマンドは拒否されるようになったよ（macOS / Linux）。 こんな感じで、亜希たん勉強して！ #Claude #AIエンジニアリング",
+      "made": [
+        "Claude Code",
+        "MCP"
+      ],
+      "signals": [
+        "17 likes",
+        "Mentions Claude"
+      ],
+      "dek": "亜希たん、Claude Code 2.1.353、もう入れた？ MCPサーバーから届くスキルが正式版に。 あと、Bashツールで find に -prune と -delete…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/aki.blue/post/3n5f3gg4bjz2p",
+      "topics": [
+        "ai-design",
+        "claude"
+      ],
+      "short": "亜希たん、Claude Code 2.1.353、もう入れた？…",
+      "minutes": 1
+    },
+    {
+      "type": "claude",
+      "title": "Wikimile: Pokémon Go for Wikipedia",
+      "byline": "eric_khun",
+      "body": "Hey HN! I've been working for the past 2 months on Wikimile. It takes Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk to the place!\n\nIt started in Tokyo: I kept walking around and realizing later that I'd passed places with great stories without knowing. It's been really fun to work on, and I'm learning a bit more about Taipei (where I live now). One guy collected 32 cards while visiting Tokyo. He told me he loved it because it let him see the unusual parts of the city more than the mainstream stuffs, and sometimes there's a fun card with a fact you wouldn't expect.\n\nBuilt with MapLibre + Protomaps (thanks brandon!) and using it in many place in the app (including the packet ;) ) . Spent a good amount of time on the onboarding: if you have an iPhone, check out https://wikimile.com/i/eric . It uses an iOS App Clip, so you open your first card before downloading anything ( App Clips are underrated )! Android is an APK for now, Google Play is still reviewing it (I have google play testing if you prefer, just get into the waitlist).\n\nNow the fun part I did to get users: The iOS version got released the same week I was heading to Phuket for the EDC music festival. Figured people traveling there could be my first users, so I added a hidden festival mode that uses the same card and steps mechanism, but with the artists performing at the festival. I built a better map of the festival and threw in some hidden side quests.\n\nI think I was doing something completely unimaginable last year: since you catch an artist within 50m of their stages, locations of them had to be accurate, and the festival changes its layout every year. I asked Claude to check satellite images and the previous years' plans to map it as accurately as possible. Then I made sure the map and the locations of everything could be updated server side, so I could ask Claude to fix things while I was at the festival. ended up with 535 ravers using it over the weekend! They danced 6.44 million steps, caught 1,400+ artist cards across 122 of the 129 sets! One guy caught 42 of the 43 sets on Sunday, he just spent the festival running between stages.\n\nI'm not entirely sure where it's going, and I'm thinking about splitting the app in two. Would love your feedbacks!\n\nI'm at eric@wikimile.com",
+      "made": [
+        "Claude"
+      ],
+      "discussion": [
+        {
+          "text": "love your idea... think this could catch on and seems fun",
+          "author": "montakaoh"
+        },
+        {
+          "text": "I always thought that the Ingress genre had so much potential and Pokémon Go kind of botched it, for me at least. You might have stumbled upon something really cool, sounds like you still need to dial it in though. Manual/AI curation sounds like the right direction over straight up Wikipedia articles. Festivals are niche but maybe that's your thing. Afaik the original inspiration for Pokémon was bug collecting. Maybe there's something to steal from that line of thinking. And I guess you'd want some gameplay elements beyond pure collecting or leaderboards.\n\nExcited to see where it goes!",
+          "author": "c7b"
+        },
+        {
+          "text": "I signed up a few days ago and thought it was such a genius idea! Pokemon go kinda sucked imo because there was nothing novel about being in a different place when traveling",
+          "author": "baby"
+        },
+        {
+          "text": "I would love to use an app like this where the company designed it so they don;t need any data on my location to ever go to or be stored on their servers for an unspecific period of time (per the Privacy Policy).",
+          "author": "setfacl"
+        },
+        {
+          "text": "Cool project! Definitely \"gamifies\" that nearby functionality on the browser and smartphone app Wikipedia https://en.wikipedia.org/wiki/Wikipedia:Nearby\n\nReminds me of those Wikipedia projects that turns Wikipedia pages into a collectable card packs to be opened.",
+          "author": "erictleung"
+        },
+        {
+          "text": "YES. i am so glad somebody has finally done this.",
+          "author": "0gs"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51034656",
+      "signals": [
+        "Show HN",
+        "75 points",
+        "23 comments",
+        "Mentions Claude"
+      ],
+      "source": "Hacker News",
+      "url": "https://wikimile.com/",
+      "topics": [
+        "ai-design",
+        "claude",
+        "product"
+      ],
+      "short": "Wikimile: Pokémon Go for Wikipedia",
+      "minutes": 4
+    },
+    {
+      "type": "build",
+      "title": "AI-ShortVideo-Generator-PC: AI Shorts Generator is an AI-powered tool designed to automatically create short-form videos for platforms like YouTube Shorts, TikTok, and Instagram Reels. It helps users generate engaging videos with captions, visuals, and audio using simple inputs and minimal editing",
+      "byline": "mhaikalxg-cyber",
+      "body": "🎬 AI Shorts Generator From a Simple Prompt to a Complete Animated Short\n\nCreate entertaining short cartoons and animated stories without manually building every scene.\n\nGet the latest available version and explore the creative possibilities.",
+      "signals": [
+        "81 stars this week"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/mhaikalxg-cyber/AI-ShortVideo-Generator-PC",
+      "topics": [
+        "ai-design"
+      ],
+      "short": "AI-ShortVideo-Generator-PC: AI Shorts…",
+      "minutes": 1
+    },
+    {
+      "type": "claude",
+      "title": "taste-test: The best design skills for Claude Code and Codex in one library: Impeccable, Taste Skill, Hallmark, frontend-design, Emil Kowalski, HyperFrames, and small gems. Run the ones that fit your brief side by side and pick blind",
+      "byline": "dylantarre",
+      "body": "Taste Test The best design skills for coding agents, in one place.\n\nDesign skills from Anthropic, OpenAI, Google, Vercel, HeyGen, GreenSock, Remotion, and LottieFiles sit next to ones by Paul Bakaus, Emil Kowalski, Addy Osmani, Jakub Krehel, and Meng To, plus small projects with a few dozen stars that deserve far more. Every one was read, scored, and pinned. Tell your agent what you're designing, and Taste Test runs the ones that fit side by side, so you pick by eye instead of by star count.\n\n[](https://github.com/dylantarre/taste-test/stargazers) [](#install) [](#install) [](https://github.com/dylantarre/taste-test/actions/workflows/check.yml) [](LICENSE)",
+      "made": [
+        "Claude Code",
+        "Python"
+      ],
+      "signals": [
+        "25 stars this week",
+        "Mentions Claude"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/dylantarre/taste-test",
+      "topics": [
+        "ai-design",
+        "claude",
+        "frontend",
+        "ai-news"
+      ],
+      "short": "taste-test: The best design skills for Claude…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "Resol-ui-motion-sound-skill: Resolui, an AI skill that turns any silent UI/product/motion video into soft, frame-synced, fully synthesized sound design. Interview → analyze → event sheet → render → master → verify",
+      "byline": "Aymendjmax",
+      "body": "Soft, frame-synced sound design for any silent video — as an AI skill.\n\nEnglish · العربية · Español · Français · Deutsch · Português (BR) · Русский · 简体中文 · 日本語 · 한국어 · Türkçe · हिन्दी · Bahasa Indonesia\n\nResolui teaches an AI to do what a sound designer does: understand a brand from its frames, ask what the sound should *feel* like, write a frame-accurate event sheet, synthesize every sound from scratch (no samples, no licensing), measure the result and deliver the video with sound. • 🎬 Reads the picture — motion peaks, scenes and identity from any silent UI / product / motion video. • 🗣️ Asks for a feeling, not a spec — “like turning a new, perfect gear” is enough. • 🎹 Synthesizes everything — soft detents, glass bells, air whooshes, warm depth; one key, overlapping tails. • 📏 Measures before it delivers — LUFS, true-peak, spectrum and sync offsets, verified. 🎧 Hear the difference",
+      "made": [
+        "Python"
+      ],
+      "signals": [
+        "53 stars this week"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/Aymendjmax/Resol-ui-motion-sound-skill",
+      "topics": [
+        "ai-design"
+      ],
+      "short": "Resol-ui-motion-sound-skill: Resolui, an AI…",
+      "minutes": 1
+    },
+    {
+      "type": "debate",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "body": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire...",
+      "views": [
+        {
+          "text": "Dutch language source, use your favourite translation service",
+          "author": "jeroenhd"
+        },
+        {
+          "text": "Something the Reuters article doesn't state is that besides not being allowed to sell these things anymore, the court also:\n\n> prohibits Meta Ireland, with immediate effect, from processing or further processing—including, for the avoidance of doubt, the training of an AI model—any image and/or sound material captured using Meta glasses that can be traced back to natural persons residing in the Netherlands, for as long as there is no valid legal basis for such processing as referred to in…",
+          "author": "jeroenhd"
+        },
+        {
+          "text": "> The Amsterdam District Court also barred Meta from processing recordings of people living in the Netherlands or using them to train artificial intelligence models",
+          "author": "altairprime"
+        }
+      ],
+      "discussion": [
+        {
+          "text": "And some context to clarify: Offlimits and The Firewall are a Dutch organisations, so this article is about a Dutch judge banning the sale in the Netherlands. That said, the ruling was based on EU privacy laws, so this may have repercussions across the EU.",
+          "author": "Vinnl"
+        },
+        {
+          "text": "I don't really understand why cameras in glasses cause so much outrage, when there's cameras everywhere and people accept that as perfectly normal.\n\nWhen anything vaguely interesting happens anywhere, a dozen smartphones are pointing at it within seconds. Then there's all the security cameras, traffic cameras, drones, and more.",
+          "author": "bluescrn"
+        },
+        {
+          "text": "Something the Reuters article doesn't state is that besides not being allowed to sell these things anymore, the court also:\n\n> prohibits Meta Ireland, with immediate effect, from processing or further processing—including, for the avoidance of doubt, the training of an AI model—any image and/or sound material captured using Meta glasses that can be traced back to natural persons residing in the Netherlands, for as long as there is no valid legal basis for such processing as referred to in Article 6 of the GDPR or Article 9 of the GDPR\n\nThe sales ban starts 18 January, but the data processing…",
+          "author": "jeroenhd"
+        },
+        {
+          "text": "One of the complainants is The Firewall, an organisation combining journalism and law to put checks on Big Tech. So here's a first-party source: https://www.thefirewall.eu/en/articles/offlimits-en-the-fire...",
+          "author": "Vinnl"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51036098",
+      "signals": [
+        "795 points",
+        "1066 comments"
+      ],
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "source": "Hacker News",
+      "topics": [
+        "ai-design"
+      ],
+      "short": "Dutch court orders Meta to halt sales of smart…",
+      "minutes": 2
+    },
+    {
+      "type": "steal",
+      "title": "It can be good for figuring out how to perform complex tasks, but we already had good…",
+      "byline": "A Very Shitty Wizard",
+      "body": "It can be good for figuring out how to perform complex tasks, but we already had good search engines and communities for that, and then we destroyed them. They weren't perfect, but they were still probably better for us than whatever I'm doing with Claude Code now.",
+      "signals": [
+        "42 likes",
+        "Mentions Claude"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/contiguouskittycat.bsky.social/post/3n5fb5zd7bk2g",
+      "topics": [
+        "ai-design",
+        "claude"
+      ],
+      "short": "It can be good for figuring out how to perform…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Sound Generation in ChatGPT and Codex",
+      "byline": "Shivam👾",
+      "body": "Generate realistic sound for games, videos and animations Discussion | Link",
+      "signals": [
+        "New from Product Hunt"
+      ],
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/openai-o3-mini",
+      "topics": [
+        "ai-design",
+        "motion"
+      ],
+      "short": "Sound Generation in ChatGPT and Codex",
+      "minutes": 1
+    },
+    {
+      "type": "wildcard",
+      "title": "Pinaffo &#038; Pluvinage Transform a Chapel into a Transmission Hub of Air and Color",
+      "body": "A row of seven synchronized automata installations by Pinaffo & Pluvinage swing long, bi-color sheets of silk through the air.\n\nA row of seven synchronized automata installations swing long, bi-color sheets of silk through the air. Do stories and artists like this matter to you? Become a Colossal Member today and support independent arts publishing for as little as $7 per month. The article Pinaffo & Pluvinage Transform a Chapel into a Transmission Hub of Air and Color appeared first on Colossal .",
+      "signals": [
+        "New from Colossal"
+      ],
+      "source": "Colossal",
+      "url": "https://www.thisiscolossal.com/2026/12/pinaffo-pluvinage-fanion-locomotion-kinetic-installation/",
+      "topics": [
+        "ai-design"
+      ],
+      "short": "Pinaffo &#038; Pluvinage Transform a Chapel…",
+      "minutes": 1
+    }
+  ],
+  "more": [
+    {
+      "type": "claude",
+      "title": "i'm not saying i believe anthropic's agents are gonna go rogue, but that the cult of…",
+      "byline": "Eniko Fox",
+      "body": "i'm not saying i believe anthropic's agents are gonna go rogue, but that the cult of true machine god believers *would* build the entire company on a giant pile of AI agents, and this fits their horrible leaked claude code and a company over relying on agents melting down is a distinct possibility",
+      "made": [
+        "Claude Code"
+      ],
+      "signals": [
+        "84 likes",
+        "Mentions Claude"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/enikofox.com/post/3n5fz3wjahc2x",
+      "for": "claude",
+      "topics": [
+        "claude",
+        "ai-news"
+      ],
+      "short": "i'm not saying i believe anthropic's agents…",
+      "minutes": 1
+    },
+    {
+      "type": "claude",
+      "title": "An example of the absurdity of alignment issues with LLMs is that I have Claude Code get…",
+      "byline": "Dare Obasanjo",
+      "body": "An example of the absurdity of alignment issues with LLMs is that I have Claude Code get code reviews from Codex for my wardrobe tracking app. Claude is supposed to get Codex’s approval before asking for mine. Now I have to figure out how to detect Claude simply lying about Codex approving.",
+      "made": [
+        "Claude Code"
+      ],
+      "signals": [
+        "39 likes",
+        "Mentions Claude"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/carnage4life.bsky.social/post/3n5gz2pgues27",
+      "for": "claude",
+      "topics": [
+        "claude",
+        "ai-news"
+      ],
+      "short": "An example of the absurdity of alignment…",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "datasette-export-database 0.3a3",
+      "body": "Export a copy of a mutable SQLite database on demand\n\nRelease: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+      "signals": [
+        "New from Simon Willison",
+        "Mentions Claude"
+      ],
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "for": "claude",
+      "topics": [
+        "claude"
+      ],
+      "short": "datasette-export-database 0.3a3",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "byline": "swyx .ai",
+      "body": "December 23, 2026, How three labs supervise the agents helping build their next models.",
+      "signals": [
+        "New from Latent Space",
+        "Mentions Claude"
+      ],
+      "source": "Latent Space",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "for": "claude",
+      "topics": [
+        "claude",
+        "ai-news"
+      ],
+      "short": "Agent Oversight at OpenAI (EIM-1), Anthropic…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Survey results: Would you go back to a pre-LLM world/industry?",
+      "byline": "jaredcwhite",
+      "body": "I surveyed nearly 1500 developers to ask if they",
+      "discussion": [
+        {
+          "text": "I have mixed feelings on this.\n\nI'm a programmer - and I've mostly enjoyed what I do for over 25 years, but the last year or so, I've just been caring less and less about work code. Partially because I've come to see through how fake all the work \"relationships\" are, partly because at least some of that work is (imo) bullshit: customer analytics, for example. Part is because I've seen how everyone else there, including the CEO, have just gone full turbo-robo with code, which honestly makes me care very little for the code.\n\nI dipped my toes in to use claude to do PR reviews on my code before…",
+          "author": "davydm"
+        },
+        {
+          "text": "> Would you go back to a pre-LLM world/industry?\n\n1000% I would if I could. I miss crafting code and the state of flow.\n\nI use LLMs extensively for work, the productivity gains are too significant not to take advantage of when everyone else is. There is no point in trying to unilaterally avoid using them, but post-2025 LLMs have made me significantly less happy doing the job.\n\nI still code by hand for non-work projects to avoid the worst impacts of cognitive offloading.\n\nAnd even when using LLMs I still feel lucky and privileged to do this worse version of my old job, for however long it…",
+          "author": "georgemcbay"
+        },
+        {
+          "text": "I would go back to pre-smart phone. It feels to me like smart phones were the pathway for a lot of negative outcomes like social media, spreading of misinformation, online gambling, etc.\n\nSMS on a dumb phone feels like a baseline I would be willing to give up the modern conveniences of smart phones for.\n\nAnd that doesn't even talk about the monumental negative impact of these on children.",
+          "author": "jmathai"
+        },
+        {
+          "text": "My life was just fine pre-llm.\n\nNowadays i live in a world where code is being vomited out daily in incredible quantity, and we have essentially lost control of it.\n\nMost of my colleagues have llm write the code and llm write the tests as well. People are still in control, but only apparently, only on paper.\n\nI’m being pushed to use LLMs for infrastructure work (terraform code and stuff). So basically the llm shits out the code and somehow I’m responsible for it. Yeah I review the code. But in infrastructure work you have to be extra-careful, more than with code.",
+          "author": "znpy"
+        },
+        {
+          "text": "Prior to LLM usage, I used to tell people its a great time to be in software. So much progress has been made over the years, tooling is amazing, frameworks are stable, you can roll your own pretty easily. Cybersec was always \"someone elses problem\" at the end of the day.\n\nCorporate software, still sucks but thats a people/process problem that I dont have to care about.\n\nWage suppression was really the only continual thorn in the side of software engineers via insourced/outsourced labor. Scrum sucks too. But its manageable.\n\nNow?!!!",
+          "author": "BatchJob"
+        },
+        {
+          "text": "Ok, I'll be the contrarian voice in this thread: Absolutely not.\n\nAs a programmer, I'm still in the stages of grief like many people. However, that's easily offset by seeing non-programmer friends and family members use their computers to create software for their specific needs. They aren't just content consumers any more, and they're not throwing their slop at you.",
+          "author": "xscott"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51039867",
+      "signals": [
+        "16 points",
+        "10 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://cassidoo.co/post/pre-llm-world-survey/",
+      "for": "ux-research",
+      "topics": [
+        "ux-research",
+        "ai-news"
+      ],
+      "short": "Survey results: Would you go back to a pre-LLM…",
+      "minutes": 3
+    },
+    {
+      "type": "news",
+      "title": "(girl who just spent over an hour writing up custom css to disable the discord custom…",
+      "byline": "Corvimae",
+      "body": "(girl who just spent over an hour writing up custom css to disable the discord custom typing indicators voice) i'm so normal",
+      "signals": [
+        "37 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/corvimae.com/post/3n5ep3xxtbs2m",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "(girl who just spent over an hour writing up…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "i'm no vibe-coding javascript-slinging web designer, but it seems to me that it should…",
+      "byline": "julia 🌋",
+      "body": "i'm no vibe-coding javascript-slinging web designer, but it seems to me that it should be easy to design a webapp that doesn't show me students' deadnames when i go to input grades. like, yinz managed the correct name in every other online system i interact with so i know you're capable.",
+      "signals": [
+        "28 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/hypv.bsky.social/post/3n5fzhw4xp227",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "i'm no vibe-coding javascript-slinging web…",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "10 Best Design-to-Code Tools for Developers I Compared",
+      "byline": "Dev Stack Hub",
+      "body": "Turning a Figma design into a working frontend shouldn't require you to rebuild every button, every...",
+      "discussionUrl": "https://dev.to/devstackhub/10-best-design-to-code-tools-for-developers-i-compared-1pp1",
+      "signals": [
+        "24 reactions",
+        "6 comments"
+      ],
+      "source": "Dev.to",
+      "url": "https://dev.to/devstackhub/10-best-design-to-code-tools-for-developers-i-compared-1pp1",
+      "for": "frontend",
+      "topics": [
+        "frontend",
+        "ai-design"
+      ],
+      "short": "10 Best Design-to-Code Tools for Developers I…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Rendering HTML with SXML and GNU Guile (2015)",
+      "byline": "FedericoSchonborn",
+      "discussion": [
+        {
+          "text": "I use this approach for my blog's views (heavily inspired from reading this post years ago).\n\nOne of the most interesting things about Scheme, for me, is the idea that I can avoid using a template language -- I've used so many over the years and they are often nerfed to make them more \"safe\" (i.e. can't just call functions without creating helpers) or they are CPU hogs on busy sites.\n\nEven fast templating languages, like JSP and PHP have unpleasant syntax because they are string interpolation and not tree manipulation.\n\nBeing able to use quasiquoting in SXML means my HTML generation looks…",
+          "author": "insom"
+        },
+        {
+          "text": "Bit unrelated, but what would be a good resource to learn Guile for a mid-level software engineer? I know about car and cdr from years of Elisp interactions, I know basics of programming, even GC so most of the books start off really boring. Something that comes with problem solving with gradual ramp up, maybe, with some gentle guidance on what docs to refer? Is there something like rustlings? SICP in scheme was... brutal, I no longer have the time and attention span to work out their problems.",
+          "author": "e3bc54b2"
+        },
+        {
+          "text": "i have seen a few lisp s-exp to xml/html schemes over the years. how they deal with attributes is the key differentiator between all of them. the technique used by this post is one i have not seen before. i think it is clever.",
+          "author": "drudru"
+        }
+      ],
+      "discussionUrl": "https://lobste.rs/s/re3mmm",
+      "signals": [
+        "13 votes",
+        "4 comments"
+      ],
+      "source": "Lobsters",
+      "url": "https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "Rendering HTML with SXML and GNU Guile (2015)",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Today's ThreeJS PR: Parallax Occlusion Mapping (POM) for cheap 3D depth (that interacts…",
+      "byline": "Ben Houston",
+      "body": "Today's #ThreeJS PR: Parallax Occlusion Mapping (POM) for cheap 3D depth (that interacts with other objects!) via height maps on low poly surfaces. https:// github.com/mrdoob/three.js/pul l/36134",
+      "signals": [
+        "22 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.gamedev.place/@BenHouston3D/117837339423485032",
+      "for": "motion",
+      "topics": [
+        "motion"
+      ],
+      "short": "Today's ThreeJS PR: Parallax Occlusion Mapping…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "byline": "mektrik",
+      "body": "Walk along 5.3 km of the Berlin Wall as it was in June 1984. I rebuilt it in 3D, with the graffiti where it was. It also names the people who died there and shows where some of the pieces went.",
+      "discussion": [
+        {
+          "text": "After walking for a while and looking at some of the original photographs, the art has been simplified and it loses meaning that way. The intent is there. Why not project the photographs on the wall where it is possible?\n\nFor example https://mackgrenfell.com/berlin-wall#13016\n\nAnd: https://www.bild.bundesarchiv.de/dba/de/search/?query=Bild+2...\n\nStill amazing.",
+          "author": "Stitch4223"
+        },
+        {
+          "text": "This is fucking brilliant. The sort of thing that accumulating and curating lots of information with AI could actually good for. Really fantastic work.",
+          "author": "noduerme"
+        },
+        {
+          "text": "Personal graffiti written 4 decades ago is now commodified, ingested by an algorithm and spewed back at us to scroll through. When I walk through Berlin, or in general any monument standing there to remind us of the atrocities that took place in our continent, I'm left with a long mix of emotions to process. Dread, awe, fear for the future and appreciation of the past. I start thinking of human resilience and the stories of people trying to scrape by, demanding a better future.",
+          "author": "sedictious"
+        },
+        {
+          "text": "Unfortunately even after 40 years since the Berlin wall fell...shit went south and still isn't really great since. Worse, AfD seems to have great influences on Eastern Germany now too.",
+          "author": "stevefan1999"
+        },
+        {
+          "text": "It is missing so much and the reconstructions of the graffiti are questionable. I really wanted to like this. Almost every reference photo had so much more character in the graffiti, and often much more graffiti entirely.",
+          "author": "adzm"
+        },
+        {
+          "text": "- Scrolling the wall, zooming it in and out is jittery, e.g. around corners ( https://mackgrenfell.com/berlin-wall#9214 ).\n\n- The paving stone is z-fighting ( https://mackgrenfell.com/berlin-wall#10720 )\n\n- The browser's navigation is broken.",
+          "author": "orphea"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51035998",
+      "signals": [
+        "Show HN",
+        "257 points",
+        "91 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://mackgrenfell.com/berlin-wall",
+      "for": "motion",
+      "topics": [
+        "motion"
+      ],
+      "short": "I rebuilt 5.3 km of the Berlin Wall in 3D…",
+      "minutes": 2
+    },
+    {
+      "type": "news",
+      "title": "An assortment of typography from ten mid century Christmas cards.",
+      "byline": "Present & Correct",
+      "body": "An assortment of typography from ten mid century Christmas cards. www.instagram.com/p/DhVkTwrpaJp/ Found/scanned/sold",
+      "signals": [
+        "107 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/presentcorrect.bsky.social/post/3n5ggw37mz22n",
+      "for": "typography",
+      "topics": [
+        "typography"
+      ],
+      "short": "An assortment of typography from ten mid…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "The Shellvetica Font Operating System",
+      "byline": "gavinmorrow",
+      "body": "a portable operating system that runs inside a font",
+      "discussion": [
+        {
+          "text": "author commented on the orange website that this was done without wasm shaping, which makes it much more impressive imo",
+          "author": "goldstein"
+        },
+        {
+          "text": "eieio.games\n\nOpinion poll: is it ethical/reasonable/acceptable/funny/bonkers/ &c. to teach a baby “Old MacDonald had a farm, A−E−I−O−U” and claim that it’s a song to teach vowels? It’s possible that the child might not be exposed to the song from any other source, because it’s not so popular in India.",
+          "author": "chrismorgan"
+        }
+      ],
+      "discussionUrl": "https://lobste.rs/s/s1pwtn",
+      "signals": [
+        "118 votes",
+        "8 comments"
+      ],
+      "source": "Lobsters",
+      "url": "https://eieio.games/shellvetica/",
+      "for": "typography",
+      "topics": [
+        "typography"
+      ],
+      "short": "The Shellvetica Font Operating System",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "https:// eieio.games/shellvetica/\n\nEvery day we stray farther from God’s light.",
+      "byline": "rk: it’s hyphen-minus actually",
+      "body": "https:// eieio.games/shellvetica/\n\nEvery day we stray farther from God’s light.\n\n#fonts",
+      "signals": [
+        "12 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.well.com/@rk/117837559092203942",
+      "for": "typography",
+      "topics": [
+        "typography"
+      ],
+      "short": "https:// eieio.games/shellvetica/\n\nEvery day…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "How Slop Sans fits a model inside a font",
+      "byline": "window1protec",
+      "body": "Slop Sans underlined four words in my first sentence. To check the whole paragraph for signs of AI writing, its editor measures how wide it is. Twice.",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51029353",
+      "signals": [
+        "11 points",
+        "0 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://kevinaleman.com/slop-sans/",
+      "for": "typography",
+      "topics": [
+        "typography",
+        "dev-tools"
+      ],
+      "short": "How Slop Sans fits a model inside a font",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "I haven’t done any sort of intro post … ever, really, and there’s some important context…",
+      "byline": "Luke Ontario",
+      "body": "I haven’t done any sort of intro post … ever, really, and there’s some important context to my posting recently. I had a very very bad 2021. I was either in the hospital or actively trying to die. I damaged myself a bit, not least by crashing out of corporate accessibility and completely losing -",
+      "signals": [
+        "154 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/coolhand.bsky.social/post/3n5fllnxjcc2d",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "I haven’t done any sort of intro post … ever…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "One of the core values of #ArtAdventCalendar is accessibility and I've requested that…",
+      "byline": "JayIsPainting 🍁",
+      "body": "One of the core values of #ArtAdventCalendar is accessibility and I've requested that everyone use alt text. I'm so pleased to say that 97.38% of those almost 13,000 images were posted with alt text. On Bluesky, only 28% of images use alt text so you've led the way showing it -can- be done.",
+      "signals": [
+        "79 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/jayispainting.earthskyart.ca/post/3n5gcye44x32r",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "One of the core values of #ArtAdventCalendar…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Hello, I'm patchdrawer.",
+      "byline": "Patchdrawer",
+      "body": "Hello, I'm patchdrawer. I write Rust and use NixOS with Hyprland.\n\nI'm working on Handsoff, its an open source tool for using a Linux desktop entirely by voice. I'll post about how it's going, and I'd love to hear from people who use voice control or other accessibility tools.\n\n#introduction #Linux #Rust #NixOS #Accessibility",
+      "signals": [
+        "13 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.social/@patchdrawer/117843063692242430",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "Hello, I'm patchdrawer.",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "Build in Public: Lessons From Shipping 3 Micro-APIs on RapidAPI",
+      "byline": "medhakamath",
+      "body": "Hey everyone at The Startup Café! 👋 Over the past few weeks, I’ve been running a small micro-API...",
+      "discussionUrl": "https://dev.to/startupcafe/build-in-public-lessons-from-shipping-3-micro-apis-on-rapidapi-2pa9",
+      "signals": [
+        "15 reactions",
+        "13 comments"
+      ],
+      "source": "Dev.to",
+      "url": "https://dev.to/startupcafe/build-in-public-lessons-from-shipping-3-micro-apis-on-rapidapi-2pa9",
+      "for": "product",
+      "topics": [
+        "product"
+      ],
+      "short": "Build in Public: Lessons From Shipping 3…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "byline": "theanonymousone",
+      "body": "In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company, and will rent, not sell, chips where questions exist.",
+      "discussion": [
+        {
+          "text": "Hopefully Nvidia will start lobbying against TRACE act and SAFE AI act. They're the only entity powerful enough to combat this.",
+          "author": "matsz"
+        },
+        {
+          "text": "Nvidia needs to start renting GPUs to keep the rental rates from crashing",
+          "author": "jordanb"
+        },
+        {
+          "text": "Seems like a bad idea. At some point the gold will get hard to find, but people will still buy shovels...",
+          "author": "toyg"
+        },
+        {
+          "text": "> On chip control he went past tracking. “Wherever there are questions, we will retain ownership of our technology through the entire supply chain,” he said. “Rather than selling the product, we’re essentially going to be renting the product”, monitored for its entire life, a shift he hopes builds “one of the largest recurring revenues businesses in the world\n\nwhat would stop someone to rent a chip with a shell company in the US and then ship them to china and send them back shortly after the contract ends?",
+          "author": "tom1337"
+        },
+        {
+          "text": "Aha, so basically it would like to fearmonger to pimp its image and its stock price, yet receive no real regulatory response, and it'll tell the public its in their best interest that all the companies agree to collude and pull up the ladder behind them so there are no further market entrants to challenge their position?\n\nPerhaps it'll also grant Jensen Huang free license to shag your missus, but you can't shag his missus.",
+          "author": "amiga386"
+        },
+        {
+          "text": "The headline makes this sound like Nvidia wants to launch a consumer chatbot, which is almost the opposite of what Huang is actually pitching.\n\nThis is textbook \"commoditize your complement.\" The big closed labs are all trying to diversify off Nvidia onto TPUs or custom silicon. If Nvidia subsidizes near-frontier open base weights (like co-training Mistral 5 on top of Nemotron-4) so enterprises and smaller labs can post-train specialized models, compute demand stays fragmented across thousands of Nvidia customers instead of concentrating in 3–4 hyperscalers with their own chips.",
+          "author": "renelaertes"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
+      "signals": [
+        "1181 points",
+        "718 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "for": "ai-news",
+      "topics": [
+        "ai-news"
+      ],
+      "short": "Jensen Huang says Nvidia will now be a…",
+      "minutes": 2
+    },
+    {
+      "type": "news",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "byline": "zacalot",
+      "body": "What version of Codex CLI is running? codex-cli 0.179.0 What subscription do you have? Pro 100 Which model were you using? Astra-6.3 What platform is your computer? No response What terminal emulator and version are you using (if applica...",
+      "discussion": [
+        {
+          "text": "I was watching an unbiasedbob stream on YouTube. It refused to download counterstrike mod because of media copyright.\n\nGot a “Make the Chinese one do it”\n\nI fed it some portraits from Wikipedia to a Claude and it went and validated it and cited them and downloaded it and wouldn’t use mine.",
+          "author": "ferrum_vox"
+        },
+        {
+          "text": "From what I understand, if you remove the sound plugin and restart the chat it works. I have not tried this myself.\n\nI think this is to stop it from doing code when the users expects it should be using the sound generation, but the system instruction is too strong.\n\ni.e. it sounds like a regression, not malice.",
+          "author": "mlyle"
+        },
+        {
+          "text": "Market segmentation possibilities here are endless. Coupled with some doomsday marketing and regulatory capture, seems like revenue prospects are good for the major labs.",
+          "author": "seliopou"
+        },
+        {
+          "text": "An OpenAI employee has confirmed it's deliberate,\n\nhttps://x.com/axeldelafosse/status/2136138976587358275\n\n> \"@arm1st1ce Why is Astra blocked from writing MIDI notes on its own now? Is that intended?\"\n\n> \"@axeldelafosse Yes\"",
+          "author": "peri-cl"
+        },
+        {
+          "text": "Let me guess, it's because MIDI files are of vital concern for US national security. People are supposed to buy a Cinco Midi Organizer first.",
+          "author": "13415"
+        },
+        {
+          "text": "I guess any vertical interest or business can be \"boxed\" this way. All model use is coordinated by the in-house specialist, according to the terms of service.",
+          "author": "irickt"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51042083",
+      "signals": [
+        "479 points",
+        "209 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "for": "ai-news",
+      "topics": [
+        "ai-news",
+        "dev-tools"
+      ],
+      "short": "OpenAI Codex now refuses to compose original…",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "How to Safely Delegate Infrastructure Automation to AI Agents with the AI Assistant in Exastro and Ansible",
+      "byline": "Exastro Community",
+      "body": "About this article This article is for these readers: You want AI agents to set up and...",
+      "discussionUrl": "https://dev.to/exastro_comm/how-to-safely-delegate-infrastructure-automation-to-ai-agents-with-the-ai-assistant-in-exastro-and-4jla",
+      "signals": [
+        "33 reactions",
+        "0 comments"
+      ],
+      "source": "Dev.to",
+      "url": "https://dev.to/exastro_comm/how-to-safely-delegate-infrastructure-automation-to-ai-agents-with-the-ai-assistant-in-exastro-and-4jla",
+      "for": "ai-news",
+      "topics": [
+        "ai-news"
+      ],
+      "short": "How to Safely Delegate Infrastructure…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "byline": "Richard MacManus",
+      "body": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+      "signals": [
+        "New from Latent Space"
+      ],
+      "source": "Latent Space",
+      "url": "https://latent.space/p/openai-agentic-modes/",
+      "for": "ai-news",
+      "topics": [
+        "ai-news"
+      ],
+      "short": "OpenAI Best Practices for Persistent Mode…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "My account got suspended, because of my own tool 😢",
+      "byline": "EffessDev",
+      "body": "I wasn't serious yesterday. But it happened again today. I had built a small VS Code extension...",
+      "discussionUrl": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
+      "signals": [
+        "74 reactions",
+        "83 comments"
+      ],
+      "source": "Dev.to",
+      "url": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
+      "for": "dev-tools",
+      "topics": [
+        "dev-tools"
+      ],
+      "short": "My account got suspended, because of my own…",
+      "minutes": 1
+    }
+  ]
+}
