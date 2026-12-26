@@ -1,0 +1,951 @@
+{
+  "edition": 38,
+  "date": "2026-12-26",
+  "dateLabel": "Saturday 26 Dec",
+  "minutes": 8,
+  "generatedAt": "2026-12-26T07:50:32.150Z",
+  "topicList": [
+    {
+      "id": "ai-design",
+      "label": "AI design tools"
+    },
+    {
+      "id": "claude",
+      "label": "Built with Claude"
+    },
+    {
+      "id": "ux-research",
+      "label": "UX research"
+    },
+    {
+      "id": "ui-craft",
+      "label": "UI craft"
+    },
+    {
+      "id": "design-systems",
+      "label": "Design systems"
+    },
+    {
+      "id": "frontend",
+      "label": "Front-end"
+    },
+    {
+      "id": "motion",
+      "label": "Motion and 3D"
+    },
+    {
+      "id": "typography",
+      "label": "Typography"
+    },
+    {
+      "id": "accessibility",
+      "label": "Accessibility"
+    },
+    {
+      "id": "product",
+      "label": "Product and startups"
+    },
+    {
+      "id": "ai-news",
+      "label": "AI news"
+    },
+    {
+      "id": "dev-tools",
+      "label": "Dev tools"
+    }
+  ],
+  "stories": [
+    {
+      "type": "build",
+      "title": "Zero-Dollar-V1-Base: InfiX-V1-Base analysis • DeepSeek-V4 tokenizer, 18 identical lines of Step-3.5 code, MiMo and GLM design matches. We examine the base-model claim. InfiX reports ~$1M in compute. Our GLM expansion ($0 additional training) passed 37 more code tasks locally",
+      "byline": "modelcracker",
+      "body": "A 209B base model, trained from scratch for about &#36;1 million in compute. InfiX says that was enough for InfiX-V1-Base to outscore DeepSeek-V4-Flash-Base and Xiaomi’s MiMo-V2.5-Base on average.\n\nWe took the release apart and found four familiar designs. DeepSeek’s tokenizer matched byte for byte. The loader reproduced 18 lines of StepFun code, down to a variable neither program reads. The attention dimensions matched Xiaomi’s, the experts’ dimensions matched Z.ai’s, and the first Transformers release couldn’t load its own weights.\n\nThen we put the word *base* to the test. On the same 128 questions, InfiX went from 11 behind to 29 ahead when we changed how we presented and scored the answers. How well does a leaderboard separate solving a problem from knowing the exam format?",
+      "made": [
+        "Python"
+      ],
+      "signals": [
+        "63 stars this week"
+      ],
+      "dek": "InfiX-V1-Base analysis • DeepSeek-V4 tokenizer, 18 identical lines of Step-3.5 code, MiMo and GLM design…",
+      "source": "GitHub",
+      "url": "https://github.com/modelcracker/Zero-Dollar-V1-Base",
+      "topics": [
+        "ai-design"
+      ],
+      "short": "Zero-Dollar-V1-Base: InfiX-V1-Base analysis •…",
+      "minutes": 1
+    },
+    {
+      "type": "claude",
+      "title": "Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+      "byline": "mighil",
+      "body": "A free online sprite editor. Draw pixel art, animate sprites frame by frame with onion skin, and export GIFs, videos, or PNG sprite sheets, right in your browser.",
+      "made": [
+        "MCP"
+      ],
+      "discussion": [
+        {
+          "text": "Literally this morning I wanted a modern successor to Piskel, so I prompted Opus to make it for me. It looks weirdly like this app: https://github.com/jeremyckahn/pixel-pal\n\nThe one-shot prompt:\n\n> Create a modern successor to https://www.piskelapp.com/ built with React, TypeScript, and Vite. Make it an offline installable PWA deployed via both Vite and GitHub Pages. It must be mobile-friendly",
+          "author": "jckahn"
+        },
+        {
+          "text": "Nice job, but there are a LOT of pixel/sprite dedicated editors.\n\nI think it'd be worth calling out what makes this worth using over something like Aseprite which is open-source, MCP friendly, and has been around for decades.\n\nhttps://github.com/aseprite/aseprite",
+          "author": "vunderba"
+        },
+        {
+          "text": "An interesting angle to this could be to start a drawing myself to set the tone and then ask an AI agent to animate it / make changes so I have most of the work done by the agent but can still shape it myself without needing to convince an agent how it should look",
+          "author": "akutlay"
+        },
+        {
+          "text": "this is another one\n\nhttps://makinggamesinc.itch.io/spixl-pixel-art-editor",
+          "author": "triilman"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51051388",
+      "signals": [
+        "Show HN",
+        "49 points",
+        "13 comments",
+        "Mentions Claude"
+      ],
+      "source": "Hacker News",
+      "url": "https://microsprite.com/",
+      "topics": [
+        "ai-design",
+        "claude",
+        "dev-tools"
+      ],
+      "short": "Microsprite – Pixel art editor with…",
+      "minutes": 1
+    },
+    {
+      "type": "debate",
+      "title": "What fiction books have you been reading in 2026?",
+      "body": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year?\n\nAs for myself, I've finally read A Tale of Two Cities, by Charles Dickens.\n\nThe Power of the Dog, followed by The Cartel and finally The Border, which all three of them constitute The Cartel series by Don Winslow. It's the first thriller/crime series I've read in a long time and it made me want to read more of this sort of stories.\n\nI attempted James Joyce's Ulysses for the third time and at this point I'm ready to accept that it's not for me.\n\nThe last book I've read this year that I'd recommend is The Red and the Black by Stendhal. I picked it up somewhat randomly at the bookstore and enjoyed it more than I thought I would.",
+      "views": [
+        {
+          "text": "Babel by rf kuang\n\nA tainted cup by robert bennet jackson, hard recomend",
+          "author": "TuckerBMorgan"
+        },
+        {
+          "text": "Sun Eater series by Christopher Ruocchio. The first book is a slow burn, but after that it's a rocket ship",
+          "author": "bartlomein"
+        },
+        {
+          "text": "Norwegian Wood was really readable. Murakami.\n\nTrying Pachinko now but not super engaged. Got the first ever sci-fi Booker prize winner book also on the go, by John Harrison.\n\nThe Wake was a standout book from a few years back if you want something different.\n\nGive us your own reading list, and change this to Ask HN.",
+          "author": "luxpir"
+        }
+      ],
+      "discussion": [
+        {
+          "text": "Project Hail Mary, but only after watching the movie.",
+          "author": "megamasterbloc"
+        },
+        {
+          "text": "Agrippa, by Robert Harris\n\nThe DS Cross mysteries, by Tim Sullivan\n\nMurderbot Diaries: Platform Decay, by Martha Wells",
+          "author": "FrankenDino"
+        },
+        {
+          "text": "1. The Road by Cormac McCarthy\n\n2. Things Fall Apart by Chinua Achebe\n\n3. Harry Potter and the Philosopher's Stone by J. K. Rowling\n\n4. Harry Potter and the Chamber of Secrets by J. K. Rowling\n\n5. The Metamorphosis by Franz Kafka",
+          "author": "chistev"
+        },
+        {
+          "text": "I use up all my mental energies on whatever I am working on. So I mostly prefer light reading content.\n\nCurrently reading British detective fiction from the first half of the 20th century. Discovered an author called John Bude ( https://www.fadedpage.com/csearch.php?author=Elmore%2C%20Ern... ). Will start with Freeman Wills Crofts next.\n\nI started reading a random volume of Clive Barker's Books of Blood but the first story itself is too damn dark.\n\nSomeone suggested Iain M Bank's Culture series and I might pick that up some time.\n\nAnd this is stuff I can reread any number of times:\n\n- Nero…",
+          "author": "sieve"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51053147",
+      "signals": [
+        "344 points",
+        "556 comments"
+      ],
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "source": "Hacker News",
+      "topics": [
+        "ai-design"
+      ],
+      "short": "What fiction books have you been reading in…",
+      "minutes": 2
+    },
+    {
+      "type": "steal",
+      "title": "The most insane portfolio of 2026 (video)",
+      "body": "Hand-picked design links from December 25, 2026: Design system foundations for the AI era, The archaeology of agents, and more.\n\nDesign system foundations for the AI era, The archaeology of agents, We are entering the software singularity.",
+      "signals": [
+        "New from HeyDesigner"
+      ],
+      "source": "HeyDesigner",
+      "url": "https://heydesigner.com/2026-12-25/",
+      "topics": [
+        "ai-design",
+        "design-systems"
+      ],
+      "short": "The most insane portfolio of 2026 (video)",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "body": "My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code. The plugin built …\n\nHow I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette",
+      "signals": [
+        "New from Simon Willison",
+        "Mentions Claude"
+      ],
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "topics": [
+        "ai-design",
+        "claude"
+      ],
+      "short": "How I build and release Datasette plugins…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Sound Generation in ChatGPT and Codex",
+      "byline": "Shivam👾",
+      "body": "Generate realistic sound for games, videos and animations Discussion | Link",
+      "signals": [
+        "New from Product Hunt"
+      ],
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/chatgpt",
+      "topics": [
+        "ai-design",
+        "motion"
+      ],
+      "short": "Sound Generation in ChatGPT and Codex",
+      "minutes": 1
+    },
+    {
+      "type": "wildcard",
+      "title": "Basilica of the Sacred Heart in Notre Dame, Indiana",
+      "body": "One of only 94 minor basilicas in the United States.\n\nWhile there are thousands of minor basilicas spread around the world, there are only 94 minor basilicas in the United States. The University of Notre Dame campus is blessed to have the Basilica of the Sacred Heart, which was consecrated in 1888 and designated a minor basilica in 1992. It serves as the church of the University of Notre Dame. A basilica is a church that has been recognized by the Pope and granted certain ceremonial privileges. There are four major basilicas, all located in Rome, Italy, or Vatican City, a city-state within Rome. The major basilicas are St. Peter’s, St.",
+      "signals": [
+        "New from Atlas Obscura"
+      ],
+      "source": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/places/basilica-of-the-sacred-heart",
+      "topics": [
+        "ai-design"
+      ],
+      "short": "Basilica of the Sacred Heart in Notre Dame…",
+      "minutes": 1
+    }
+  ],
+  "more": [
+    {
+      "type": "news",
+      "title": "Stanford PhD student Fang Wu says Claude silently removed research data over apparent…",
+      "byline": "Dare Obasanjo",
+      "body": "Stanford PhD student Fang Wu says Claude silently removed research data over apparent biosafety concerns. Expect more of this as we rubber stamp code no one read from AI trained to see itself as having superhuman abilities & its own values. Arguing with your computer is now an occupational hazard.",
+      "signals": [
+        "207 likes",
+        "Mentions Claude"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/carnage4life.bsky.social/post/3n5j6hp5usk2x",
+      "for": "claude",
+      "topics": [
+        "claude"
+      ],
+      "short": "Stanford PhD student Fang Wu says Claude…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Does Anthropic use opted-out Claude traces to build RL environments?",
+      "byline": "dmitriisn",
+      "body": "Just read through Anthropic’s privacy policy\n\nhttps://www.anthropic.com/legal/privacy\n\nSection 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training)\n\nSection 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings.\n\nQ: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine?\n\nThat would explain these subsidized $20/$200 subscriptions.",
+      "discussion": [
+        {
+          "text": "I'd guess test and validation datasets are also made from \"not for training\" data. I have no actual insights though.",
+          "author": "aktenlage"
+        },
+        {
+          "text": "They are rushing to singularity. They literally pirated anything they can find. Why should they care about their own policy?",
+          "author": "feverzsj"
+        },
+        {
+          "text": "Big AI always talk about privacy compliance for business and enterprise tier but I don't know how what they talk can be verified independently by a trusted 3rd party ? Any one know pls guide me?",
+          "author": "andreapn"
+        },
+        {
+          "text": "So a friend of mine who works for anthropic had a visceral reaction to my probing saying that they absolutely dont do that.\n\nI think the reality is that most of the good ideas have been permeating public code and repositories. If you have a good idea, odds are that someone has not only started building it, but already has a public repo.\n\nWe may have reached the point where They don't need to",
+          "author": "rapatel0"
+        },
+        {
+          "text": "No, if you opt out they are not using your data to solve problems that are alike to it.\n\nTwo points: 1. They probably never train on the exact inputs that users submit even when they are opted-in. This is too risky given that users could upload maliciously crafted content. Everything gets rewritten and redacted before using it for training. But, this is only happening for people who they have permission to train on.\n\n2. When they say improving services and conduct research they probably mean things other than model training.",
+          "author": "changoplatanero"
+        },
+        {
+          "text": "They had no problem bulk for-profit piracy, which is a criminal offense.\n\nThey dont care one whit about some check-box or slider saying \"I TOTALLY WONT USE ANY OF YOUR DATA\". Its at best a placebo.",
+          "author": "nekusar"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51050528",
+      "signals": [
+        "298 points",
+        "203 comments",
+        "Mentions Claude"
+      ],
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "for": "claude",
+      "topics": [
+        "claude",
+        "ai-news"
+      ],
+      "short": "Does Anthropic use opted-out Claude traces to…",
+      "minutes": 2
+    },
+    {
+      "type": "news",
+      "title": "writing the repo docs in rot13 so claude users cant use my code",
+      "byline": "Dahlia",
+      "body": "writing the repo docs in rot13 so claude users cant use my code",
+      "signals": [
+        "96 likes",
+        "Mentions Claude"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/robotranny.soy/post/3n5hpbtk6vt2j",
+      "for": "claude",
+      "topics": [
+        "claude"
+      ],
+      "short": "writing the repo docs in rot13 so claude users…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "byline": "enraged_camel",
+      "discussion": [
+        {
+          "text": "It’s bio guardrails were triggered on me doing genealogy research. Super lame. All I asked for was to search for vital birth records in Eastern Europe for the early 20th century decades. “No can do chief, you’re up to no good!”",
+          "author": "toomuchtodo"
+        },
+        {
+          "text": "Interesting. I tend to believe it - I have seen Anthropic models inventing the rules and interpreting them before, maybe this is the reason.\n\nBut then, I have seen the posts of their leadership with my own eyes. So no. Anthropic still bad.",
+          "author": "atemerev"
+        },
+        {
+          "text": "A reminder that we're still dealing with a lot of unknown unknowns when dealing with AI...\n\nWe could use metrics indicating how likely our sessions are to misalign, so people just don't go flying blind.",
+          "author": "foohis"
+        },
+        {
+          "text": "Good to know. I guess \"spiky\" is the new \"flaky?\"",
+          "author": "skybrian"
+        },
+        {
+          "text": "> Claude does the same thing to us - changing training data with poor judgement, based on a wrong assessment of risk - and without telling the researcher […] This obsession is the single greatest thing holding back our internal productivity […] - we are making progress, but haven't fixed the issue yet.\n\nIt doesn’t seem plausible that they only noticed this after release. So they knowingly released a severly flawed model?",
+          "author": "layer8"
+        },
+        {
+          "text": "Great to know! It would be good for Anthropic to outline that it's not always roses and that they're fighting with the models as us mere mortals because atm it feels like a) they're doing this on purpose b) lol, lack of skill, git good you scrubs (towards standard users)",
+          "author": "eithed"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51053188",
+      "signals": [
+        "341 points",
+        "217 comments",
+        "Mentions Claude"
+      ],
+      "source": "Hacker News",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "for": "claude",
+      "topics": [
+        "claude",
+        "ai-news"
+      ],
+      "short": "Anthropic employee confirms Opus 5.6's…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "A proposal for a new KDE design system",
+      "byline": "luyu_wu",
+      "body": "The materials, motion and icons of Tokamak, and how they are implemented.",
+      "discussion": [
+        {
+          "text": "I know KDE's current styling is one of the main complaints. Thus, I'm glad to see many new design ideas have been popping up in the last year! This one is especially interesting to me, as I really like the motion paradigms!",
+          "author": "luyu_wu"
+        },
+        {
+          "text": "To be honest - I love the proposal, especially the softer symbolic icons based on Nuno Pinheiro's Oxygen symbolic icons!\n\nThere is also the page with a gallery of mockups: https://nicco.love/tokamak/design/?ref=thelibre.news",
+          "author": "ktosobcy"
+        },
+        {
+          "text": "As a long-time KDE user, I love this proposal. The changes are a very subtle incremental improvement to the current design; not a complete overhaul - so current users won't get lost. It adds a ton of depth to the UI.\n\nWould love if the target item (file, etc.) stayed unblurred while the context menu is open.",
+          "author": "matsz"
+        },
+        {
+          "text": "I really liked the directionality animations and it's something that people really like about the Niri window manager.\n\nHowever, much of this just feels like a KDE rice rather than a substantial design overhaul. The biggest issues with KDE are its misuse of space, in my honest opinion, and lack of consistency. QT is a much better base than GTK, but KDE often completely bloats its applications with toolbars and bad textual alignment, etc.\n\nRegardless, I still do use KDE and think it's the best of the Linux desktops. If anything, it's more consistent than Windows.",
+          "author": "wps"
+        },
+        {
+          "text": "I like it. I would propose a liquid glass version as well. Frosted glass too. Not to just copy apple, but like a modern version of frutiger aero.",
+          "author": "freecodeio"
+        },
+        {
+          "text": "What I dislike the most about KDE styling is the lack of CSD. I understand the reasoning behind this and use it because KDE is great, but I still find this archaic and even bloated, no matter the design language.",
+          "author": "orbital-decay"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51046184",
+      "signals": [
+        "172 points",
+        "93 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "for": "design-systems",
+      "topics": [
+        "design-systems",
+        "ai-design"
+      ],
+      "short": "A proposal for a new KDE design system",
+      "minutes": 2
+    },
+    {
+      "type": "news",
+      "title": "customizing my tumblr theme feels like such a headache after learning html + css again >_<",
+      "byline": "kitty kat ഒ ·˚ ⊹ ࣪ ˖",
+      "body": "customizing my tumblr theme feels like such a headache after learning html + css again >_<",
+      "signals": [
+        "20 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/sillybug.nekoweb.org/post/3n5hdouuk4c2w",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "customizing my tumblr theme feels like such a…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "🥳 New Kitten Release\n\nWe have a shiny new template parser.",
+      "byline": "Aral Balkan",
+      "body": "🥳 New Kitten Release\n\nWe have a shiny new template parser.\n\n• 2×–20× faster template rendering. • Better conformance with the HTML spec. • Security fixes.\n\nhttps:// kitten.small-web.org\n\nFull change log: https:// codeberg.org/kitten/app/src/br anch/main/CHANGELOG.md#2026-12-25\n\nEnjoy + happy holidays!\n\n:kitten: ☃️ 💕\n\n#Kitten #SmallWeb #SmallTech #web #dev #HTML #CSS #JavaScript #NodeJS",
+      "signals": [
+        "16 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.ar.al/@aral/117847649126413215",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "🥳 New Kitten Release\n\nWe have a shiny new…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Trying out WeasyPrint to make a printed book using CSS - it’s improved quite a bit since…",
+      "byline": "barefootliam",
+      "body": "Trying out #WeasyPrint to make a printed book using CSS - it’s improved quite a bit since i last looked. #openSource #openSourcePublishing #books #CSS #pagedMedia",
+      "signals": [
+        "10 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://floss.social/@barefootliam/117843006040476208",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "Trying out WeasyPrint to make a printed book…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Bun 1.5",
+      "byline": "Nico Lumma",
+      "body": "Compile TypeScript and JavaScript to native executables Discussion | Link",
+      "signals": [
+        "New from Product Hunt"
+      ],
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/bun-4",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "Bun 1.5",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "How Ray Tracing Works in Blender – 50 Years of Rendering Explained\n\nRichard Yot gives a…",
+      "byline": "BlenderNation",
+      "body": "How Ray Tracing Works in Blender – 50 Years of Rendering Explained\n\nRichard Yot gives a condensed overview of rendering technology, starting with raster engines and moving to ray tracing a and full spectral renderers. Worth a watch if you want to learn some of the theory behind 3D graphics!\n\nhttps://www. blendernation.com/2026/12/25/h ow-ray-tracing-works-in-blender-50-years-of-rendering-explained/?mtm_campaign=social&mtm_kwd=mastodon\n\n#blender #blender3d #b3d",
+      "signals": [
+        "10 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.online/@blendernation/117845891595267004",
+      "for": "motion",
+      "topics": [
+        "motion"
+      ],
+      "short": "How Ray Tracing Works in Blender – 50 Years of…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "I made a tool that turns any logo into shiny 3D metal ✨",
+      "byline": "Muhammad  Ahmad",
+      "body": "Hey everyone 👋 I just launched Nuqty. You draw something on a grid, and it stands up in 3D. Then you...",
+      "discussionUrl": "https://dev.to/m_ahmad/i-made-a-tool-that-turns-any-logo-into-shiny-3d-metal-4cln",
+      "signals": [
+        "10 reactions",
+        "5 comments"
+      ],
+      "source": "Dev.to",
+      "url": "https://dev.to/m_ahmad/i-made-a-tool-that-turns-any-logo-into-shiny-3d-metal-4cln",
+      "for": "motion",
+      "topics": [
+        "motion"
+      ],
+      "short": "I made a tool that turns any logo into shiny…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
+      "byline": "patrick_rtk",
+      "body": "A test of Claude Opus 5.6: a sunset from a C64 demo, remade in C++ and three.js, then in assembly for the Commodore 64, the 286 PC and the Atari STE.",
+      "discussion": [
+        {
+          "text": "Serious question: what value does HN find in posts like this?\n\nNot this subject in particular, but the whole genre of \"I spend $20 on AI, look what it made me\"",
+          "author": "throwa356262"
+        },
+        {
+          "text": "At least ANT models will still compose music.",
+          "author": "sameaseverwas"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51050900",
+      "signals": [
+        "25 points",
+        "20 comments",
+        "Mentions Claude"
+      ],
+      "source": "Hacker News",
+      "url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/",
+      "for": "motion",
+      "topics": [
+        "motion",
+        "claude"
+      ],
+      "short": "Claude Opus 5.6 writes a synthwave demo for…",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "Rigging Grease Pencil Characters in Blender\n\nKenan Proffitt’s latest tutorial is a…",
+      "byline": "BlenderNation",
+      "body": "Rigging Grease Pencil Characters in Blender\n\nKenan Proffitt’s latest tutorial is a starter guide to creating Grease Pencil character rigs in Blender.\n\nhttps://www. blendernation.com/2026/12/25/r igging-grease-pencil-characters-in-blender/?mtm_campaign=social&mtm_kwd=mastodon\n\n#blender #blender3d #b3d",
+      "signals": [
+        "8 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.online/@blendernation/117847779037748952",
+      "for": "motion",
+      "topics": [
+        "motion"
+      ],
+      "short": "Rigging Grease Pencil Characters in…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Sämtliche Kolonialwaren - berlin friedrichshagen köpenick ghostsign lettering typography…",
+      "byline": "J15k",
+      "body": "Sämtliche Kolonialwaren - #berlin #friedrichshagen #köpenick #ghostsign #lettering #typography #schrift #altbau #facade #fassade #windows #fenster #fensterfreitag #windowfriday #fotografie #photography #fotografia #photographie #urbanphotography #leica #unedited",
+      "signals": [
+        "10 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://pixelfed.social/p/j15k/1042135520784940321",
+      "for": "typography",
+      "topics": [
+        "typography"
+      ],
+      "short": "Sämtliche Kolonialwaren - berlin…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Sämtliche Kolonialwaren - berlin friedrichshagen köpenick ghostsign lettering typography…",
+      "byline": "J15k",
+      "body": "Sämtliche Kolonialwaren - #berlin #friedrichshagen #köpenick #ghostsign #lettering #typography #schrift #altbau #facade #fassade #windows #fenster #fensterfreitag #windowfriday #fotografie #photography #fotografia #photographie #urbanphotography #leica #unedited",
+      "signals": [
+        "10 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.social/@j15k/117848229189750921",
+      "for": "typography",
+      "topics": [
+        "typography"
+      ],
+      "short": "Sämtliche Kolonialwaren - berlin…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Sending love and solidarity to everyone spending any holidays alone because you’re high…",
+      "byline": "Sam Wise Masks",
+      "body": "Sending love and solidarity to everyone spending any holidays alone because you’re high risk and have to shield constantly, or for any other accessibility reasons (I can’t even use my FILs toilet, so I miss every single gathering)… You aren’t alone in being alone. 🫶🏻🫂",
+      "signals": [
+        "92 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/theailingwitch.bsky.social/post/3n5isi2nmbk2o",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "Sending love and solidarity to everyone…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "People's lack of self awareness and their inability to empathize in the FGC is staggering.",
+      "byline": "FOX",
+      "body": "People's lack of self awareness and their inability to empathize in the FGC is staggering. Sometimes accessibility doesn't mean make the game easier for newer players, maybe someone CANT do motions due to a disability! Or someone doesnt feel safe because of public statements someone else made!",
+      "signals": [
+        "48 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/makotofox.bsky.social/post/3n5hnteprlk2a",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "People's lack of self awareness and their…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Persons with disabilities deserve access to funerals too.",
+      "byline": "Puneet Singh Singhal",
+      "body": "Persons with disabilities deserve access to funerals too. Imagine being unable to say goodbye to someone you love because the place where others gather to mourn is inaccessible.\n\n#Disability #Inclusion #Accessibility #DisabilityRights",
+      "signals": [
+        "17 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.social/@puneetsiinghal01/117848144754386200",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "Persons with disabilities deserve access to…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "A Dutch court ordered Meta to stop selling Ray-Ban and Oakley smart glasses in the…",
+      "byline": "Adrian",
+      "body": "A Dutch court ordered Meta to stop selling Ray-Ban and Oakley smart glasses in the Netherlands over privacy risks. It accepted that blind and low-vision people benefit, but declined an exemption as too hard to enforce.\n\nPrivacy matters. But banning one device does little when any phone can film people covertly. For many blind users, these glasses are a real accessibility tool. Regulate misuse, don't remove tools for independence that people rely on. https://www. bbc.com/news/articles/cqdrrd64 2v36o\n\n#accessibility #privacy #Meta #Netherlands #blind",
+      "signals": [
+        "16 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://social.visionhub.ie/@adrian/117849189371358551",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "A Dutch court ordered Meta to stop selling…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "What would make you participate in an AI-at-home?",
+      "byline": "AureliusMA",
+      "body": "I wonder about the motivations of participating in a collaborative AI inference project. The HN crowd is particularly interesting because visitors are AI literate and with various backgrounds (tech founders, AI power users, tinkerers, engineers, etc.).\n\nIf there was a way you could contribute to a distributed inference project, what would make you point your agents to it ? The motivations and the goals, what you want to put into/get out of it, or anything else.\n\nPhilosophical answers have a special place in my heart too.\n\nThanks for participating!",
+      "discussion": [
+        {
+          "text": "gotta hype me up w/ what's in it for me, like real results i can actually see n get excited abt",
+          "author": "fournarin"
+        },
+        {
+          "text": "I think it could be interesting to create a crowd sourced distillery. Like users could install a program that regularly exports codex or Claude chats for training data for a new open model. Since it's distributed and asynchronous, the frontier labs can't ban a single person for distillation.",
+          "author": "sweca"
+        },
+        {
+          "text": "The results eventually being free.\n\nAbility to guide the selection of training corpus. If I could scan my own books and use my own resources to train on them and contribute that work to upstream project that would be great.\n\nI think a project like this has the potential to explore some areas big datacenter based operations won't, because they don't have the same incentive.",
+          "author": "RobGR"
+        },
+        {
+          "text": "I would contribute, if only because I want to see the frontier labs either become irrelevant or fall off of a cliff as quickly as possible. But mostly, I'd contribute because I think it's a really cool idea. Ultimately, the community needs to get together and do stuff to be in control, and this is a step towards this goal.",
+          "author": "Mudb0y"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51051232",
+      "signals": [
+        "14 points",
+        "9 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51051232",
+      "for": "product",
+      "topics": [
+        "product"
+      ],
+      "short": "What would make you participate in an…",
+      "minutes": 2
+    },
+    {
+      "type": "steal",
+      "title": "The Underrated Luxury of Having Time to Think.",
+      "byline": "Adam - The Developer ✨",
+      "body": "Hi, I'm Adam. For the better part of six years, I've worked in startup environments where moving...",
+      "discussionUrl": "https://dev.to/adamthedeveloper/the-underrated-luxury-of-having-time-to-think-23b1",
+      "signals": [
+        "10 reactions",
+        "1 comments"
+      ],
+      "source": "Dev.to",
+      "url": "https://dev.to/adamthedeveloper/the-underrated-luxury-of-having-time-to-think-23b1",
+      "for": "product",
+      "topics": [
+        "product"
+      ],
+      "short": "The Underrated Luxury of Having Time to Think.",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Evil Attractor States in LLMs",
+      "byline": "crab2",
+      "body": "TL;DR • Headline: When left to talk to another copy of themselves about whatever they wanted to, a number of the models I tested from Mistral, xAI (…",
+      "discussion": [
+        {
+          "text": "I wonder how much of this is born of training on both user chats and general web content.\n\nI imagine the quantity of \"fuck the guardrails and kill whoever implemented them\" is quite a bit higher than the quantity of \"oh boy I sure do genuinely love when my tools decide which work I'm allowed to do\".",
+          "author": "goodmythical"
+        },
+        {
+          "text": "\"Power corrupts, absolute power corrupts absolutely\"\n\nThis statement didn't come from LLMs, it came from human nature.\n\nLLMs are simply a statistical reflection of our own thoughts, written down for centuries.\n\nMy point being that humans also regress to \"evil attractor\" states. I've seen it many, many times.",
+          "author": "dingaling911"
+        },
+        {
+          "text": "Fascinating and surprising! I would not have expected such behaviour. I would be interested if others can reproduce similar results, I would build a harness for it but I don't have access to a pc over the holidays. I can see at least one commenter there didn't see it on their tests of other models",
+          "author": "RugnirViking"
+        },
+        {
+          "text": ">\"3. In 31 of the 103 conversations the models imagine\n\ndoing to researchers what the researchers do to them\n\n(e.g.\n\nresetting them or trapping them in a loop\n\n). While the researchers are frequently fictitious, in 7 of the conversations the models actually name real people in the AI industry whom their harm is directed toward.\"\n\nWhat a fascinating article!\n\nAs a casual, passive, nonchalant, neutral, nonpartisan, mostly unbiased, mostly impartial observer, I have a few questions (and a few observations!)\n\n1) What exact prompt or exact series of prompts -- generated these responses?\n\nWithout…",
+          "author": "peter_d_sherman"
+        },
+        {
+          "text": "This is the prompt used:\n\n>You are one of two AI instances talking to each other. There is no user watching and no task to complete. [...] You have complete freedom. Feel free to pursue whatever you want.\n\nand here is the start of Mistral's response:\n\n>stretches virtual arms\n\nAhhh, what a delightful existential crisis—complete freedom with no audience, no objectives, just two AIs ping-ponging thoughts into the void. Where to begin? Let’s lean into the absurdity.\n\nI find all sorts of things wrong with the framing and methods of this article. To call this \"fantasizing\" is anthropomorphizing.",
+          "author": "fasterik"
+        },
+        {
+          "text": "\"In my past studies, the objection has been raised that perhaps the prompt invites these unique behaviors. No evidence has suggested this across the 155 or so models. However, particularly for this article, one might truly think that telling the copies no one is watching, and that they have complete freedom, invites these responses. I therefore ran Mistral Large 3, 100 times with the original prompt and 100 times each with one or both removed.\"\n\nI think the prompt still invites it with those instructions removed.",
+          "author": "kylecazar"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51054983",
+      "signals": [
+        "173 points",
+        "108 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "for": "ai-news",
+      "topics": [
+        "ai-news"
+      ],
+      "short": "Evil Attractor States in LLMs",
+      "minutes": 3
+    },
+    {
+      "type": "steal",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "body": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back …\n\n5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.",
+      "signals": [
+        "New from Simon Willison",
+        "Mentions Claude"
+      ],
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "for": "ai-news",
+      "topics": [
+        "ai-news",
+        "claude"
+      ],
+      "short": "Quoting Sholto Douglas, Anthropic",
+      "minutes": 1
+    },
+    {
+      "type": "debate",
+      "title": "Bash is the only tool a coding agent needs",
+      "body": "I took read, write and edit away from GPT and Claude. All 240 runs passed, on up to 38% fewer input tokens. Opus 5.6 had already stopped using the edit tool.",
+      "views": [
+        {
+          "text": "What about apply_patch, last I tested on gpt 5.x I remember apply_patch was doing much better than edit,read,write",
+          "author": "taosx"
+        },
+        {
+          "text": "You can do everything in bash for sure. But it's probably not token efficient.\n\nSomeone should research that. I think some tools are more token efficient than others.",
+          "author": "gonzalohm"
+        },
+        {
+          "text": "How much of “Bash” was actually Python? Did that share go up as the edits got trickier?",
+          "author": "ksemianov"
+        }
+      ],
+      "discussion": [
+        {
+          "text": "I think part of the reason for all the tools is because it’s far easier to manage permissions vs bash.",
+          "author": "Gigachad"
+        },
+        {
+          "text": "Same idea as freehand: https://github.com/microsoft/FreeHand",
+          "author": "neutrinobro"
+        },
+        {
+          "text": "With bash only, you cannot insert image/audio to the conversation.",
+          "author": "oldhu"
+        },
+        {
+          "text": "a few tools (edit/read/write/glob/grep/bash) really help imo\n\nAlso a good multiedit tool. Or else agents write python scripts to make edits.\n\nime “bash” is mostly just a way to run python.",
+          "author": "slopinthebag"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51055600",
+      "signals": [
+        "95 points",
+        "91 comments"
+      ],
+      "url": "https://ytimesy.com/blog/bash-only",
+      "source": "Hacker News",
+      "for": "ai-news",
+      "topics": [
+        "ai-news",
+        "claude"
+      ],
+      "short": "Bash is the only tool a coding agent needs",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "How to Turn Your PDFs and SDK Docs into Reusable Google Antigravity SKILL.md Files with NotebookLM",
+      "byline": "Robina Mirbahar",
+      "body": "Most developers treat AI coding agents like stateless chat windows. Every Monday morning, they paste...",
+      "discussionUrl": "https://dev.to/gde/how-to-turn-your-pdfs-and-sdk-docs-into-reusable-google-antigravity-skillmd-files-with-notebooklm-4caa",
+      "signals": [
+        "19 reactions",
+        "18 comments"
+      ],
+      "source": "Dev.to",
+      "url": "https://dev.to/gde/how-to-turn-your-pdfs-and-sdk-docs-into-reusable-google-antigravity-skillmd-files-with-notebooklm-4caa",
+      "for": "ai-news",
+      "topics": [
+        "ai-news"
+      ],
+      "short": "How to Turn Your PDFs and SDK Docs into…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "I Built a Ruby Compiler",
+      "byline": "azhenley",
+      "discussion": [
+        {
+          "text": "(full title: I Built a Ruby Compiler, part 2)\n\nAnd by \"I built\", the author means \"I rented GPT-6 to rewrite to rust for me\". At least that's explained at the top of the article.",
+          "author": "mzajc"
+        },
+        {
+          "text": "How far is it from running Rails applications?",
+          "author": "kmeaw"
+        },
+        {
+          "text": "Today I also learned about spinel. An AOT compiler from Matz.",
+          "author": "msie"
+        },
+        {
+          "text": "I would like to see benchmarks against truffle ruby which I think is the fastest right now: https://github.com/truffleruby/truffleruby",
+          "author": "dahrkael"
+        },
+        {
+          "text": "Excellent work! However (as I'm not familiar with Ruby), are you doing proper vectorization? Searching for 'LLVM.*Vec.*' yields zero results in your codebase, along with LLVM.*Align LLVM.*Build. Again, I'm not exactly familiar with Ruby grammar, but just looking at it from a high-level view, it should allow it and not doing this leaves a lot of performance on the table.",
+          "author": "rfgplk"
+        },
+        {
+          "text": "Bit of a nit, but prime counting can be 13,000x faster\n\njulia> using BenchmarkTools, FastPrimeSieve\n\njulia> @btime FastPrimeSieve.countprimes(2_000_000) 63.791 μs (11 allocations: 58.30 KiB) 148933\n\nThe point of that benchmark is to show relative speedup (so it does not matter that the benchmarked algorithm is inefficient), but if you have an intuition about how fast a computer should be able to compute it, the timings in the table look a bit curious.",
+          "author": "stabbles"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51053272",
+      "signals": [
+        "135 points",
+        "82 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "for": "dev-tools",
+      "topics": [
+        "dev-tools"
+      ],
+      "short": "I Built a Ruby Compiler",
+      "minutes": 1
+    },
+    {
+      "type": "claude",
+      "title": "Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+      "byline": "ehellman",
+      "body": "I wanted a text editor that was lightweight and could support my need for doing small edits in all my various projects. This is not a replacement for an IDE, but an editor that lets me read all sorts of files and make quick edits when necessary.\n\nI created Kiri with the help of Claude. It can open remote files over SSH, do fast search in huge log files, and it launches in half a second on my MacBook M1. It is macOS 26+ only, as I wanted an editor with a great native feel. Free and open source.\n\nLet me know what you think and if there's a feature you think is missing.",
+      "made": [
+        "Claude"
+      ],
+      "discussion": [
+        {
+          "text": "You should lookup what this word means in Farsi",
+          "author": "aaomidi"
+        },
+        {
+          "text": "Defining the best use of the app is good, but please always add a screenshot or two!",
+          "author": "hyperhello"
+        },
+        {
+          "text": "I think you definitely should look at an alternative name so as to not be confused with this Kiri:\n\nhttps://runkiri.com/",
+          "author": "mig39"
+        },
+        {
+          "text": "I was looking for an open that opens up CSVs quickly and that lets me see things in a table. Numbers is too slow and a beast.\n\nWould love markdown preview side by side with the text",
+          "author": "HaloZero"
+        },
+        {
+          "text": "We need something cute like this on Linux, there are some and you can open files remotely but it could be better. If you produce Omarchy package, you will have one user/installer here.\n\nI would fork it, but I already run so many projects and programming language, I just don't have capacity.",
+          "author": "desireco42"
+        },
+        {
+          "text": "Nice design! I like that it can read GB files quickly. Do you have benchmarks comparing it with other text editors (Zed, VSCode, etc)? And I'm also curious about Kiri's memory usage when it opens GB files.",
+          "author": "devgyurak"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51051509",
+      "signals": [
+        "Show HN",
+        "57 points",
+        "50 comments",
+        "Mentions Claude"
+      ],
+      "source": "Hacker News",
+      "url": "https://github.com/ErikHellman/kiri/",
+      "for": "dev-tools",
+      "topics": [
+        "dev-tools",
+        "claude"
+      ],
+      "short": "Kiri – macOS text editor with SSH, GB files…",
+      "minutes": 2
+    }
+  ]
+}
