@@ -1,0 +1,1083 @@
+{
+  "edition": 39,
+  "date": "2026-12-27",
+  "dateLabel": "Sunday 27 Dec",
+  "minutes": 8,
+  "generatedAt": "2026-12-27T07:50:10.278Z",
+  "topicList": [
+    {
+      "id": "ai-design",
+      "label": "AI design tools"
+    },
+    {
+      "id": "claude",
+      "label": "Built with Claude"
+    },
+    {
+      "id": "ux-research",
+      "label": "UX research"
+    },
+    {
+      "id": "ui-craft",
+      "label": "UI craft"
+    },
+    {
+      "id": "design-systems",
+      "label": "Design systems"
+    },
+    {
+      "id": "frontend",
+      "label": "Front-end"
+    },
+    {
+      "id": "motion",
+      "label": "Motion and 3D"
+    },
+    {
+      "id": "typography",
+      "label": "Typography"
+    },
+    {
+      "id": "accessibility",
+      "label": "Accessibility"
+    },
+    {
+      "id": "product",
+      "label": "Product and startups"
+    },
+    {
+      "id": "ai-news",
+      "label": "AI news"
+    },
+    {
+      "id": "dev-tools",
+      "label": "Dev tools"
+    }
+  ],
+  "stories": [
+    {
+      "type": "build",
+      "title": "ai-engineer-system-design: This repository contains the code for the book The AI Engineer's System Design Interview Guide 2027 by AI Engineering Insider. You can run it on a laptop. You do not need an API key, a GPU, or a model download",
+      "byline": "aiengineeringinsider",
+      "body": "This repository contains the code for the book *The AI Engineer's System Design Interview Guide 2027* by AI Engineering Insider. You can run it on a laptop. You do not need an API key, a GPU, or a model download.\n\n| Folder | Contents | Book chapter | |---|---|---| | lab01_... to lab10_... | Ten labs with exercises and an interview question | 2 to 14 | | papers/ | 14 projects, one for each research paper | 13 | | concepts/ | 32 system design concepts, one small file for each | 36 | | book_code/ | The code listings from the chapters | 1, 6, 7, 9 to 12 | Quick start\n\nNo time to install? The concepts folder uses only the standard library. Run python3 concepts/c10_balancing.py. Where to start",
+      "made": [
+        "Python"
+      ],
+      "signals": [
+        "46 stars this week"
+      ],
+      "dek": "This repository contains the code for the book The AI Engineer's System Design Interview Guide 2027 by AI…",
+      "source": "GitHub",
+      "url": "https://github.com/aiengineeringinsider/ai-engineer-system-design",
+      "topics": [
+        "ai-design"
+      ],
+      "short": "ai-engineer-system-design: This repository…",
+      "minutes": 1
+    },
+    {
+      "type": "claude",
+      "title": "jatraa: The motion design studio you share with your AI agent. It builds the film live, on a timeline you can both edit, measure and undo. Works with Claude Code, Codex and any MCP agent. Under active development",
+      "byline": "Phantom-Con-Artist",
+      "body": "The motion design studio and video editor you share with your AI agent.\n\nAsk for a film. Watch your agent build it live, layer by layer, key by key. Take over whenever you like.\n\nFilms · Try it · Connect your agent · What makes it different · Jatraa and HyperFrames · Status",
+      "made": [
+        "Claude Code",
+        "MCP",
+        "TypeScript"
+      ],
+      "signals": [
+        "32 stars this week",
+        "Mentions Claude"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/Phantom-Con-Artist/jatraa",
+      "topics": [
+        "ai-design",
+        "claude",
+        "motion",
+        "ai-news",
+        "dev-tools"
+      ],
+      "short": "jatraa: The motion design studio you share…",
+      "minutes": 1
+    },
+    {
+      "type": "debate",
+      "title": "Everyone is building something and no one is using anything",
+      "body": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it.\n\nEvery person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try because they are all building their own things.\n\nAll this code needs direction we are drowning in it and no one is acting as any kind of ringleader, many of these agents would be better off giving people a multiple choice list of things they want their tokens going to and letting larger scale orgs define the tasks so we could at least get something of value out on the other side.",
+      "views": [
+        {
+          "text": "This is basically the \"sausagefest\" problem, but, in software.-",
+          "author": "Bluestein"
+        },
+        {
+          "text": "This resonates, a lot.\n\nMost of the \"wow, I built X with AI in a day\" posts are just low effort software. Good software that people WANT to use takes time, iteration, taste, and judgment. None of that has gone away.\n\nAnd yet, I think this is the best time in history to be a solo developer who loves building software products.\n\nThere's an interesting parallel with music. DAWs and SoundCloud made it possible for anyone to produce and distribute great music from their bedroom.",
+          "author": "aeneas_ory"
+        },
+        {
+          "text": "Sooner or later people will get bored with it. Right now everyone think they can get rich by prompting Claude but they will catch up to reality eventually. It’s like with crypto basically",
+          "author": "bihevi0"
+        }
+      ],
+      "discussion": [
+        {
+          "text": "Good for them, I guess. At least they can build something they themselves are going to use.\n\nThis is going to be bad for Indies or small SaaS companies that produce non-critical services/software -- now everyone can build their diary/todo/schedule/whatever, and every company can build their own internal software.\n\nThis is going to be good for established names and critical software providers. As a bonus since people are using AI to pentest everything, cyber-defense (how about a fancy name?) companies are getting a boom.",
+          "author": "ferguess_k"
+        },
+        {
+          "text": "Are we just in an awkward phase where we can spin up slop after a bit of prompting it works, but in the future it’s just the innate part of a computers interface?",
+          "author": "trainsarebetter"
+        },
+        {
+          "text": "You called it, this needs a community but ai is advertised as the exact opposite, \"build one time use software\" \"code is cheap\" \"you better off being a vegetable\" and so forth",
+          "author": "wseqyrku"
+        },
+        {
+          "text": "I use my own stuff.\n\nhttps://evemon.technex.us/ for example is my daily driver for task management. I do maintain it.\n\nOther basic things. Everything is bespoke.",
+          "author": "hparadiz"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51061881",
+      "signals": [
+        "1617 points",
+        "1145 comments"
+      ],
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "source": "Hacker News",
+      "topics": [
+        "ai-design"
+      ],
+      "short": "Everyone is building something and no one is…",
+      "minutes": 2
+    },
+    {
+      "type": "steal",
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "byline": "JohnHammersley",
+      "body": "Compute doesn’t always win",
+      "discussion": [
+        {
+          "text": "> Sutton’s argument is simple. General methods that leverage compute (search and learning) always beat hand-engineered domain knowledge in the long run.\n\n> It worked in chess.\n\nSort of, but doesn't Stockfish's NN have hand coded input features? It has consistently beaten Leela in the last few years. So hand-coded heuristics are still alive and kicking, even if pure data-driven learning does quite well (and Stockfish uses a lot of data too, including Leela data ironically).",
+          "author": "FartyMcFarter"
+        },
+        {
+          "text": "the argument that \"there's too much data and complexity to make progress\" seems weak considering humans are even worse than AI at working with large amounts of data and complexity\n\nbiology is poorly characterized, sure, but also swimming in information",
+          "author": "Palomides"
+        },
+        {
+          "text": "Some human genes weren't even discovered until very recently because they are only expressed in very specific cell types that are not part of most sequencing atlases.\n\nI wonder if AI could have found them if it didn't know they were there, and didn't have expression data from the relevant cell types.\n\nMost people building \"virtual cells\" are working with expression data from cancer cells, HEK293, or immune cells. Maybe good for curing cancer but not much else.",
+          "author": "Metacelsus"
+        },
+        {
+          "text": "> The wet lab remains the only true oracle.\n\nWow, what an optimistic statement.\n\nA clinical trial, in humans, is the closest to a source of truth we have, and it’s still far from perfect.\n\nAll those 90%+ drugs that fail in the clinic? Those are the ones that made it through the “wet lab” gauntlet and tests in other animals. There are still clinical trial failures for which, even in retrospect, we don’t know why the treatment failed.",
+          "author": "amluto"
+        },
+        {
+          "text": "Looking at the work of Michael Levin and his lab is a very interesting topic here as his findings go beyond DNA and proteins. Let's hope the best that AI is going to end the horrible suffering that many diseases cause.",
+          "author": "MrToBe"
+        },
+        {
+          "text": "No. I'm betting on \"the bitter lesson comes for all\" over \"biology is a unique and special snowflake field that's immune to the big stick of compute\".\n\nSure, biology is a lot harder to reason about from the first principles than something like math is. There's no ground truth of formal verification for you to lean on. But \"reasoning under uncertainty\" is still reasoning, and \"a lot harder\" isn't \"impossible\".\n\nHow much \"inert data\" is there to mine - scattered across millions of medical records, thousands of scientific papers? Observations that were performed but never taken full advantage of?",
+          "author": "ACCount39"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51061657",
+      "signals": [
+        "362 points",
+        "377 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "topics": [
+        "ai-design"
+      ],
+      "short": "The bitter lesson of biology: Compute doesn’t…",
+      "minutes": 2
+    },
+    {
+      "type": "news",
+      "title": "Google Stitch Skills",
+      "byline": "Shivam👾",
+      "body": "Give AI coding agents the power of Google Stitch Discussion | Link",
+      "signals": [
+        "New from Product Hunt"
+      ],
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/stitch-by-google",
+      "topics": [
+        "ai-design",
+        "ai-news"
+      ],
+      "short": "Google Stitch Skills",
+      "minutes": 1
+    },
+    {
+      "type": "wildcard",
+      "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+      "byline": "hdjY28",
+      "body": "We have temporarily disabled map publishing in Arcade while the team investigates potential issues involving some player created maps. Identified offending accounts have been banned and associated maps deleted. The issue…",
+      "discussion": [
+        {
+          "text": "Malware uploaded as map images in StarCraft II Arcade, 21–22 December 2026\n\nhttps://tmp.talv.space/security/2026-12-22-sc2-arcade-map-ma...",
+          "author": "hdjY28"
+        },
+        {
+          "text": "Instead of bitcoin it asks you to construct additional pylons",
+          "author": "charliebwrites"
+        },
+        {
+          "text": "i moved all gaming to a separate computer / network after the Beam.NG mod fiasco :(",
+          "author": "jareklupinski"
+        },
+        {
+          "text": "...I don't feel great about how harsh on Blizzard the forum replies are for this malware. The trouble with games is that they're frequently one and done products, and we explicitly want people to be able to keep playing them. Maybe this doesn't apply to StarCraft 2 specifically (which I don't now much about), but consider e.g. The Witcher. CDProjectRed can't continue updating that forever, but players will (hopefully) continue wanting to make and install mods.\n\nPerhaps some people here will say everything should be sandboxed, but that would obviously kill game modding!",
+          "author": "Wowfunhappy"
+        },
+        {
+          "text": "UGC & the downloading of UGC via games is going to be a massive vector in the future. It was already a leaky sieve (as someone familiar with Source engine games), and I can't imagine the LLM revolution will make it any better.",
+          "author": "ChoosesBarbecue"
+        },
+        {
+          "text": "So is the the move going forward to play every game in its own virtual machine or sandbox to reduce this kind of risk? Anyone know any good sandbox software for Windows that'd make that easy?",
+          "author": "mashlol"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51060935",
+      "signals": [
+        "86 points",
+        "61 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+      "topics": [
+        "ai-design"
+      ],
+      "short": "StarCraft 2 WannaCry Malware: Map Publishing…",
+      "minutes": 1
+    }
+  ],
+  "more": [
+    {
+      "type": "news",
+      "title": "oh threat actors?",
+      "byline": "dr. rich traditions, JD",
+      "body": "oh threat actors? the whole design and architecture of this shit is indistinguishable from a threat actor. make it so my \"agent\" can do transactions for me. bury that shit down in the root layer for me. oh yeah, that's the ticket. drain my bank account claude. delete my emails",
+      "signals": [
+        "431 likes",
+        "Mentions Claude"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/helldude.bsky.social/post/3n5lk4rjtls2o",
+      "for": "claude",
+      "topics": [
+        "claude"
+      ],
+      "short": "oh threat actors?",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "it really doesn't have to do with code being \"artisanal and hand crafted\" or whatever as…",
+      "byline": "Kate Barrett",
+      "body": "it really doesn't have to do with code being \"artisanal and hand crafted\" or whatever as much as it has to do with: if you tell me you brought claude onto your project it's like hearing you brought on woody allen or jk rowling, and your excuse was \"I had to, they're the only ones who can do it\"",
+      "signals": [
+        "113 likes",
+        "Mentions Claude"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/thewaether.bsky.social/post/3n5lu65tljk2w",
+      "for": "claude",
+      "topics": [
+        "claude"
+      ],
+      "short": "it really doesn't have to do with code being…",
+      "minutes": 1
+    },
+    {
+      "type": "debate",
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "body": "Opus 5.6 (max) scores 65, up 10 points from Opus 5.5, and Opus 5.6 (xhigh) matches Claude Fable 5.2 (max) at ~10% of its Cost per Task and Sonnet 5.6 (max) scores 59, up 7 points from Sonnet 5.5",
+      "views": [
+        {
+          "text": "Indices like this need to take refusals into account somehow. An extremely intelligent model that won't complete tasks that require extreme intelligence is less useful than a less intelligent model that's up for anything (and likely cheaper).",
+          "author": "sameaseverwas"
+        },
+        {
+          "text": "Opus 5.6 produced the brilliant sentence \"That metadata has where to go.\" for me today. When it meant something like \"The metadata has a space to go in\".\n\nI think there's something pretty wrong here where anthropic's models are overfit to the sort of vibe coding tasks these benchmarks measure to the point of absurdity.",
+          "author": "gpm"
+        },
+        {
+          "text": "At this point given Opus' frequent and absurd refusals it seems clear that either this benchmark is using a special version with no refusals or it is blatantly not neutral.",
+          "author": "cassonmars"
+        }
+      ],
+      "discussion": [
+        {
+          "text": "AA seems to claim that Sonnet 5.6 is roughly on par with 6.3 Astra. Having used them myself, I think this benchmark has become useless. Just me?",
+          "author": "iknowstuff"
+        },
+        {
+          "text": "I'm not a fan of X but all the reddit ones got removed by moderators (surprise!), but extremely apt https://x.com/diz__zee/status/2116512808447672659",
+          "author": "syntaxing"
+        },
+        {
+          "text": "There's no point of high intelligence if no one can utilize it for the good.",
+          "author": "_imnothere"
+        },
+        {
+          "text": "Fable 5.2 was released less than 2 months ago and it has already been cannibalized?",
+          "author": "minimaxir"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51056347",
+      "signals": [
+        "91 points",
+        "106 comments",
+        "Mentions Claude"
+      ],
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "source": "Hacker News",
+      "for": "claude",
+      "topics": [
+        "claude"
+      ],
+      "short": "Claude Opus 5.6 takes the #1 spot on the…",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "Pelican brass band Christmas carols",
+      "body": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss …\n\nFor Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+      "signals": [
+        "New from Simon Willison",
+        "Mentions Claude"
+      ],
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "for": "claude",
+      "topics": [
+        "claude"
+      ],
+      "short": "Pelican brass band Christmas carols",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "As a human-computer interaction designer, wondering \"How can my dad easily tell a GNOME…",
+      "byline": "Jeff Fortin T. (風の庭園のNekohayo)",
+      "body": "As a human-computer interaction designer, wondering \"How can my dad easily tell a GNOME app to open a bunch of files?\", made me think of a potential solution to bridge the gap between the \"drag & drop on an ultra-wide monitor with non-overlapping windows\" power-user utopia and the reality of non-geeks who single-task with every window maximized: allow creating rectangle selections from anywhere in Nautilus' file chooser dialog's view! https:// gitlab.gnome.org/GNOME/nautilu s/-/work_items/4423\n\n#usability #UX #design #GNOME",
+      "signals": [
+        "9 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.social/@nekohayo/117851904845744726",
+      "for": "ux-research",
+      "topics": [
+        "ux-research"
+      ],
+      "short": "As a human-computer interaction designer…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "I am missing whatever lobe of the brain gives people the capability to fit a fitted…",
+      "byline": "mcc",
+      "body": "I am missing whatever lobe of the brain gives people the capability to fit a fitted sheet on the bed or center elements using CSS",
+      "signals": [
+        "71 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/dryad.technology/post/3n5m73ivix226",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "I am missing whatever lobe of the brain gives…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "You've never seen a Mastodon server look this good.",
+      "byline": "Oregon Pacifist :rg5:",
+      "body": "You've never seen a #Mastodon server look this good.\n\n#MastoAdmin #CSS #SocialMedia",
+      "signals": [
+        "13 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://retro-gaiden.com/@Oregon_Pacifist/117853233351124307",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "You've never seen a Mastodon server look this…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "turning my website to as pure of html css and js as i can is so fun",
+      "byline": "zeu",
+      "body": "turning my website to as pure of html css and js as i can is so fun",
+      "signals": [
+        "23 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/zeu.dev/post/3n5mneviovebo",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "turning my website to as pure of html css and…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "Atlas: on-device Wikipedia and on-device AI",
+      "byline": "tosh",
+      "body": "TL;DR:\n\n* 1M wikipedia articles stored on-device * Apple Foundation Model or Gemma 4 on-device AI * agent has access to the on-device wikipedia search\n\nWorks fully offline, no account creation, no tracking, no in-app purchases\n\nHey everyone!\n\nA few days ago I wondered what the current state of local models for the iPhone is.\n\nWhile we had many big model releases in the last weeks and months it unfortunately is a bit quiet on the small model front.\n\nThere are a few iOS apps that allow you to download small models and quants of larger models but most feel a bit like tech demos.\n\nYou can chat with a model or configure tool calls (e.g. Google's Edge Library is quite impressive) but I was missing a somewhat polished app that combines the models with something useful.\n\nThat's why I built Atlas.\n\nIt's a curated Wikipedia snapshot, 1M most popular articles over the last 3 months (to take the edge off of popularity spikes), more popular articles have more images, less popular articles have 1 or no images.\n\nText is compressed w/ brotli, images are smaller re-encoded avif based on higher resolution Wikipedia images.\n\nThe Wikipedia articles are in SQLite with BM25 and the agent has a way to search, fetch a specific article or to fetch specific segments of an article.\n\nThe agent also has ability to evaluate JavaScript (e.g. for doing simple math).\n\nAll that said:\n\nIf you are used to agents powered by larger (and especially newer, larger) models: this is not like that.\n\nApple Foundation Model 3 Core + Advanced as well as Gemma 4 e2b + e4b can use tools and they are ok at fetching data, summarizing and doing a bit of JavaScript but they are reaching their limits fast.\n\nThat said: it is very magical to have all of that working in your pocket, completely off-line.\n\nAlso even without access to something like Wikipedia Gemma 4 e2b and especially e4b are quite knowledgeable when you consider that the weights are below 5gb of storage.\n\nIn any case: I can't wait for an update to the Apple Foundation Models or for Gemma 5.\n\nI also hope to see more activity in this space from other labs.\n\nThis is not yet GPT-5 in your pocket.\n\nBut in many ways Gemma 4 e4b with access to Wikipedia and Javascript is already better than ChatGPT back when it did not yet have web access or an environment to execute code.\n\nLooking forward to any feedback or thoughts you have!",
+      "made": [
+        "ChatGPT",
+        "GPT",
+        "JavaScript",
+        "SQLite"
+      ],
+      "discussion": [
+        {
+          "text": "Beautiful illustrations, love the turtle.",
+          "author": "MartinMond"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51054102",
+      "signals": [
+        "Show HN",
+        "11 points",
+        "1 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://apps.apple.com/at/app/atlas-library/id6849308820",
+      "for": "frontend",
+      "topics": [
+        "frontend",
+        "ai-news"
+      ],
+      "short": "Atlas: on-device Wikipedia and on-device AI",
+      "minutes": 2
+    },
+    {
+      "type": "debate",
+      "title": "Is your 3D printer worth the time and money?",
+      "body": "How are you using your 3D printer? Do you design random stuff and print them or download open source designs and use them? Can I use any AI tools to design the prints?\n\nI am thinking to get one for my 6 year old for next year.\n\nso what do you think? are 3D printers still a novelty gadgets ?",
+      "views": [
+        {
+          "text": "I go through waves of using it and then leaving it for a while. I don’t print plastic trinkets so until I need it, it sits unused. But I have got a lot of use out of it over the years and easily justified the purchase price.\n\nMy favorite use was when part of the plastic bracket on the blinds in my rental were breaking from age, I modelled up a clone and printed new ones.",
+          "author": "Gigachad"
+        },
+        {
+          "text": "Mine's gotten a LOT more useful thanks to AI, but I would recommend not having it generate models directly, but instead I have it generate a simple 'designer' webapp where you list the general idea of the shape/form/construction of what you need and the parameters (dimensions, tolerances) that you want to be able to tweak in your prompt.\n\nThen the iteration is instant and won't cost you tokens. Although tweaking these little designer tools actually became fun little side projects of their own.",
+          "author": "hnsr"
+        },
+        {
+          "text": "It's very useful to me although I've invested a lot of time into making it more useful.\n\nAs for AI: my wife eats rice cakes and her storage mechanism wasn't super great (a bag on the counter) so I had Gemini design a rice cake storage/dispenser and after a few iterations, it ended up working great. However, having deep 3d printer knowledge made things go much more smoothly- for example, knowing how to set up the supports for overhangs and dealing with bed adhesion issues.\n\nI do print tons of…",
+          "author": "dekhn"
+        }
+      ],
+      "discussion": [
+        {
+          "text": "I go through waves of using it and then leaving it for a while. I don’t print plastic trinkets so until I need it, it sits unused. But I have got a lot of use out of it over the years and easily justified the purchase price.\n\nMy favorite use was when part of the plastic bracket on the blinds in my rental were breaking from age, I modelled up a clone and printed new ones. Without a 3D printer the only fix would be to replace the whole blind.\n\nSomething like a Bambulab A1 is probably good for your situation.",
+          "author": "Gigachad"
+        },
+        {
+          "text": "It's very useful to me although I've invested a lot of time into making it more useful.\n\nAs for AI: my wife eats rice cakes and her storage mechanism wasn't super great (a bag on the counter) so I had Gemini design a rice cake storage/dispenser and after a few iterations, it ended up working great. However, having deep 3d printer knowledge made things go much more smoothly- for example, knowing how to set up the supports for overhangs and dealing with bed adhesion issues.\n\nI do print tons of random stuff off various sites, although they have mixed quality (some are garbage, some are gold:…",
+          "author": "dekhn"
+        },
+        {
+          "text": "I've had my P1S for a couple of years and use it in fits and starts. I think I have a bit over 1000 hours of print time on it. Mostly it gets used to print fidget spinners for a non-profit, cases for random electronics and other doodads.\n\nI haven't invested nearly as much time into learning to model as I would like, though. Perhaps I'll have more time when my career as a coder is completely killed by AI and I have to learn a new trade, heh.\n\nThat said, I do want to experiment more with what models can do with, say, OpenSCAD-type parametric modeling.",
+          "author": "Pfhortune"
+        },
+        {
+          "text": "Once the novelty wears off it just becomes another tool in the toolbox\n\nThe same as for example a table saw or welder\n\nYou reach for it a project needs it but otherwise it sits\n\nIn terms of value it’s definitely worth it. I’ve printed replacement parts that would have cost more than the printer in total.",
+          "author": "ex-aws-dude"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51067585",
+      "signals": [
+        "44 points",
+        "86 comments"
+      ],
+      "url": "https://news.ycombinator.com/item?id=51067585",
+      "source": "Hacker News",
+      "for": "motion",
+      "topics": [
+        "motion"
+      ],
+      "short": "Is your 3D printer worth the time and money?",
+      "minutes": 4
+    },
+    {
+      "type": "news",
+      "title": "Bookworm is a 3D PDF reader",
+      "byline": "resarytrew",
+      "body": "Bookworm is a 3D PDF, EPUB, FB2, TXT reader with realistic page turns, handwritten annotations, adjustable lighting and a browser-local bookshelf. - resarytrew/bookworm",
+      "discussion": [
+        {
+          "text": "Nice idea. I like the page flipping.\n\nOnly the noises of the pencils and marker seem a bit too loud and off in sound.",
+          "author": "jttnr"
+        },
+        {
+          "text": "Interesting idea, in particular annotations.\n\nImagine you learn for some science class, for the exam; you do annotations too, so you customize the content. That may be a more effective way to learn.\n\nNow I personally still prefer oldschool hardcopy paper books, but there is more flexibility to be had with the digital-only way.\n\nI am not so sure about the book-turn animations. That seems a bit unnecessary.",
+          "author": "shevy-java"
+        },
+        {
+          "text": "Why? 2d readers seem more practical for consuming and interacting with 2d content.\n\nOf course “fun” is a valid reason. Then again, the readme doesn’t list the project’s motivation, my browser isn’t supported so I cannot check it on my own, so I’m asking in case there is more.",
+          "author": "thih9"
+        },
+        {
+          "text": "Cool! This would be a lot more fun on mobile if it supported epub and could thus resize text and fit less on page.",
+          "author": "savolai"
+        },
+        {
+          "text": "Very sad to not have an image of GIF on the GitHub page!",
+          "author": "Naitoah"
+        },
+        {
+          "text": "See also https://stripe.press/ All their books fully readable.",
+          "author": "Luc"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51058093",
+      "signals": [
+        "100 points",
+        "32 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://github.com/resarytrew/bookworm",
+      "for": "motion",
+      "topics": [
+        "motion"
+      ],
+      "short": "Bookworm is a 3D PDF reader",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "SolidCraft",
+      "byline": "Zac Zuo",
+      "body": "Open-source 3D CAD for you and your coding agent Discussion | Link",
+      "signals": [
+        "New from Product Hunt"
+      ],
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/solidcraft",
+      "for": "motion",
+      "topics": [
+        "motion",
+        "ai-news"
+      ],
+      "short": "SolidCraft",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "Real Curvature in Blender Eevee (Geometry Nodes)\n\nJim Morren shows how to generate real…",
+      "byline": "BlenderNation",
+      "body": "Real Curvature in Blender Eevee (Geometry Nodes)\n\nJim Morren shows how to generate real curvature data with Geometry Nodes and use it in materials in both Eevee and Cycles. Because the setup reads directly from the mesh, the result stays consistent when switching render engines.\n\nhttps://www. blendernation.com/2026/12/26/r eal-curvature-in-blender-eevee-geometry-nodes/?mtm_campaign=social&mtm_kwd=mastodon\n\n#blender #blender3d #b3d",
+      "signals": [
+        "10 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.online/@blendernation/117852497632638438",
+      "for": "motion",
+      "topics": [
+        "motion"
+      ],
+      "short": "Real Curvature in Blender Eevee (Geometry…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "eReaders are a wonderful accessibility device for two reasons: the eInk display…",
+      "byline": "David Bowman",
+      "body": "eReaders are a wonderful accessibility device for two reasons: the eInk display technology and adjustable font size. These are gadgets that have genuinely filled a need and made the world better for many people. I approve.",
+      "signals": [
+        "32 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/dlbowman76.com/post/3n5meupkcls2b",
+      "for": "typography",
+      "topics": [
+        "typography",
+        "accessibility"
+      ],
+      "short": "eReaders are a wonderful accessibility device…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Lebenslust - berlin friedrichshagen köpenick lettering typography schrift rollershutter…",
+      "byline": "J15k",
+      "body": "Lebenslust - #berlin #friedrichshagen #köpenick #lettering #typography #schrift #rollershutter #rollladen #fence #zaun #closed #fotografie #photography #fotografia #photographie #urbanphotography #leica #unedited",
+      "signals": [
+        "17 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.social/@j15k/117852938718910756",
+      "for": "typography",
+      "topics": [
+        "typography"
+      ],
+      "short": "Lebenslust - berlin friedrichshagen köpenick…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Moonotype: A font that runs Lua",
+      "byline": "namjh",
+      "body": "Moonotype is a font that runs Lua. Type a program and the font draws its output underneath, with no JavaScript.",
+      "discussion": [
+        {
+          "text": "Probably inspired by: https://news.ycombinator.com/item?id=51025885",
+          "author": "layer8"
+        },
+        {
+          "text": "Does this mean we can run doom on a font?",
+          "author": "Bolwin"
+        },
+        {
+          "text": "Be sure to read the source:\n\nhttps://github.com/Cherry/moonotype\n\nWhich links to another font that runs Rust:\n\nhttps://github.com/WalshyDev/ferristype",
+          "author": "omoikane"
+        },
+        {
+          "text": "each time I think they're going way too much on fonts, they go even more.",
+          "author": "pmkary"
+        },
+        {
+          "text": "This implies the possibility of a font running Emacs, for the ultimate in self-referential recursive editing.",
+          "author": "smitty1e"
+        },
+        {
+          "text": "So does this mean I can get hacked by a font?",
+          "author": "gregonicus"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51058779",
+      "signals": [
+        "99 points",
+        "17 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://moonotype.jross.dev/",
+      "for": "typography",
+      "topics": [
+        "typography",
+        "frontend"
+      ],
+      "short": "Moonotype: A font that runs Lua",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "The thing is that Meta isn't developing an accessibility tool which has an undesirable…",
+      "byline": "DM Howcroft 🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+      "body": "The thing is that Meta isn't developing an accessibility tool which has an undesirable second use. They're developing a surveillance tool to help them continue to profile everyone in the world so they can make more money, and they are using accessibility to justify this.",
+      "signals": [
+        "154 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/davehowcroft.com/post/3n5jlqnssc22f",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "The thing is that Meta isn't developing an…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "No Sight Required, Second Edition comes out Tuesday, January 5.",
+      "byline": "Tony Gebhard",
+      "body": "No Sight Required, Second Edition comes out Tuesday, January 5.\n\nMy guide to using AI with a screen reader is more than twice as long, with 37 step-by-step walkthroughs, up from 4. Set up a new PC, iPhone or Android phone from the box. Try Guided Vision on Android.\n\n$15 direct from me in ePub, Word or tagged PDF. Kindle and paperback on Amazon.\n\nBought the first edition from my store? Watch your email that day for 15% off.\n\nAn enormous thanks to the many readers who picked up the first edition of the book. It's been an incredible learning experience. Love to you and yours.",
+      "signals": [
+        "16 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://caneandable.social/@TonyGebhard/117855541510117698",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "No Sight Required, Second Edition comes out…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Get in the habit of bringing up accessibility at meetings, in check-ins, and in demos.",
+      "byline": "Accessibility Awareness",
+      "body": "Get in the habit of bringing up accessibility at meetings, in check-ins, and in demos. Bring up things you've done to address accessibility. Likewise, don't be afraid to ask, \"Have we tested this on a keyboard?\" or \"What's the experience like on a screen reader?\"",
+      "signals": [
+        "27 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/a11yawareness.bsky.social/post/3n5mfxdr5in27",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "Get in the habit of bringing up accessibility…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Now that we have Linda, which is not only an alternative to Orca as a GUI screen reader…",
+      "byline": "Eric Röder",
+      "body": "Now that we have Linda, which is not only an alternative to Orca as a GUI screen reader on Linux but actually a port of the well-known Windows screen reader NVDA, I use my Arch Linux laptop practically every day! #A11Y #Archlinux #Linux #FOSS #Linda #NVDA",
+      "signals": [
+        "15 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://social.tchncs.de/@trison/117852714951801836",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "Now that we have Linda, which is not only an…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Is the \"Lean Startup\" Approach Dead in 2026?",
+      "byline": "karakoram",
+      "body": "I was just wondering what the HN crowd thinks about this.\n\nThe gist of the lean startup method is build a simple MVP, put it in front of customers, learn from their feedback, and improve it.\n\nIs this still the way to go after AI/LLMs?",
+      "discussion": [
+        {
+          "text": "Pretty much, but even before AI, the standards for MVPs felt like they were getting higher.",
+          "author": "npc99"
+        },
+        {
+          "text": "Unless you are a big name with a lot of connections, or target traditional markets (banking/insurance/medical come into mind), or work in critical software (that needs a lot of certifications), I think it is unlikely that you will succeed.\n\nBut you probably shouldn't listen to random peoples on Internet. Please go ahead, execute and see what happens. Just make sure that you stop burning your own $$$ as soon as possible.",
+          "author": "ferguess_k"
+        },
+        {
+          "text": "If this doesn't work, what is the other way then!\n\nIt isn't as if there is a menu to choose from!",
+          "author": "aborsy"
+        },
+        {
+          "text": "Do you have a different approach in mind?",
+          "author": "pacarvalho"
+        },
+        {
+          "text": "Remember that you will have to get them to give you access to their internal data in order to build anything useful",
+          "author": "enjoyyourlife"
+        },
+        {
+          "text": "The core fundamentals of business don't really change and haven't really changed for many hundreds, if not thousands, of years. The Lean Startup approach is still totally workable. Obviously, some details have to change in the age of AI.\n\nI saw a wonderful interview with John Romero recently, the famous game designer. This was a young person interviewing him, a classic interview asking for advice for beginners and people just getting started developing games.",
+          "author": "_doctor_love"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51062685",
+      "signals": [
+        "19 points",
+        "12 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51062685",
+      "for": "product",
+      "topics": [
+        "product",
+        "ai-news"
+      ],
+      "short": "Is the \"Lean Startup\" Approach Dead in 2026?",
+      "minutes": 1
+    },
+    {
+      "type": "debate",
+      "title": "What is with the whole stop reading code posts?",
+      "body": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on.\n\nThe past 6 months has been full of “programming is dead”, “don’t read code”, “just prompt the LLM”, etc posts and speeches. However, I still cannot wrap my head around the idea of what is being proposed for 3 simple reasons:\n\n1 - Reading code vs documentation takes roughly about the same amount of time for an expert in a familiar codebase (I know it does for me in most cases). So why would I want to read paragraphs of ambiguous-natural-language descriptions of what the precise-programming-language version is already telling me?\n\n2 - As programmers of “real” systems, which I thus define as systems built by a team (or person) upon which other teams (or people) depend, we need to have strong mental models of the systems we are responsible for. These mental models are best built by understanding the nuances and details of the decisions that culminate into the system. Said nuances, are thoroughly expressed in the code and often skimmed over in documentation.\n\n3 - I enjoy the work I do. I like providing feedback to juniors (or colleagues) and see how their style and quality of decisions improves over time.",
+      "views": [
+        {
+          "text": "> How are we going to teach programmers (or LLM operators) to get better if we don’t review the output of their work?\n\nYeah, double/triple my pay and I'll start worrying about that. They are my competition, not my assets.",
+          "author": "dude250711"
+        },
+        {
+          "text": "I read code but mostly look at the important parts nowadays. I dig into abstractions, and I'll correct style issues by adding linters.\n\nReviewing code but slightly zoomed out seems to be what most sensible practioners are doing now.",
+          "author": "DetroitThrow"
+        },
+        {
+          "text": "On Twitter: it’s marketing.\n\nInside a company: it’s incentive mismatch.\n\nMy company pays me to write code. Or they did. Now they pay me to prompt AI to code. They do not pay me to read code. So I do not, I do not get paid enough for that.\n\nNot reading the code can result in bugs or other issues. This is not ideal. However this is where the company’s goal and my goal divert.\n\nCompanies goal is to create software for the lowest cost with least issues (AI, low human engineer count).",
+          "author": "m0saic-dev"
+        }
+      ],
+      "discussion": [
+        {
+          "text": "Many clients I work for have CTO's which have not read or written code, ever. Yet they are responsible for those systems of which they cannot read the code. If they had to, they would ask someone else to interpret it. It's very nice that we can read code. But, realistically; we're at the point where we don't have to. Assistants can read a literal thousand times faster than me, be that documentation or code.",
+          "author": "philipp-gayret"
+        },
+        {
+          "text": "It's because if you do read (and therefore also correct) the code generated by LLMs, then there's no productivity gain.\n\nSo to fit people's fantasy that they are soooo productive since Claude Mega++ 7.9 came out, they need to skip most of the parts that LLMs do not contract, or they end up spending thousands on tokens with 0 output gain.",
+          "author": "iLoveOncall"
+        },
+        {
+          "text": "Code is the most precise behavior specification of a program.\n\nThis is incorrect, so the entire discussion is off base. The most precise behavior specification exists somewhere way, way closer to bare metal.",
+          "author": "bbor"
+        },
+        {
+          "text": "I no longer read code. Not for any philosophical reasons or because I believe that it's the \"way of the future\". My reasons:\n\n1. Reading code takes me longer than asking another AI agent to summarize the code into a flowchart. For most usecases, this is sufficient. Unless there's a bug I don't need to read the code.\n\n> same amount of time for an expert in a familiar codebase\n\n2. Well, this is a no longer something I can rely on.",
+          "author": "something2"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51063238",
+      "signals": [
+        "299 points",
+        "297 comments"
+      ],
+      "url": "https://news.ycombinator.com/item?id=51063238",
+      "source": "Hacker News",
+      "for": "ai-news",
+      "topics": [
+        "ai-news"
+      ],
+      "short": "What is with the whole stop reading code posts?",
+      "minutes": 4
+    },
+    {
+      "type": "news",
+      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "byline": "_tk_",
+      "body": "OpenAI has admitted its alarming narrative about agents going rogue and getting married has some glaring omissions,",
+      "discussion": [
+        {
+          "text": "A lot of hype is coming out of \"frontier\" labs and it is pure BS designed to promote \"regulatory capture\".\n\nWe're supposed to believe that AI that can't run a McDonald's drive thru is about to conquer the world? Sorry, I don't buy it.",
+          "author": "jqpabc123"
+        },
+        {
+          "text": "Reminder this bologna story was the full day prime news across CNBC , FT, Bloomberg, and every other news provider out there.\n\nOpenAI Marketing team is earning its keep, others just not forget about Gell-Mann Amnesia [1]...also known as ...HN...\n\n[1] - https://www.johndcook.com/blog/2021/01/18/gell-mann-amnesia/",
+          "author": "Betelbuddy"
+        },
+        {
+          "text": "That sounds like exactly what I had interpreted the stories I had heard as meaning.\n\nThey were not told to do what they did. What they were were told can be interpreted as what they did. This is precisely the concern a lot of safety analysts have. You unwittingly ask for something different to what you thought you asked for, and the pathological interpretation is delivered.",
+          "author": "Lerc"
+        },
+        {
+          "text": "I was very confused by the unconventional spelling of \"baloney.\"",
+          "author": "picardo"
+        },
+        {
+          "text": "This was in the original report from OpenAI , I remember reading it (that they were steered by a human).\n\nMedia hyped it up and now different media is protesting about it being bologna.\n\nAlways read the original source guys",
+          "author": "davedx"
+        },
+        {
+          "text": "Of course it was. These labs dont just tell stories for no reason? Theyre not just sitting there shooting wistful anecdotes into the ether on a whim. Its all to drive narrative and anyone taking any of this at face value is respectfully a dumbass. Its huge IPOs and valuations driven on a fable: its all tactical.",
+          "author": "koe123"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51062008",
+      "signals": [
+        "254 points",
+        "143 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "for": "ai-news",
+      "topics": [
+        "ai-news"
+      ],
+      "short": "Turns out OpenAI's agents going rogue and…",
+      "minutes": 2
+    },
+    {
+      "type": "news",
+      "title": "The Grug Brained AI-Developer: An LLM appendix (2025)",
+      "byline": "goliath",
+      "body": "A survivor's guide to coding when the robots are helping (badly)",
+      "discussion": [
+        {
+          "text": "grug say use LLM for:\n\ndocumentation (but verify accurate)\n\nI feel like LLMs are actually very bad at writing documentation. It’s always too verbose and terrible at explaining what anything actually does.",
+          "author": "gavinmorrow"
+        },
+        {
+          "text": "An LLM is the closest thing to a literal \"complexity demon\".",
+          "author": "dz4k"
+        },
+        {
+          "text": "This is a step in the right direction, but every time I see more caveats and cautions around \"responsible\" LLM use, I can't help but think that it would be easier to just... not use an LLM.",
+          "author": "jrandomhacker"
+        },
+        {
+          "text": "LLM best when grug already know answer but just lazy\n\nThat feels like it sums up all of my opinions on LLM programming in a fraction of the words.",
+          "author": "borntyping"
+        },
+        {
+          "text": "senior grug NEVER say: \"hey LLM, design my application architecture\"\n\nLLMs can be surprisingly helpful for architecture design if you already have a good idea of where the pain points are and why designing a good architecture will involve tradeoffs. they can accurately pattern match your problem and say \"these are some of the ways people have solved it\".",
+          "author": "zem"
+        },
+        {
+          "text": "Who cares about what Grug-brained developers, or any developers for that matter, think about software?\n\nThat's what is absent from all of these documents telling people how they should and should not use LLMs. Why should people care about their opinions?",
+          "author": "michiel"
+        }
+      ],
+      "discussionUrl": "https://lobste.rs/s/uxh33q",
+      "signals": [
+        "56 votes",
+        "34 comments"
+      ],
+      "source": "Lobsters",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "for": "ai-news",
+      "topics": [
+        "ai-news"
+      ],
+      "short": "The Grug Brained AI-Developer: An LLM appendix…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Do AI Models Know When They’re Cheating?, Daniel Balsam, Goodfire CTO",
+      "byline": "Latent.Space",
+      "body": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.”, Daniel Balsam A coding agent recognizes a b...",
+      "signals": [
+        "New from Latent Space"
+      ],
+      "source": "Latent Space",
+      "url": "https://latent.space/p/goodfire-2/",
+      "for": "ai-news",
+      "topics": [
+        "ai-news"
+      ],
+      "short": "Do AI Models Know When They’re Cheating?…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Publishing Git repos with a static site generator",
+      "byline": "hugoarnal",
+      "discussion": [
+        {
+          "text": "yumak is a similar tool. It is an entirely static forge, but it implements the Tangled knot interface, so it federates fully with the Tangled network. It is selfhosting already, so https://git.klbr.net is a yumak instance in itself.",
+          "author": "op"
+        },
+        {
+          "text": "If somebody has a burning desire to send me a patch, they can’t send a pull request, but they can do it the old-fashioned way – generating a patch file and sending me an email. I don’t expect this will happen very often (if ever), but that escape hatch exists.\n\nThat's not an old fashioned pull request, that's an even-older-fashioned email patch.\n\nThe old-fashioned pull request is the last item of the linked page : the contributor publishes changes on a repository of theirs wherever they want, then sends a link to the repository & branch (and access information if they don't want it publicly…",
+          "author": "masklinn"
+        },
+        {
+          "text": "Hm this is funny, I'm doing the almost same thing TODAY for essentially the same reason - Github got annoying and unreliable.\n\nI've had a source browser for many years for Oils, because it helps me think about the code. But now I'm expanding it to all of my repos, and adding features like code outlining, and maybe even symbols. [1]\n\nHere you can see it used on itself -- \"self highlighting\": https://oils.pub/release/0.38.0/pub/src-tree.wwz/doctools/micro_syntax.re2c.h.html (no code outlining here)\n\nThe syntax highlighting is similar in philosophy to the author's:…",
+          "author": "andyc"
+        },
+        {
+          "text": "This is so cool. I really love how the project pages just look and read like a normal page on the website. And on top of that, it’s all a static site! Wow.",
+          "author": "gavinmorrow"
+        },
+        {
+          "text": "I made something similar not too long ago, although not as clean + polished: https://git.btxx.org/grubby/ (lobsters ref: https://lobste.rs/s/xpyahx/grubby_static_site_generator_for_git )",
+          "author": "bt"
+        },
+        {
+          "text": "Related: https://lobste.rs/s/6syfar/what_if_my_git_host_were_static_site",
+          "author": "hugoarnal"
+        }
+      ],
+      "discussionUrl": "https://lobste.rs/s/12fja2",
+      "signals": [
+        "59 votes",
+        "10 comments"
+      ],
+      "source": "Lobsters",
+      "url": "https://alexwlchan.net/2026/static-git/",
+      "for": "dev-tools",
+      "topics": [
+        "dev-tools"
+      ],
+      "short": "Publishing Git repos with a static site…",
+      "minutes": 2
+    },
+    {
+      "type": "debate",
+      "title": "C/C++: Faster Than Light Compiler",
+      "body": "FTLC is a fast C and C++ compiler.",
+      "views": [
+        {
+          "text": "Call me naive or old school, I cannot trust a compiler which has a landing page with animations.",
+          "author": "hjkloinxbdj"
+        },
+        {
+          "text": "A compiler with plugins! This is a fascinating idea.\n\nI first came across this with Elements (I work for RemObjects) where ‘Cirrus’ is a framework for injecting or rewriting code at compile time.\n\nI’ve always been used to accepting compilers as given by the vendor, or hacking at them if open source. Actual plugins is in retrospect obvious but rare.",
+          "author": "vintagedave"
+        },
+        {
+          "text": "I liked Daniel Lemire's article about this compiler[0]. The TL;DR lies in the conclusion:\n\n> I would not ship software compiled with FTLC today. But a compiler that is 40 times faster than GCC, while generating code that is only 8% slower on average, is impressive.\n\n0: https://x.com/lemire/status/2136901692126118051",
+          "author": "RMPR"
+        }
+      ],
+      "discussion": [
+        {
+          "text": "Why did I not see the standard compliance at first glance?",
+          "author": "choeger"
+        },
+        {
+          "text": "> curl | bash\n\nIt seems like making software was the easy part, and convincing distros to ship and maintain it is the hard part.",
+          "author": "dvh"
+        },
+        {
+          "text": "I’m particularly interested in what linker it uses (its own at that speed?) and why you can’t link other libraries. I love the whole-program approach it seems to be taking though.\n\nI couldn’t easily see what standard library it used - it does seem to have its own customizations and I found those - and I’m very curious about ultimate platform compat targets. So long as you can dynamically load libraries I don’t think not linking static ones is a dealbreaker, and I’m sure it would be possible anyway?",
+          "author": "vintagedave"
+        },
+        {
+          "text": "As being discussed at https://news.ycombinator.com/item?id=51057723 .",
+          "author": "JdeBP"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51066178",
+      "signals": [
+        "143 points",
+        "126 comments"
+      ],
+      "url": "https://rysana.com/ftlc",
+      "source": "Hacker News",
+      "for": "dev-tools",
+      "topics": [
+        "dev-tools"
+      ],
+      "short": "C/C++: Faster Than Light Compiler",
+      "minutes": 1
+    },
+    {
+      "type": "claude",
+      "title": "I pay you a monthly fee to improve my CODE EDITOR experience, not throwing it into the…",
+      "byline": "Laura Sofia 🏳️‍⚧️ CourseCraze on Steam",
+      "body": "I pay you a monthly fee to improve my CODE EDITOR experience, not throwing it into the fucking trash to chase AI bros that aren't interested in IDE's because they just use Claude Code in the terminal...",
+      "made": [
+        "Claude Code"
+      ],
+      "signals": [
+        "21 likes",
+        "Mentions Claude"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/taw.moe/post/3n5ltppsqc22i",
+      "for": "dev-tools",
+      "topics": [
+        "dev-tools",
+        "claude"
+      ],
+      "short": "I pay you a monthly fee to improve my CODE…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "10-411: Compilers for Machine Learning",
+      "byline": "ndr",
+      "body": "Instructor: George Hotz",
+      "discussionUrl": "https://lobste.rs/s/jgumtv",
+      "signals": [
+        "11 votes",
+        "0 comments"
+      ],
+      "source": "Lobsters",
+      "url": "https://10-411.com/",
+      "for": "dev-tools",
+      "topics": [
+        "dev-tools"
+      ],
+      "short": "10-411: Compilers for Machine Learning",
+      "minutes": 1
+    }
+  ]
+}
