@@ -1,0 +1,956 @@
+{
+  "edition": 45,
+  "date": "2027-01-02",
+  "dateLabel": "Saturday 2 Jan",
+  "minutes": 9,
+  "generatedAt": "2027-01-02T08:33:58.539Z",
+  "topicList": [
+    {
+      "id": "ai-design",
+      "label": "AI design tools"
+    },
+    {
+      "id": "claude",
+      "label": "Built with Claude"
+    },
+    {
+      "id": "ux-research",
+      "label": "UX research"
+    },
+    {
+      "id": "ui-craft",
+      "label": "UI craft"
+    },
+    {
+      "id": "design-systems",
+      "label": "Design systems"
+    },
+    {
+      "id": "frontend",
+      "label": "Front-end"
+    },
+    {
+      "id": "motion",
+      "label": "Motion and 3D"
+    },
+    {
+      "id": "typography",
+      "label": "Typography"
+    },
+    {
+      "id": "accessibility",
+      "label": "Accessibility"
+    },
+    {
+      "id": "product",
+      "label": "Product and startups"
+    },
+    {
+      "id": "ai-news",
+      "label": "AI news"
+    },
+    {
+      "id": "dev-tools",
+      "label": "Dev tools"
+    }
+  ],
+  "stories": [
+    {
+      "type": "claude",
+      "title": "Me: *Sees a programming related \"how to\" video on youtube, clicks it* The video:…",
+      "byline": "Luna 🦊🇩🇰",
+      "body": "Me: *Sees a programming related \"how to\" video on youtube, clicks it* The video: *immediately shows the claude code interface* Me: *unsubscribes*",
+      "made": [
+        "Claude Code"
+      ],
+      "signals": [
+        "975 likes",
+        "Mentions Claude"
+      ],
+      "dek": "Me: *Sees a programming related \"how to\" video on youtube, clicks it* The video: *immediately shows the…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/lunafoxgirlvt.foxgirls.gay/post/3n62h5vmsjs26",
+      "topics": [
+        "ai-design",
+        "claude",
+        "ui-craft"
+      ],
+      "short": "Me: *Sees a programming related \"how to\" video…",
+      "minutes": 1
+    },
+    {
+      "type": "claude",
+      "title": "mi1gba – Run Monkey Island 1 on a GBA",
+      "byline": "iamjackg",
+      "body": "As I wrote in the README, I want to be extremely upfront that this project was written entirely by Claude. With Anthropic's 2x token limits, I decided to have some fun and give in to full vibe coding.\n\nThis is a SCUMM interpreter built specifically to run The Secret of Monkey Island on the Game Boy Advance. The game is fully playable from start to end on real hardware. It was an interesting (and somewhat harrowing) experience to build this over the last couple of days. It went from a random morning prompt to complete very quickly.\n\nIt supports full voice acting, MIDI or recorded music, English/Italian text, and the hint system from the Special Edition.\n\nClaude and I worked on revamping the UX/UI to work on a GBA, so the cross cursor is gone and you instead control Guybrush directly with the D-Pad. The repo contains a script to generate the ROM from different combinations of original game files you might own.\n\nIn case anybody is interested in a timeline/history of how this came to be, I asked Claude to keep a diary [0] of everything we did, tracking what ideas were mine and what it came up with on its own.\n\nThis was all done with Opus 5.6.\n\n0: https://blog.jackgaino.com/monkey-island-gba-diary-db5158de/",
+      "made": [
+        "Claude"
+      ],
+      "discussion": [
+        {
+          "text": "A highly impressive (non-AI?) port to the C64 has been in the making for some time. Preview: https://youtu.be/eJ4ymOL51rk",
+          "author": "dloss"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51148773",
+      "signals": [
+        "Show HN",
+        "26 points",
+        "2 comments",
+        "Mentions Claude"
+      ],
+      "source": "Hacker News",
+      "url": "https://github.com/iamjackg/mi1gba",
+      "topics": [
+        "ai-design",
+        "claude",
+        "ui-craft",
+        "ai-news"
+      ],
+      "short": "mi1gba – Run Monkey Island 1 on a GBA",
+      "minutes": 1
+    },
+    {
+      "type": "claude",
+      "title": "claude-opus-5.6-jailbreak: Claude Opus 5.6 Jailbreak refers to adversarial prompting techniques, system-prompt overrides, or wrapper configurations designed to bypass safety guardrails and content moderation policies in a hypothetical or unverified Claude Opus 5.6 model release",
+      "byline": "StitchLocksmith",
+      "body": "Claude Opus 5.6 Jailbreak refers to adversarial prompting techniques, system-prompt overrides, or wrapper configurations designed to bypass safety guardrails and content moderation policies in a hypothetical or unverified Claude Opus 5.6 model release.",
+      "made": [
+        "Claude"
+      ],
+      "signals": [
+        "135 stars this week",
+        "Mentions Claude"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/StitchLocksmith/claude-opus-5.6-jailbreak",
+      "topics": [
+        "ai-design",
+        "claude"
+      ],
+      "short": "claude-opus-5.6-jailbreak: Claude Opus 5.6…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "machine-design: Design physical things with Claude: it does the math, models the parts in 3D, and makes STEP files, drawings and a parts list",
+      "byline": "arminkhaleghirod",
+      "body": "A Claude skill for designing physical things. Describe a machine, a fixture, a frame or a mechanism, and Claude works out the sizes, models it in 3D and gives you files you can send to a shop.\n\nOpen this one in 3D What you get • A 3D model made of separate parts, with real materials and weights, down to the washers • The calculations behind the sizes, each with the limit it was checked against • STEP files, PDF drawings and a parts list in Excel • For bigger projects, a web page where you can cut the model open, pull it apart and read the report\n\nThe model shows up in your browser while Claude builds it, so you can watch and change your mind early. Install",
+      "made": [
+        "Claude",
+        "Python"
+      ],
+      "signals": [
+        "38 stars this week",
+        "Mentions Claude"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/arminkhaleghirod/machine-design",
+      "topics": [
+        "ai-design",
+        "claude",
+        "motion"
+      ],
+      "short": "machine-design: Design physical things with…",
+      "minutes": 1
+    },
+    {
+      "type": "debate",
+      "title": "What career will you switch to when AI replaces developers?",
+      "body": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779",
+      "views": [
+        {
+          "text": "If you want job safety: anything healthcare related, where you deal with actual humans.\n\nPersonally: hardware, most likely, though the fun parts are also getting automated fast. That also means you can approach ambitious hardware projects without the technical knowledge and experience (which is exciting and scary, I don’t like having to rely so much on LLMs)",
+          "author": "dgellow"
+        },
+        {
+          "text": "I like what you said in May 7, 2025: \"I'm thinking pastry chef or line cook.\"\n\nI'm not sure when AI will get good enough for that, but given how much still isn't automated in food prep, it's a nice thought. No idea if the reality as is I see on documentaries though.",
+          "author": "ben_w"
+        },
+        {
+          "text": "I will tell you if you tell me under which rock you will hide when the sky falls down?",
+          "author": "soon_to_be_sb"
+        }
+      ],
+      "discussion": [
+        {
+          "text": "Bespoke Super Intelligence Wedding Planning",
+          "author": "Den_VR"
+        },
+        {
+          "text": "Something with rope-access and engineering is cool",
+          "author": "piqalxor"
+        },
+        {
+          "text": "> when AI replaces developers?\n\nWell, when? How much longer do we have to wait? They promise it every single year, but it never happens, it’s just marketing: \"Next year they’ll be replaced.\" Yeahh..\n\nСan’t wait, I’ll just go live on the streets; I’ve got plenty of experience managing homeless people.",
+          "author": "Kuriruri"
+        },
+        {
+          "text": "Retiree, hobby farmer, medical device sales, RN, massage therapist are all top of my list now.",
+          "author": "DGAP"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51146328",
+      "signals": [
+        "536 points",
+        "1067 comments"
+      ],
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "source": "Hacker News",
+      "topics": [
+        "ai-design"
+      ],
+      "short": "What career will you switch to when AI…",
+      "minutes": 1
+    },
+    {
+      "type": "steal",
+      "title": "How software development lost its way, and how we can continue to make serious software",
+      "byline": "radex",
+      "body": "As I write this, I am in a state of mourning. The world of serious software development had been declining for a long time now, but now it is near death. People are leaving our world in droves for agentic pastures new.",
+      "discussion": [
+        {
+          "text": "The largest issue with evaluating AI/LLM usage in coding habits at the moment I believe is the idea that the next version of the product will be good enough to clean up any tech debt/extraneous complexity that is created today. At the same time, these advanced AIs have been available for such a short period of time, that it is difficult to have any objective data evaluating whether this claim could be true or will certainly not be.",
+          "author": "siru"
+        },
+        {
+          "text": "Arguing that the point of programming is \"understanding\" is extremely slippery. Firstly, understanding of what? The article talks about understanding the code. But understanding the problem domain and user needs are always the most important.\n\nSecondly, understanding of code is always partial. You can't have a simple model of a complex system without discarding something>\n\nThirdly, people often confuse the feeling of understanding for actually understanding. Every single bug ever written proves that!",
+          "author": "Doctor-X"
+        },
+        {
+          "text": "If I was nearning my retirement age, this is what I would choose to believe. But this is a rather unhelpful take for someone that has still well over 30 years to go in their career. Understanding your codebase, code and concepts are helpful, sure. And it's irresponsible to totally rely on LLMs without any understanding what you let it produce, especially when making 'serious software'. However, you are increasingly unhirable or, if you create your own business, uncompetitive, if you don't take avail of LLMs.",
+          "author": "louwers"
+        },
+        {
+          "text": "I was surprised that the article/Q&A didn't address code and security review.\n\nAt this point, if you're making \"serious software\" and you're not having the best available models help review it for security defects, you're not being professionally responsible.\n\nSource: I thought I had a good understanding of how to write secure software, based on 25+ years of experience. The agents have been tearing my stuff apart.",
+          "author": "simonw"
+        }
+      ],
+      "discussionUrl": "https://lobste.rs/s/wptag8",
+      "signals": [
+        "26 votes",
+        "29 comments"
+      ],
+      "source": "Lobsters",
+      "url": "https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/",
+      "topics": [
+        "ai-design"
+      ],
+      "short": "How software development lost its way, and how…",
+      "minutes": 2
+    },
+    {
+      "type": "news",
+      "title": "TypeKite",
+      "byline": "Berkay Sargın",
+      "body": "The AI keyboard that asks before it changes your text Discussion | Link",
+      "signals": [
+        "New from Product Hunt"
+      ],
+      "source": "Product Hunt",
+      "url": "https://www.producthunt.com/products/typekite",
+      "topics": [
+        "ai-design"
+      ],
+      "short": "TypeKite",
+      "minutes": 1
+    },
+    {
+      "type": "wildcard",
+      "title": "North Clear Creek Falls in Creede, Colorado",
+      "body": "A stunning waterfall is home to a rare, well-traveled bird\n\nAlong Colorado 149 sits a stunning waterfall on North Clear Creek. The water falls over erosion-resistant Nelson Mountain Tuff, which is 27-million-year-old solidified ash from the San Juan volcanic complex. The falls are about 100 feet tall, plunging into a box canyon. Additionally, the falls are less than a quarter mile off of the highway, and it is an easy hike to view the falls. The waterfall is also home to the rare American black swift. The black swift is one of the most mysterious birds in the US. The black swift is known to nest in caves and near waterfalls.",
+      "signals": [
+        "New from Atlas Obscura"
+      ],
+      "source": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/places/north-clear-creek-falls",
+      "topics": [
+        "ai-design"
+      ],
+      "short": "North Clear Creek Falls in Creede, Colorado",
+      "minutes": 1
+    }
+  ],
+  "more": [
+    {
+      "type": "claude",
+      "title": "You can't ever change your Anthropic email",
+      "byline": "azalemeth",
+      "body": "I am sure this \"isn't news\" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot ever change your email associated with your Anthropic personal account. She has an active subscription with Claude and downloading / exporting information sends it to the (now inaccessible) email account. The helpful chatbot just says \"By design, it is not possible to change your email account on a personal subscription. Export your data, cancel the subscription and delete this account and then create and import data into a new one\".\n\nI cannot believe how user-hostile this is. Most providers let you have more than one address associated with an account precisely to mitigate against this problem.\n\nSee, e.g.: https://support.claude.com/en/articles/8452276-how-do-i-change-the-email-address-associated-with-my-account\n\n> \"It's not possible to change the email address associated with your Claude account at this time.\"",
+      "made": [
+        "Claude"
+      ],
+      "discussion": [
+        {
+          "text": "Amazing, it's such a dumb decision that there must be a reason behind it. Did they vibe code their customer account database schema and email address is the primary key instead of a UUID?\n\nAdditionally, quite sure this would fall foul of the GDPR. A citizen has the right to rectification, they must be able to correct existing incorrect information held about them.",
+          "author": "ZoneZealot"
+        },
+        {
+          "text": "> Most providers let you have more than one address associated with an account precisely to mitigate against this problem.\n\nWhaaat? Most? I can’t think of any that wasn’t forced by corporations to and there are only a few.",
+          "author": "misiek08"
+        },
+        {
+          "text": "I suppose you can register a second account with a different email, although you will lose your history and stuff",
+          "author": "enlyth"
+        },
+        {
+          "text": "Yeah it's probably due to their magic link implementation, so the email is the key to querying user data as well as removing the need for a password. I actually never thought about what would happen if I lost access to that email until now.",
+          "author": "skeledrew"
+        },
+        {
+          "text": "ChatGPT / Codex has a similar issue as it's afaik still not possible to change the phone number associated with an account.",
+          "author": "gst"
+        },
+        {
+          "text": "Thrilled to see the HN front page turning into the crowdsourced Issues tab and FAQ comments page for Claude.ai.\n\nAnother day of intellectually gratifying curiosity on\n\nhttps://anthropic-complaints-department.ycombinator.com",
+          "author": "slacktivism123"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51145835",
+      "signals": [
+        "424 points",
+        "288 comments",
+        "Mentions Claude"
+      ],
+      "source": "Hacker News",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "for": "claude",
+      "topics": [
+        "claude",
+        "ai-news"
+      ],
+      "short": "You can't ever change your Anthropic email",
+      "minutes": 2
+    },
+    {
+      "type": "news",
+      "title": "Claude, draw me a Lincoln Memorial Promenade design we can use as a placeholder so we…",
+      "byline": "Roger Parloff",
+      "body": "Claude, draw me a Lincoln Memorial Promenade design we can use as a placeholder so we can purport to approve it before midnight, when we lose the votes. Also, write me some bylaw changes so the commission can't reverse us after we lose the votes. (Happy New Year!) www.nytimes.com/2026/12/31/u...",
+      "signals": [
+        "378 likes",
+        "Mentions Claude"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/rparloff.bsky.social/post/3n623aup6uk2q",
+      "for": "claude",
+      "topics": [
+        "claude"
+      ],
+      "short": "Claude, draw me a Lincoln Memorial Promenade…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "\"person who discovered an arbitrary code execution exploit in Super Mario Bros using…",
+      "byline": "Triple-Q",
+      "body": "\"person who discovered an arbitrary code execution exploit in Super Mario Bros using Claude was creeped out by somebody who vibecoded a weird song made for them using said ACE exploit\"",
+      "signals": [
+        "664 likes",
+        "Mentions Claude"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/triple-q.bsky.social/post/3n5zxwi7eps2i",
+      "for": "claude",
+      "topics": [
+        "claude",
+        "ai-design"
+      ],
+      "short": "\"person who discovered an arbitrary code…",
+      "minutes": 1
+    },
+    {
+      "type": "debate",
+      "title": "What tools are you using to avoid AI lock in?",
+      "body": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster.\n\nFurthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops.\n\nWith all of that in mind, what tools and models are you using to avoid vendor lock in?",
+      "views": [
+        {
+          "text": "Tbh. I don't see an issue yet. The setup for coding with agents got a lot easier and smaller.\n\nNo plugins anymore, no /goal, less checking things.\n\nI'm not worried at all switching from left to right, especially as AI makes it even faster to just switch from one vendor sdk to another.\n\nI also don't feel that its the right time yet to jump the ship to open models (despite me beeing quite pissed at Anthropic, good reason to try ChatGPT again instead /shrug) due to their quality in comparision to…",
+          "author": "origini"
+        },
+        {
+          "text": "I think there may be an additional issue of AI lock-in in general, not vendor specific, due to practices like vibe coding without reviewing changes, and insufficient control over the changes AI is making.\n\nThe issue is that unless you control how you use it, AI seems to have a tendency to flatten structure, avoid libraries, and generally not stick to the design principles that humans had arrived at to make software development manageable for humans, and easier to reason about.\n\nI think some…",
+          "author": "HarHarVeryFunny"
+        },
+        {
+          "text": "I would go as far as to say there is no longer vendor lock in anymore. You can use one tool today and when you want to switch, ask your coding agent to switch to any other tool.\n\nThe only exception right now is if the service you use doesn't let you export data programmatically and won't provide it to you on request, but services like this are fading away",
+          "author": "andrewzeno"
+        }
+      ],
+      "discussion": [
+        {
+          "text": "Tbh. I don't see an issue yet. The setup for coding with agents got a lot easier and smaller.\n\nNo plugins anymore, no /goal, less checking things.\n\nI'm not worried at all switching from left to right, especially as AI makes it even faster to just switch from one vendor sdk to another.\n\nI also don't feel that its the right time yet to jump the ship to open models (despite me beeing quite pissed at Anthropic, good reason to try ChatGPT again instead /shrug) due to their quality in comparision to Frontier.\n\nalso i'm waiting for a lot more hardware with more/better bandwidth to compute ratio…",
+          "author": "origini"
+        },
+        {
+          "text": "Branch Context is an optional, agent-neutral practice for keeping useful working memory. https://github.com/mikebd/ai-agent-skills#branch-context",
+          "author": "mikebd"
+        },
+        {
+          "text": "I think there may be an additional issue of AI lock-in in general, not vendor specific, due to practices like vibe coding without reviewing changes, and insufficient control over the changes AI is making.\n\nThe issue is that unless you control how you use it, AI seems to have a tendency to flatten structure, avoid libraries, and generally not stick to the design principles that humans had arrived at to make software development manageable for humans, and easier to reason about.\n\nI think some people just assume that today's AI slop, or technical debt, can be fixed by tomorrows better AI, but…",
+          "author": "HarHarVeryFunny"
+        },
+        {
+          "text": "I run https://smalldocs.org / https://github.com/espressoplease/smalldocs - a harness/agent agnostic artifact layer.",
+          "author": "FailMore"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51147014",
+      "signals": [
+        "505 points",
+        "456 comments",
+        "Mentions Claude"
+      ],
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "source": "Hacker News",
+      "for": "claude",
+      "topics": [
+        "claude",
+        "ai-news"
+      ],
+      "short": "What tools are you using to avoid AI lock in?",
+      "minutes": 3
+    },
+    {
+      "type": "steal",
+      "title": "UX Quiz: 2026 Year in Review",
+      "byline": "Raluca Budiu",
+      "body": "Test your usability knowledge by taking our quiz. All questions and answers are based on articles that we published last year.",
+      "signals": [
+        "New from Nielsen Norman Group"
+      ],
+      "source": "Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/ux-quiz/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+      "for": "ux-research",
+      "topics": [
+        "ux-research"
+      ],
+      "short": "UX Quiz: 2026 Year in Review",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "I typeset 27,000 books to make a new literature archive",
+      "byline": "michaelbenko",
+      "body": "I'm Michael, the typesetter behind a new book archive, Whimsy.FM.\n\nThere was an attack on books this year. I felt sick reading about books being sourced, chopped, scanned, and then hoarded by labs.\n\nI felt defenseless hearing about last editions of rare books being purchased, chopped, and shredded. Only ever to be read by an LLM's eyes.\n\nSo I started Whimsy.FM. A human archive of the greatest books. Typeset in a lovely way, offered in formats everyone can enjoy.\n\nI'm releasing these free to the public. Whimsy.fm leans into Universal Design by offering the following editions of every book side by side:\n\nEPUB PDF Braille (.brf and eBraille) Dyslexia-Friendly PDF Large Print PDF\n\nAs well as my personal favorite, DARK MODE PDFs. We all know your dark heart is craving to read Dickens in lovely bleak coal black.\n\nWhimsy.FM is the home for all of these books. It's also a haven for listening to free audiobooks of 4,973 of these titles.\n\nYou might ask, what makes us different than other archives?\n\nWhimsy.FM defines itself on a beautiful, clean typeset that goes 27,000 books deep.\n\nI have a background in eBook production, having worked as a production associate in an early eBook division of a top publisher.\n\nI have the most immense respect for other archives and I am not trying to compete with them. What we are doing is building on their work by leaning into typesetting and formatting, taking raw scans and EPUBs which may be a little messy, and using best typesetting practices to make the most beautiful, clean version of them.\n\nWe're also making gorgeous covers for each book, pressed from Museum archives of Public Domain paintings.\n\nYou can browse the books and download as many of them as you like, all without logging in. It's Public Domain Day today, so Winnie-the-Pooh and 290 other new books just dropped!\n\nHere's to making your 2027 a touch more whimsical!\n\n-Michael\n\nPS: Want to try typesetting? Hit Typeset & Gift on any book page and make a custom typesetting of it. Choose the paper and text color (yes, we have purple and green paper) and make an inscription to a loved one.\n\nJust be careful. Typesetting is addictive.",
+      "discussion": [
+        {
+          "text": "Impressive.\n\nThe Waves, Virginia Woolf dark mode PDF, just like that.\n\nSomething I didn’t know I needed.",
+          "author": "yepyoukno"
+        },
+        {
+          "text": "- The filenames use \"-\" for spaces and as a separator, e.g. \"the-waves-woolf-whimsy.epub\" which makes it impossible to parse.\n\n- My ebook reader renders the first line of that book as:\n\nPART I THE sun had not yet risen. The sea was indistinguishable\n\n- The Parts are not separated or navigable from a contents page.",
+          "author": "damnitbuilds"
+        },
+        {
+          "text": "Try reading Bellarion the Fortunate in the browser: the first paragraph is missing. Bug?",
+          "author": "treetalker"
+        },
+        {
+          "text": "Confession: I hate made-up covers. I get why they are a thing, but they lose the work the author and publisher put into presenting the book. This is also my biggest gripe with standard ebooks (and I LOVE) standard ebooks.",
+          "author": "mawise"
+        },
+        {
+          "text": "the table of contents for H. G. Wells 30 Strange Stories ( https://whimsy.fm/archive/30-strange-stories-wells ) looks strange in all pdf:\n\nChapter I, 30 Strange Stories . 1\n\nChapter I . . . . . . . . . . . .186\n\nChapter II . . . . . . . . . . . 190\n\nChapter III . . . . . . . . . . .192\n\nChapter IV . . . . . . . . . . . 195\n\nChapter V . . . . . . . . . . . .197\n\nChapter I . . . . . . . . . . . .285\n\nChapter II . . . . . . . . . . . 290\n\nChapter III . . . . . . . . . . .296",
+          "author": "daureg"
+        },
+        {
+          "text": "Great work. Are you able to add a bookmarking feature?\n\nI think a user should be able to click Read on a book and then after a while click on any word, and then come back later to continue where they left off.\n\nAlso, adding notes would be good too, say around a particularly interesting sentence - and for public notes, that would make it more like what genius.com is for lyrics.",
+          "author": "adrianwaj"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51147606",
+      "signals": [
+        "Show HN",
+        "20 points",
+        "20 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://whimsy.fm/archive",
+      "for": "ui-craft",
+      "topics": [
+        "ui-craft",
+        "ai-news"
+      ],
+      "short": "I typeset 27,000 books to make a new…",
+      "minutes": 4
+    },
+    {
+      "type": "steal",
+      "title": "Pip and the Lantern Workshop: A Storybook Guide to AI Agent Factories",
+      "byline": "amananandrai",
+      "body": "This is part of the Pip the Robot series. Pip has already learned to remember, to settle arguments...",
+      "discussionUrl": "https://dev.to/amananandrai/pip-and-the-lantern-workshop-a-storybook-guide-to-ai-agent-factories-2kgl",
+      "signals": [
+        "20 reactions",
+        "2 comments"
+      ],
+      "source": "Dev.to",
+      "url": "https://dev.to/amananandrai/pip-and-the-lantern-workshop-a-storybook-guide-to-ai-agent-factories-2kgl",
+      "for": "design-systems",
+      "topics": [
+        "design-systems",
+        "ai-news"
+      ],
+      "short": "Pip and the Lantern Workshop: A Storybook…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "i wrote a new years post yday but then had to fix my css a lot lol!!!",
+      "byline": "BB Wolfclaw",
+      "body": "i wrote a new years post yday but then had to fix my css a lot lol!!! tell me ur new years resolutions!!! wolfieworld.com/blog/post/20...",
+      "signals": [
+        "35 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/wolfieworld.bsky.social/post/3n63oflc7tc2q",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "i wrote a new years post yday but then had to…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "5 CSS snippets every front-end dev should know in 2027\n\nhttps://…",
+      "byline": "Adam Argyle",
+      "body": "5 #CSS snippets every front-end dev should know in 2027\n\nhttps:// nerdy.dev/5-css-snippets-every -front-end-developer-should-know-in-2027",
+      "signals": [
+        "12 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://front-end.social/@argyleink/117885827650504749",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "5 CSS snippets every front-end dev should know…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "5 #CSS snippets every front-end dev should know in 2027 nerdy.dev/5-css-snippe...",
+      "byline": "Adam Argyle",
+      "body": "5 #CSS snippets every front-end dev should know in 2027 nerdy.dev/5-css-snippe...",
+      "signals": [
+        "27 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/nerdy.dev/post/3n5zufqssyk23",
+      "for": "frontend",
+      "topics": [
+        "frontend"
+      ],
+      "short": "5 #CSS snippets every front-end dev should…",
+      "minutes": 1
+    },
+    {
+      "type": "claude",
+      "title": "I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather",
+      "byline": "amananandrai",
+      "body": "Claude Opus 5.6 dropped, and my feed filled up with 3D scenes. Realistic-looking ones, made with...",
+      "made": [
+        "Claude",
+        "Three.js"
+      ],
+      "discussionUrl": "https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp",
+      "signals": [
+        "42 reactions",
+        "27 comments",
+        "Mentions Claude"
+      ],
+      "source": "Dev.to",
+      "url": "https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp",
+      "for": "motion",
+      "topics": [
+        "motion",
+        "claude"
+      ],
+      "short": "I rebuilt India's monuments in three.js with…",
+      "minutes": 1
+    },
+    {
+      "type": "build",
+      "title": "Big Dill – Pickleball in the browser",
+      "byline": "zhengmingw",
+      "body": "Hey HN! I'm an avid pickleball fan and wanted a way to play with friends when we were away.\n\nI spent the last couple of months building Big Dill, a 3D multiplayer pickleball game that runs entirely in the browser. I first tried building the multiplayer infrastructure by hand, but switching to Cloudflare Workers/Durable Objects made things so much simpler.\n\nMy friends and I have been having a blast playing it, so I figured I'd share it here. Would love any feedback!",
+      "made": [
+        "Cloudflare"
+      ],
+      "discussion": [
+        {
+          "text": "Really nice, and surprisingly difficult!",
+          "author": "tjansen"
+        },
+        {
+          "text": "This is really fun! Does an app exist for it? It'd also be fun to play with friends eg with Game Pigeon",
+          "author": "boldi"
+        },
+        {
+          "text": "This is really cool!\n\nI’d like see a version that’s more strategy based vs skill based.\n\nMake it turn based and then each turn you choose where to move and then where to hit.\n\nYou’d think there would be a way to isolate just the strategy component of pickleball and it would train you to think more strategically in real games.",
+          "author": "bilsbie"
+        },
+        {
+          "text": "I played real pickleball for the first time a couple of days ago with my family, it was so much fun. It's like tennis and table tennis combined but more fun as you run around. Good exercise too.",
+          "author": "abednego_gomes"
+        },
+        {
+          "text": "Great game, intuitive controls, a lot of fun.\n\nDid you rip the controls from an existing racquet sport video game or did you come up with them yourself?",
+          "author": "Affric"
+        },
+        {
+          "text": "Love the point replays! And Presidio wall is quite accurate",
+          "author": "aurimasbalciuna"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51148106",
+      "signals": [
+        "Show HN",
+        "49 points",
+        "17 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://playbigdill.com/",
+      "for": "motion",
+      "topics": [
+        "motion"
+      ],
+      "short": "Big Dill – Pickleball in the browser",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "There's so much to love about this cover.",
+      "byline": "Michael Ekstrand",
+      "body": "There's so much to love about this cover. The evocative four-color artwork. The absolutely unhinged theme (complementary) (what do St. Martha and a tarasque have to do with cooking?). And the typography. I am in love with this typography. So clean, elegant, and wacky in the best way.",
+      "signals": [
+        "63 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/md.ekstrandom.net/post/3n62sdqnedc2a",
+      "for": "typography",
+      "topics": [
+        "typography"
+      ],
+      "short": "There's so much to love about this cover.",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "TexFont: a font that typesets LaTeX\n\nhttps:// theblazehen.github.io/texfont/\n\nlatex…",
+      "byline": "jbz",
+      "body": "TexFont: a font that typesets LaTeX\n\nhttps:// theblazehen.github.io/texfont/\n\n#latex #science #typography",
+      "signals": [
+        "11 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://indieweb.social/@jbz/117886475480414259",
+      "for": "typography",
+      "topics": [
+        "typography"
+      ],
+      "short": "TexFont: a font that typesets LaTeX\n\nhttps://…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Tunera wishes you a beautiful year / Tunera les desea un magnífico año / Tunera vous…",
+      "byline": "Tunera Type Foundry",
+      "body": "Tunera wishes you a beautiful year / Tunera les desea un magnífico año / Tunera vous souhaite une belle année !\n\nFonts in use: Ampoule by @ daytonamess ; Pescante Luperca & undisclosed future typeface by @ tainome\n\n#happyNewYear #2027 #greetings #carteDeVœux #feliz2027 #typography #poster #typeDesign #design",
+      "signals": [
+        "9 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.design/@tunera/117885642128012460",
+      "for": "typography",
+      "topics": [
+        "typography"
+      ],
+      "short": "Tunera wishes you a beautiful year / Tunera…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Periodic reminder: You can use the shower chair if you're non-disabled!",
+      "byline": "Moths in a human suit (they/them)",
+      "body": "Periodic reminder: You can use the shower chair if you're non-disabled! It's ok to need a rest. It's not lazy to use pre-prepped ingredients, household aids & accessibility devices whether ur disabled or non-disabled. Making your life a bit physically easier in this shit-show world is ✨OK✨…",
+      "signals": [
+        "88 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/lycomorpha.bsky.social/post/3n636k46p722t",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "Periodic reminder: You can use the shower…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "I have a similar contraption of my own design.",
+      "byline": "In search of Ganymede",
+      "body": "I have a similar contraption of my own design. My mind always asks: Can this be adapted for other uses and so the concept of the door swing becomes an accessibility/mobility solution and, I might add, good entertainment value. I use it less these days but can break it out for special occasions.",
+      "signals": [
+        "85 likes"
+      ],
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/jizzmasterneo.bsky.social/post/3n62ewydjm22p",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "I have a similar contraption of my own design.",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Electronics accessibility question: Is there like an app or something for reading…",
+      "byline": "JWcph, Radicalized By Decency",
+      "body": "Electronics accessibility question: Is there like an app or something for reading resistor values when you're colorblind?\n\nI try to keep these bastards in their bags but I already have a few rogues & with red-green spectrum displacement, I won't even try to decode the color bands... 😝\n\n#electronics #accessibility",
+      "signals": [
+        "10 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://helvede.net/@jwcph/117886652348958076",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "Electronics accessibility question: Is there…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "New York's website accessibility law for state agencies took effect today.",
+      "byline": "The Blind Page",
+      "body": "New York's website accessibility law for state agencies took effect today.\n\nAgencies must meet WCAG AA, using the most current version (2.2 right now), so the law keeps up as WCAG changes. It applies to new sites and redesigns, and agencies that can't comply must post a yearly progress report.\n\nIt leaves out mobile apps, documents and third-party content.\n\nFull video: https:// youtu.be/-oUfvZ41l-0\n\n#Accessibility #a11y #WCAG #NewYork #Blind",
+      "signals": [
+        "11 boosts and favourites"
+      ],
+      "source": "Mastodon",
+      "url": "https://mastodon.social/@theblindpage/117889230909303678",
+      "for": "accessibility",
+      "topics": [
+        "accessibility"
+      ],
+      "short": "New York's website accessibility law for state…",
+      "minutes": 1
+    },
+    {
+      "type": "news",
+      "title": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
+      "byline": "vu3rdd",
+      "body": "I asked rms what the current stand of GNU project on LLM generated code is, he said he posted a message on gnu-prog mailing list last week and also into gnu.org. I didn't find anything on gnu.org other than the above link (which has a May '26 date). This is mostly a legal-only perspective on LLMs from GNU project.",
+      "discussion": [
+        {
+          "text": "Perhaps we will eventually conclude that that particular code is safe.\n\nFrom one point of view, I find this very rational. We really need to make sure that the output of LLMs is safe and correct.\n\nBut OTOH, the number of exploits found in GNU programs by LLMs these days suggests asking the question: are we really the best arbiters of what code is safe and what code isn't?",
+          "author": "dark_grimoire"
+        },
+        {
+          "text": "I'm particularly curious about the suggestion that incorporating uncopyrightable material into a program might invalidate the copyright on the program as a whole. How does this differ from incorporating public domain code, or indeed writing something sufficiently trivial that it doesn't qualify for copyright protection in the first place? I understand why an organization whose entire licensing strategy depends on copyright enforcement would be concerned about provenance, but there's something wonderfully ironic about the Free Software Foundation being concerned that some software might be…",
+          "author": "Quin"
+        },
+        {
+          "text": "There's some irony here. The inability to copyright a piece of software is entirely compatible with the objectives of open source. It removes the need for copyright license on that software in the first place.\n\nThe problem with the FSF is that their approach relies on copyright to enforce copyleft restrictions of the GPL.\n\nCopyright law has long noticed and handled uncopyrightable material combined with copyrighted. We already deal with Public Domain code, boilerplate and trivial implementations (e.g. 'hello world') this way.",
+          "author": "joshka"
+        },
+        {
+          "text": "Odd, considering how many people GNU upset with its bot-slop Christmas card on Twitter and Mastodon:\n\nhttps://x.com/gnutools/status/2136956571666223476",
+          "author": "lproven"
+        },
+        {
+          "text": "This is from May 2026:\n\nThe FSF is looking at the copyright issues raised by code generated by LLMs, to determine under what conditions we can consider it sufficiently safe to install LLM output.\n\nIt surprises me that these are still considered open questions, 4+ years into widespread usage of LLMs to help write code.\n\nGiven the number of (traditionally very legally conservative) billion dollar companies around the world who are leaning into AI-assisted programming I would have thought there's a strong incentive to confidently understand if all of that code they've been producing is legally…",
+          "author": "simonw"
+        },
+        {
+          "text": "I tend to assume all LLM generated code is derived from GPLed code. But I already license my code under GPL or AGPL so I don't need to worry about that.",
+          "author": "ianloic"
+        }
+      ],
+      "discussionUrl": "https://lobste.rs/s/0fidy2",
+      "signals": [
+        "54 votes",
+        "25 comments"
+      ],
+      "source": "Lobsters",
+      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+      "for": "ai-news",
+      "topics": [
+        "ai-news"
+      ],
+      "short": "Please Do Not Install Code Generated By LLMs…",
+      "minutes": 2
+    },
+    {
+      "type": "debate",
+      "title": "What explains Anthropic's recent string of unpopular decisions?",
+      "body": "Over the past month, many Anthropic decisions have completely changed how I see the company:\n\n- An Anthropic RL researcher wrote in a since-deleted personal post that \"Claude should be allowed to kill in some circumstances,\" and later that \"The elite who are in control do not need to be human\" ( https://x.com/mgrczyk/status/2136614860826067238 ). Anthropic's communications head said the first post was not OK ( https://x.com/edwinarbus/status/2137292865768436062 ).\n\n- Anthropic ran an undisclosed test in Claude Desktop ( https://support.claude.com/en/articles/19289096-removing-a-f... ) that collected device and system information from some personal accounts. It almost appears like spyware. After users found it ( https://x.com/WildVariable01/status/2137028909870858703 ), Anthropic ended the test, said it is deleting the data, and admitted the code was broader than necessary.\n\n- Anthropic expanded its safeguards ( https://www.anthropic.com/news/claude-opus-5-6 ). This blocks legitimate work ( https://news.ycombinator.com/item?id=50968353 ), and a preprint ( https://arxiv.org/abs/2612.42575 ) found Opus 5.6 refused 50 of 200 sensitive research questions, compared with 11 for Opus 5.5.\n\n- Since Opus 5.6, outside users can't use the newest Opus for LLM pretraining research ( https://www.anthropic.com/news/expanding-safeguards-ai-resea...",
+      "views": [
+        {
+          "text": "They believe their ethics take precedence over society’s, just as Google once did.",
+          "author": "altairprime"
+        },
+        {
+          "text": "\"All governments suffer a recurring problem: Power attracts pathological personalities. It is not that power corrupts but that it is magnetic to the corruptible.\", Frank Herbert, Chapterhouse: Dune\n\ns/governments/frontier AI labs/",
+          "author": "prettyblocks"
+        },
+        {
+          "text": "Fraud detection, increased compliance restrictions, and the desire to prevent competition",
+          "author": "enjoyyourlife"
+        }
+      ],
+      "discussion": [
+        {
+          "text": "I think that Anthropic as a company doesn’t have any central coordination of these things. They haven’t been around long enough to really figure out corporate strategy like that.\n\nMy understanding is each individual gets a lot of say in what happens so I think what we’re seeing is a bunch of individuals getting to do whatever they think is best, fueled by unlimited tokens, pushed out with a giant distribution machine. The end result seems to be a tonnn of stuff getting shipped, some of which is bad, which gets more attention than all the other stuff",
+          "author": "kadhirvelm"
+        },
+        {
+          "text": "Concerns of legal liability and regulation, plus just poor execution of fraud prevention… dealing with messy reality.",
+          "author": "losteric"
+        },
+        {
+          "text": "WRT safeguards, they probably knew it was bad, but there probably was too much pressure to make a new release.",
+          "author": "diegocg"
+        },
+        {
+          "text": "\"Rādīx enim omnium malōrum est cupiditās...\"",
+          "author": "spudlyo"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51140488",
+      "signals": [
+        "156 points",
+        "144 comments",
+        "Mentions Claude"
+      ],
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "source": "Hacker News",
+      "for": "ai-news",
+      "topics": [
+        "ai-news",
+        "claude"
+      ],
+      "short": "What explains Anthropic's recent string of…",
+      "minutes": 2
+    },
+    {
+      "type": "news",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "byline": "simonw",
+      "body": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The …",
+      "discussion": [
+        {
+          "text": "I wrote about this earlier in the year, the idea being \"The Great Convergence\"[1]\n\nA bunch of tools in a loop, it turns out, is both simple and powerful (a very good combo) which means everybody ends up building that to solve a great variety of problems.\n\nThat gave us long horizon tasks, and now there is a lot of work being done on proactivity.\n\nWhat is missing but I suspect coming early '27 is multiplayer AI. We will see more UX breakthroughs around swarms of agents and tools for multiple humans + (many) AIs working together.\n\n[1] https://nicholascharriere.com/blog/the-great-convergence/",
+          "author": "nichochar"
+        },
+        {
+          "text": "About the \"open weight models are only a few months behind\" part - it should be noted though that some (I cannot remember if the suggestion was from Károly Zsolnai-Fehér or maybe Boris Cherny at Lex Fridman's), matching the point to that of Recursive Self-Improvement, have drawn curves that maintain linear growth for open models and use an exponential for the growth of the frontier lab ones... Since August on, I remember.",
+          "author": "mdp2021"
+        },
+        {
+          "text": "The motto for traditional software engineers in 2027 definitely needs to \"scale your ambitions\".\n\nMy predictions for 2027:\n\n- AI culture wars cause major division in society\n\n- Formal verification goes mainstream in software engineering\n\n- openweight models achieve 'Fable at home' on consumer hardware\n\n- 2027 ends with an ECI of 200 ~ 205 in SOTA models.\n\n- An AI worm causes global disruption",
+          "author": "latentsea"
+        },
+        {
+          "text": "As always a little frustrating and disheartening to see engineers insist on this kind of downplayed, humble rhetoric. It was the year of neurosymbolic/unified/bimodal/sculpted systems, the long-overdue revenge of the Neats as the Scruffies realized that they needed the people who had been working on agency for 60+ years if they wanted their models to have agency.\n\nI'm choosing to believe that Mr. Willison is just part of a Scruffy deep state dedicated to hiding this fact, to be honest. Much less depressing than the actual situation.\n\nSincerely,\n\n- A (Strange) Loop of Tools",
+          "author": "bbor"
+        },
+        {
+          "text": "Happy birthday Simon and thanks for the grounded information throughout the year(s). Looking forward to some more, as we wrap our heads around the wild claims, the changes and the drama.",
+          "author": "keyle"
+        },
+        {
+          "text": "I think AI adoption was way too fast. We will see lots of back pedaling and people realize most of what they want AO for can be done locally with far less compute than they could imagine. The jury is still out on agents, I see a lot of hype but not convinced in their usefulness. I think the erratic and unpredictable token spend will cause a lot of people to abandon them.",
+          "author": "tehologist"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51154827",
+      "signals": [
+        "217 points",
+        "102 comments"
+      ],
+      "source": "Hacker News",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "for": "ai-news",
+      "topics": [
+        "ai-news",
+        "claude"
+      ],
+      "short": "2026 in LLMs: The year of tools in a loop",
+      "minutes": 3
+    },
+    {
+      "type": "news",
+      "title": "Ombob.",
+      "byline": "MissConstrue",
+      "body": "Ombob. Y’all. #Anthropic has been sending user data to a company called Sift for two years. This impacts ALL plans, including proprietary enterprise installs.\n\nAnthropic says it shared page URLs and the titles of #Claude chats, projects, and artifacts with fraud detection provider #Sift . Most titles are summaries that Claude generates automatically, but they can also quote prompts word for word. Some URLs may have included prefilled prompts or search terms.",
+      "signals": [
+        "68 boosts and favourites",
+        "Mentions Claude"
+      ],
+      "source": "Mastodon",
+      "url": "https://mefi.social/@MissConstrue/117888000249908563",
+      "for": "ai-news",
+      "topics": [
+        "ai-news",
+        "claude"
+      ],
+      "short": "Ombob.",
+      "minutes": 1
+    },
+    {
+      "type": "claude",
+      "title": "I built a local-first typesetting studio, Manicule",
+      "byline": "VNyMay",
+      "body": "Hello HN,\n\nFREE & OPEN-SOURCE DOCUMENT EDITOR\n\nI am an IBDP high-school student interested in mathematics and science, particularly computer science. I built a side project while trying to explore computer science beyond school.\n\nIn October 2026, while I was using LaTeX, Google Docs, Word and other tools to write my two math research papers, I encountered repetitive and time-consuming formatting challenges, such as typesetting equations, creating graphs and organising tables. So I just started building my own markup language and CLI app that produces clean, well-formatted PDFs.\n\nI originally called it Essay Builder. It was doing its job just fine for me, so I thought I could share it with my friends and other students around the world. However, I realised that most people wouldn't want to learn a custom markup language and use a terminal just to write a document.\n\nSo I started developing a graphical editor called Studio, keeping my original markup language underneath. I eventually renamed the project Manicule.\n\nI had a huge amount of help from Claude Code throughout these three months of development, particularly with building the editor, expanding its functionality beyond academic writing and improving its performance, since my first build was pretty slow.\n\nI guess I got a little carried away, because Manicule now has over 400 built-in blocks, ranging from mathematical graphs and molecular to circuit diagrams and geographical maps. You can organise your ideas, manage research sources, replay your writing history and even reopen exported PDFs with their editable source intact. It's completely free and open source, and I'd genuinely love to hear what you think of it, especially what to improve or what would prevent you from using it yourself.\n\nTry it: https://vnymay.github.io/Manicule/app/\n\nWebsite and downloads: https://vnymay.github.io/Manicule/\n\nSource: https://github.com/VNyMay/Manicule",
+      "made": [
+        "Claude Code"
+      ],
+      "discussion": [
+        {
+          "text": "That does look surprisingly well polished, good job. How have you been using it yourself so far? That would be a really nice editor for a personal technical blog if you make it easy to publish articles",
+          "author": "dgellow"
+        },
+        {
+          "text": "Why does it need numpy and onnxruntime if there's no AI",
+          "author": "ankshilp"
+        },
+        {
+          "text": "Congrats on the launch!! I might suggest stating what it is on your website a right at the top. On mobile, I wasn’t quite sure what it was until I got to the bottom of the page and saw “How is it different from Google Docs.”",
+          "author": "ssgodderidge"
+        },
+        {
+          "text": "This looks great! Would be useful to have web export and/or a js library to be able to embed in blogs etc.\n\nLovely library of blocks though, keep going!",
+          "author": "sebmaynard"
+        },
+        {
+          "text": "Thanks for the feedback! I tried 2 + 2 and yep, I had to turn the page to find out it's 4 lol. You can't pick the break yet, but I'd love to keep commands and their output together automatically\n\nOn desktop, Manicule already embeds the project as a ZIP in the PDF. I could definitely make it clearer what happens if that's removed, where the web app autosaves and how to save a copy locally",
+          "author": "VNyMay"
+        },
+        {
+          "text": "This is insanely good. Well done on launching!",
+          "author": "dmje"
+        }
+      ],
+      "discussionUrl": "https://news.ycombinator.com/item?id=51145721",
+      "signals": [
+        "Show HN",
+        "33 points",
+        "15 comments",
+        "Mentions Claude"
+      ],
+      "source": "Hacker News",
+      "url": "https://vnymay.github.io/Manicule/",
+      "for": "dev-tools",
+      "topics": [
+        "dev-tools",
+        "claude"
+      ],
+      "short": "I built a local-first typesetting studio…",
+      "minutes": 3
+    }
+  ]
+}
